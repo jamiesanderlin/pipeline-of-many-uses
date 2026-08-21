@@ -1,0 +1,447 @@
+﻿OID_,Grid_ID,Grid_E_NAD83,Grid_N_NAD83,UTM_Zone,Grid_Lat_NAD83,Grid_Long_NAD83,BCR,MgmtEntity,MgmtRegion,MgmtUnit,MgmtDistrict,County,State,PriorityLandscape,inPL
+1,AZ-BCR16-FH2,363500,4051500,12,36.599237760000001,-112.526095630000000,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+2,AZ-BCR16-FH4,374500,4045500,12,36.546674770000003,-112.402170280000007,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+3,AZ-BCR16-FH6,374500,4059500,12,36.672847130000001,-112.404456670000002,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+4,AZ-BCR16-FH7,446500,3923500,12,35.453535740000000,-111.589558800000006,16,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+5,AZ-BCR16-FH8,392500,3986500,12,36.017070750000002,-112.192983420000004,16,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+6,AZ-BCR16-FL4,399500,4073500,12,36.802001019999999,-112.126582069999998,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+7,AZ-BCR16-FL5,390500,4074500,12,36.810015319999998,-112.227593749999997,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+8,AZ-BCR34-CF1,483248,3823312,12,34.551399940000003,-111.182589239999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+9,AZ-BCR34-CF10,459248,3884312,12,35.100791600000001,-111.447136599999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+10,AZ-BCR34-CF11,427248,3884312,12,35.098988460000001,-111.798221400000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+11,AZ-BCR34-CF12,435248,3829312,12,34.603601140000002,-111.706202919999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+12,AZ-BCR34-CF13,477248,3822312,12,34.542266599999998,-111.247959309999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+13,AZ-BCR34-CF14,485248,3848312,12,34.776878210000000,-111.161226330000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+14,AZ-BCR34-CF15,411248,3858312,12,34.863285349999998,-111.970978540000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+15,AZ-BCR34-CF16,430248,3825312,12,34.567204310000001,-111.760401549999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+16,AZ-BCR34-CF17,486248,3816312,12,34.488317600000002,-111.149777670000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+17,AZ-BCR34-CF18,476248,3864312,12,34.920989390000003,-111.260041150000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+18,AZ-BCR34-CF19,460248,3900312,12,35.245102310000000,-111.436935930000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+19,AZ-BCR34-CF2,449248,3817312,12,34.496177070000002,-111.552806149999995,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+20,AZ-BCR34-CF20,439248,3893312,12,35.180933340000003,-111.667230219999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+21,AZ-BCR34-CF21,501248,3844312,12,34.740913010000000,-110.986366369999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+22,AZ-BCR34-CF22,464248,3874312,12,35.010810050000003,-111.391846119999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+23,AZ-BCR34-CF23,460248,3932312,12,35.533633410000000,-111.438494849999998,16,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+24,AZ-BCR34-CF24,436248,3808312,12,34.414296149999998,-111.693726350000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+25,AZ-BCR34-CF25,457248,3840312,12,34.703948140000001,-111.466829590000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+26,AZ-BCR34-CF26,450248,3849312,12,34.784788079999998,-111.543794689999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+27,AZ-BCR34-CF27,441248,3867312,12,34.946616210000002,-111.643423569999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+28,AZ-BCR34-CF28,434248,3845312,12,34.747812949999997,-111.718353140000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+29,AZ-BCR34-CF29,464248,3813312,12,34.460734989999999,-111.389258069999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+30,AZ-BCR34-CF3,446248,3896312,12,35.208382460000003,-111.590549859999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+31,AZ-BCR34-CF30,455248,3904312,12,35.280958290000001,-111.492109970000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+32,AZ-BCR34-CF31,416248,3852312,12,34.809610630000002,-111.915683880000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+33,AZ-BCR34-CF32,443248,3827312,12,34.586039890000002,-111.618823800000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+34,AZ-BCR34-CF33,487248,3833312,12,34.641637490000001,-111.139141460000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+35,AZ-BCR34-CF34,463248,3854312,12,34.830427430000000,-111.401925770000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+36,AZ-BCR34-CF35,469248,3904312,12,35.281486590000000,-111.338163589999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+37,AZ-BCR34-CF36,432248,3922312,12,35.441955600000000,-111.746503279999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+38,AZ-BCR34-CF37,469248,3832312,12,34.632237439999997,-111.335507239999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+39,AZ-BCR34-CF38,450248,3871312,12,34.983166609999998,-111.545103060000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+40,AZ-BCR34-CF39,465248,3930312,12,35.515788409999999,-111.383256480000000,16,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+41,AZ-BCR34-CF4,432248,3890312,12,35.153436149999997,-111.743858340000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+42,AZ-BCR34-CF40,421248,3843312,12,34.728858819999999,-111.860180700000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+43,AZ-BCR34-CF41,446248,3841312,12,34.712446210000003,-111.587002560000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+44,AZ-BCR34-CF42,453248,3864312,12,34.920189659999998,-111.511842540000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+45,AZ-BCR34-CF43,431248,3854312,12,34.828768019999998,-111.751862430000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Coconino,AZ,FourFRI,1
+46,AZ-BCR34-CF44,434248,3833312,12,34.639606710000002,-111.717418789999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+47,AZ-BCR34-CF45,472248,3822312,12,34.542143799999998,-111.302450460000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+48,AZ-BCR34-CF46,444248,3920312,12,35.424668140000001,-111.614155769999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+49,AZ-BCR34-CF47,408248,3851312,12,34.799904730000002,-112.003029499999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+50,AZ-BCR34-CF48,434248,3925312,12,35.469137949999997,-111.724711049999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+51,AZ-BCR34-CF49,493248,3841312,12,34.713837920000003,-111.073737379999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+52,AZ-BCR34-CF5,491248,3840312,12,34.704804879999998,-111.095568630000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+53,AZ-BCR34-CF50,479248,3853312,12,34.821862050000000,-111.226924150000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+54,AZ-BCR34-CF51,464248,3891312,12,35.164100740000002,-111.392579970000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+55,AZ-BCR34-CF52,429248,3910312,12,35.333554390000003,-111.778514770000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+56,AZ-BCR34-CF53,466248,3842312,12,34.722320359999998,-111.368636330000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+57,AZ-BCR34-CF54,446248,3884312,12,35.100181679999999,-111.589768489999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+58,AZ-BCR34-CF55,422248,3884312,12,35.098614890000000,-111.853075239999995,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+59,AZ-BCR34-CF56,420248,3831312,12,34.620578629999997,-111.869970030000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+60,AZ-BCR34-CF57,455248,3831312,12,34.622703999999999,-111.488191610000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+61,AZ-BCR34-CF58,460248,3850312,12,34.794244780000000,-111.434544050000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+62,AZ-BCR34-CF59,436248,3863312,12,34.910246340000000,-111.697872200000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+63,AZ-BCR34-CF6,470248,3884312,12,35.101176639999998,-111.326445129999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+64,AZ-BCR34-CF60,434248,3813312,12,34.459258650000002,-111.715872570000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Yavapai,AZ,FourFRI,1
+65,AZ-BCR34-CF61,459248,3812313,12,34.451540569999999,-111.443647709999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+66,AZ-BCR34-CF62,455248,3919313,12,35.416216120000001,-111.492931020000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+67,AZ-BCR34-CF63,433248,3900313,12,35.243676129999997,-111.733690469999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+68,AZ-BCR34-CF64,438248,3929313,12,35.505467930000002,-111.680930619999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+69,AZ-BCR34-CF65,491248,3815313,12,34.479363030000002,-111.095310819999995,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+70,AZ-BCR34-CF66,480248,3863313,12,34.912066729999999,-111.216225109999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+71,AZ-BCR34-CF67,459248,3887313,12,35.127851610000000,-111.447284449999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+72,AZ-BCR34-CF68,419248,3889313,12,35.143468759999998,-111.886475430000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+73,AZ-BCR34-CF7,469248,3896312,12,35.209351239999997,-111.337864229999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+74,AZ-BCR34-CF8,425248,3916312,12,35.387358790000000,-111.823073399999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+75,AZ-BCR34-CF9,473248,3829312,12,34.605296010000004,-111.291772710000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+76,AZ-BCR34-PF33,392248,3875312,12,35.014713589999999,-112.181005060000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+77,AZ-Coconino-FW1,450500,3870500,12,34.975857120000001,-111.542293880000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+78,AZ-Coconino-FW10,442500,3900500,12,35.245935950000003,-111.632018110000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Red Rock Ranger District,Coconino,AZ,FourFRI,1
+79,AZ-Coconino-FW11,442500,3903500,12,35.272985470000002,-111.632228150000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+80,AZ-Coconino-FW12,440500,3905500,12,35.290901419999997,-111.654362500000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+81,AZ-Coconino-FW13,452500,3870500,12,34.975952990000003,-111.520383839999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+82,AZ-Coconino-FW14,441500,3904500,12,35.281943970000000,-111.643294109999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+83,AZ-Coconino-FW15,442500,3901500,12,35.254952469999999,-111.632088089999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+84,AZ-Coconino-FW16,440500,3901500,12,35.254835640000003,-111.654072510000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+85,AZ-Coconino-FW17,454500,3871500,12,34.985062030000002,-111.498528339999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+86,AZ-Coconino-FW18,444500,3902500,12,35.264081849999997,-111.610171129999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+87,AZ-Coconino-FW19,453500,3870500,12,34.975999440000002,-111.509428779999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+88,AZ-Coconino-FW2,452500,3869500,12,34.966935880000001,-111.520326810000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+89,AZ-Coconino-FW20,441500,3903500,12,35.272927510000002,-111.643222809999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+90,AZ-Coconino-FW21,451500,3869500,12,34.966888449999999,-111.531280649999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+91,AZ-Coconino-FW22,441500,3902500,12,35.263911040000004,-111.643151549999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+92,AZ-Coconino-FW23,440500,3900500,12,35.245819160000003,-111.654000089999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+93,AZ-Coconino-FW24,443500,3903500,12,35.273042420000003,-111.621233459999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+94,AZ-Coconino-FW25,444500,3900500,12,35.246048760000001,-111.610035999999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+95,AZ-Coconino-FW26,443500,3902500,12,35.264025910000001,-111.621164629999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+96,AZ-Coconino-FW27,441500,3900500,12,35.245878060000003,-111.643009109999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+97,AZ-Coconino-FW28,440500,3903500,12,35.272868559999999,-111.654217439999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+98,AZ-Coconino-FW29,441500,3905500,12,35.290960409999997,-111.643365439999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+99,AZ-Coconino-FW3,442500,3905500,12,35.291018410000000,-111.632368339999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+100,AZ-Coconino-FW30,440500,3902500,12,35.263852100000001,-111.654144959999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+101,AZ-Coconino-FW4,441500,3901500,12,35.254894550000003,-111.643080310000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+102,AZ-Coconino-FW5,454500,3872500,12,34.994079149999997,-111.498583010000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+103,AZ-Coconino-FW6,443500,3898500,12,35.227959740000003,-111.620889620000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+104,AZ-Coconino-FW7,444500,3901500,12,35.255065309999999,-111.610103550000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+105,AZ-Coconino-FW8,443500,3901500,12,35.255009389999998,-111.621095830000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+106,AZ-Coconino-FW9,453500,3871500,12,34.985016549999997,-111.509484630000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+107,AZ-FFRI-AF1,416500,3888500,12,35.135914260000000,-111.916556740000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+108,AZ-FFRI-AF10,427500,3881500,12,35.073652389999999,-111.795210609999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+109,AZ-FFRI-AF2,416500,3915500,12,35.379343480000003,-111.919301640000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+110,AZ-FFRI-AF3,428500,3910500,12,35.335196130000000,-111.786761069999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+111,AZ-FFRI-AF4,422500,3905500,12,35.289668589999998,-111.852303649999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+112,AZ-FFRI-AF5,416500,3887500,12,35.126898169999997,-111.916455709999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+113,AZ-FFRI-AF6,425500,3882500,12,35.082522990000001,-111.817235400000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+114,AZ-FFRI-AF7,428500,3909500,12,35.326180039999997,-111.786673710000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+115,AZ-FFRI-AF8,424500,3915500,12,35.379981479999998,-111.831233539999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+116,AZ-FFRI-AF9,411500,3889500,12,35.144502699999997,-111.971540689999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+117,AZ-FFRI-FT1,440500,3869500,12,34.966301569999999,-111.651771010000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+118,AZ-FFRI-FT2,439500,3868500,12,34.957225389999998,-111.662651900000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+119,AZ-FFRI-FT3,438500,3868500,12,34.957165150000002,-111.673604159999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+120,AZ-FFRI-FT4,443500,3867500,12,34.948439530000002,-111.618774790000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+121,AZ-FFRI-FT5,444500,3867500,12,34.948494820000001,-111.607823569999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+122,AZ-FFRI-GP10,417500,3903500,12,35.271236879999996,-111.907083909999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+123,AZ-FFRI-GP12,415500,3911500,12,35.343196370000001,-111.929896330000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+124,AZ-FFRI-GP13,418500,3906500,12,35.298366540000004,-111.896388250000001,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+125,AZ-FFRI-GP2,418500,3905500,12,35.289350640000002,-111.896288839999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+126,AZ-FFRI-GP4,417500,3901500,12,35.253205039999997,-111.906882980000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+127,AZ-FFRI-GP6,418500,3904500,12,35.280334730000000,-111.896189480000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+128,AZ-FFRI-GP8,414500,3910500,12,35.334095499999997,-111.940795190000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+129,AZ-FFRI-GP9,419500,3907500,12,35.307463460000001,-111.885489019999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+130,AZ-FFRI-GRID01,387500,3898500,12,35.223239749999998,-112.236188839999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+131,AZ-FFRI-GRID02,390500,3898500,12,35.223571870000001,-112.203230370000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+132,AZ-FFRI-GRID03,390500,3899500,12,35.232586980000001,-112.203363490000001,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+133,AZ-FFRI-GRID04,392500,3896500,12,35.205757900000002,-112.180996550000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+134,AZ-FFRI-GRID05,392500,3897500,12,35.214773100000002,-112.181127129999993,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+135,AZ-FFRI-GRID06,394500,3896500,12,35.205970190000002,-112.159028559999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+136,AZ-FFRI-GRID07,394500,3897500,12,35.214985470000002,-112.159156710000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+137,AZ-FFRI-GRID08,396500,3895500,12,35.197163150000002,-112.136934690000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+138,AZ-FFRI-GRID09,396500,3896500,12,35.206178510000001,-112.137060349999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+139,AZ-FFRI-GRID10,396500,3897500,12,35.215193859999999,-112.137186060000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+140,AZ-FFRI-GRID11,399500,3896500,12,35.206483509999998,-112.104107610000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+141,AZ-FFRI-GRID12,400500,3896500,12,35.206583180000003,-112.093123250000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+142,AZ-FFRI-GRID13,409500,3902500,12,35.261529799999998,-111.994922040000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+143,AZ-FFRI-GRID14,410500,3902500,12,35.261619690000003,-111.983929880000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+144,AZ-FFRI-GRID15,410500,3904500,12,35.279651100000002,-111.984147949999993,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+145,AZ-FFRI-GRID16,410500,3906500,12,35.297682450000003,-111.984366219999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+146,AZ-FFRI-GRID17,411500,3902500,12,35.261708579999997,-111.972937669999993,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+147,AZ-FFRI-GRID18,411500,3903500,12,35.270724319999999,-111.973045459999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+148,AZ-FFRI-GRID19,411500,3904500,12,35.279740050000001,-111.973153310000001,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+149,AZ-FFRI-GRID20,411500,3905500,12,35.288755760000001,-111.973261199999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+150,AZ-FFRI-GRID21,412500,3903500,12,35.270812249999999,-111.962051990000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+151,AZ-FFRI-GRID22,412500,3904500,12,35.279828000000002,-111.962158610000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+152,AZ-FFRI-GRID23,412500,3905500,12,35.288843739999997,-111.962265290000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+153,AZ-FFRI-GRID24,413500,3905500,12,35.288930729999997,-111.951269330000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+154,AZ-FFRI-GRID25,429500,3911500,12,35.344283349999998,-111.775844509999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+155,AZ-FFRI-GRID26,430500,3910500,12,35.335337350000003,-111.764755539999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+156,AZ-FFRI-GRID27,437500,3905500,12,35.290718439999999,-111.687353500000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+157,AZ-FFRI-GRID28,438500,3901500,12,35.254714810000003,-111.676056799999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+158,AZ-FFRI-GRID29,438500,3904500,12,35.281764050000000,-111.676281549999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+159,AZ-FFRI-GRID30,438500,3905500,12,35.290780429999998,-111.676356540000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+160,AZ-FFRI-GRID31,439500,3903500,12,35.272808599999998,-111.665212040000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+161,AZ-FFRI-GRID32,450500,3876500,12,35.029959310000002,-111.542650989999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+162,AZ-FFRI-NO1,439500,3877500,12,35.038376950000000,-111.663306430000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+163,AZ-FFRI-NO10,450500,3873500,12,35.002908269999999,-111.542472320000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+164,AZ-FFRI-NO12,405500,3908500,12,35.315253400000003,-112.039581549999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+165,AZ-FFRI-NO13,441500,3875500,12,35.020461169999997,-111.641239319999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+166,AZ-FFRI-NO14,451500,3875500,12,35.020990820000002,-111.531630390000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+167,AZ-FFRI-NO15,420500,3902500,12,35.262463680000003,-111.874005690000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+168,AZ-FFRI-NO16,409500,3907500,12,35.306608070000003,-111.995473680000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+169,AZ-FFRI-NO17,440500,3878500,12,35.047453179999998,-111.652415000000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+170,AZ-FFRI-NO2,438500,3875500,12,35.020282979999998,-111.674121420000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+171,AZ-FFRI-NO3,453500,3876500,12,35.030101920000000,-111.509764239999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+172,AZ-FFRI-NO5,440500,3877500,12,35.038436390000001,-111.652343320000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+173,AZ-FFRI-NO6,442500,3875500,12,35.020518590000002,-111.630278559999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+174,AZ-FFRI-NO8,428500,3911500,12,35.344212220000003,-111.786848480000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+175,AZ-FFRI-NO9,439500,3876500,12,35.029360160000003,-111.663233570000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+176,AZ-FFRI-PINECANYON-OL,459559,3809144,12,34.422974740000001,-111.440112229999997,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+177,AZ-FFRI-POCOPINO-OL1,459884,3806131,12,34.395816009999997,-111.436434259999999,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+178,AZ-FFRI-POCOPINO-OL2,459429,3803362,12,34.370827169999998,-111.441253200000006,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+179,AZ-FFRI-POCOPINO-OL3,460119,3802252,12,34.360843879999997,-111.433697319999993,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+180,AZ-FFRI-POCOPINO-OL4,461707,3801759,12,34.356457900000002,-111.416406580000000,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+181,AZ-FFRI-POCOPINO-OL5,463834,3802022,12,34.358906169999997,-111.393288679999998,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+182,AZ-FFRI-PP14,410500,3901500,12,35.252603960000002,-111.983820919999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+183,AZ-FFRI-PP19,409500,3903500,12,35.270545480000003,-111.995032269999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+184,AZ-FFRI-PP22,409500,3901500,12,35.252514099999999,-111.994811859999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+185,AZ-FFRI-PP25,410500,3905500,12,35.288666780000000,-111.984257060000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+186,AZ-FFRI-PP27,410500,3903500,12,35.270635400000003,-111.984038889999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+187,AZ-FFRI-PS13,438500,3900750,12,35.247952480000002,-111.676000660000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+188,AZ-FFRI-SO1,518500,3786500,12,34.219388420000001,-110.799152780000000,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+189,AZ-FFRI-SO10,561500,3788500,12,34.235771499999998,-110.332194500000000,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Lakeside Ranger District,Navajo,AZ,FourFRI,1
+190,AZ-FFRI-SO11,495500,3807500,12,34.408930679999997,-111.048964690000005,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+191,AZ-FFRI-SO12,510500,3816500,12,34.490051289999997,-110.885638569999998,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+192,AZ-FFRI-SO13,563500,3792500,12,34.271722879999999,-110.310184280000001,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Lakeside Ranger District,Navajo,AZ,FourFRI,1
+193,AZ-FFRI-SO14,561500,3789500,12,34.244789460000000,-110.332123280000005,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Lakeside Ranger District,Navajo,AZ,FourFRI,1
+194,AZ-FFRI-SO15,497500,3809500,12,34.426974070000000,-111.027208450000003,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+195,AZ-FFRI-SO16,524500,3806500,12,34.399631790000001,-110.733444300000002,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Navajo,AZ,FourFRI,1
+196,AZ-FFRI-SO17,519500,3783500,12,34.192314490000001,-110.788363869999998,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+197,AZ-FFRI-SO18,561500,3791500,12,34.262825319999997,-110.331980750000000,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Lakeside Ranger District,Navajo,AZ,FourFRI,1
+198,AZ-FFRI-SO2,560500,3790500,12,34.253866090000002,-110.342912339999998,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Lakeside Ranger District,Navajo,AZ,FourFRI,1
+199,AZ-FFRI-SO3,513500,3818500,12,34.508052659999997,-110.852932289999998,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+200,AZ-FFRI-SO4,511500,3817500,12,34.499058789999999,-110.874733539999994,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+201,AZ-FFRI-SO5,516500,3787500,12,34.228440599999999,-110.820846799999998,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+202,AZ-FFRI-SO6,563500,3791500,12,34.262704999999997,-110.310257910000004,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Lakeside Ranger District,Navajo,AZ,FourFRI,1
+203,AZ-FFRI-SO7,512500,3819500,12,34.517083419999999,-110.863811499999997,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+204,AZ-FFRI-SO8,511500,3819500,12,34.517095089999998,-110.874706549999999,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+205,AZ-FFRI-SO9,519500,3785500,12,34.210351619999997,-110.788318790000005,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+206,AZ-FFRI-ST1,444500,3891500,12,35.164899149999997,-111.609429390000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+207,AZ-FFRI-ST10,439500,3888500,12,35.137560690000001,-111.664109960000005,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+208,AZ-FFRI-ST11,430500,3900500,12,35.245175310000000,-111.763908000000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+209,AZ-FFRI-ST12,430500,3898500,12,35.227142729999997,-111.763738939999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+210,AZ-FFRI-ST2,443500,3891500,12,35.164843410000003,-111.620409530000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+211,AZ-FFRI-ST3,438500,3887500,12,35.128483430000003,-111.675011889999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+212,AZ-FFRI-ST4,428500,3897500,12,35.217985820000003,-111.785628320000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+213,AZ-FFRI-ST5,443500,3888500,12,35.137793350000003,-111.620204229999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+214,AZ-FFRI-ST6,444500,3889500,12,35.146865750000003,-111.609294919999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+215,AZ-FFRI-ST8,430500,3897500,12,35.218126429999998,-111.763654459999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+216,AZ-FFRI-ST9,442500,3889500,12,35.146753359999998,-111.631250330000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+217,AZ-FFRI-TO1,427500,3905500,12,35.290043529999998,-111.797321229999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+218,AZ-FFRI-TO11,467500,3821500,12,34.534682099999998,-111.354163909999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+219,AZ-FFRI-TO12,465500,3825500,12,34.570688599999997,-111.376120499999999,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+220,AZ-FFRI-TO13,429500,3907500,12,35.308218840000002,-111.775499999999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+221,AZ-FFRI-TO15,471500,3821500,12,34.534800730000001,-111.310575110000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+222,AZ-FFRI-TO16,469500,3822500,12,34.543761330000002,-111.332405379999997,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+223,AZ-FFRI-TO17,431500,3906500,12,35.299341710000000,-111.753418130000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+224,AZ-FFRI-TO18,466500,3824500,12,34.561703799999997,-111.365179229999995,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+225,AZ-FFRI-TO19,430500,3904500,12,35.281240290000000,-111.764246560000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+226,AZ-FFRI-TO2,432500,3907500,12,35.308425950000000,-111.742502529999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+227,AZ-FFRI-TO20,430500,3906500,12,35.299272690000002,-111.764416069999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+228,AZ-FFRI-TO21,430500,3912500,12,35.353369590000000,-111.764925509999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+229,AZ-FFRI-TO22,467500,3822500,12,34.543700049999998,-111.354202099999995,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+230,AZ-FFRI-TO23,433500,3907500,12,35.308492989999998,-111.731503300000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+231,AZ-FFRI-TO24,430500,3911500,12,35.344353480000002,-111.764840509999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+232,AZ-FFRI-TO25,467500,3820500,12,34.525664130000003,-111.354125730000007,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+233,AZ-FFRI-TO26,468500,3825500,12,34.570784990000000,-111.343414910000007,34,US Forest Service,USFS Region 3,Apache-Sitgreaves National Forests,Black Mesa Ranger District,Coconino,AZ,FourFRI,1
+234,AZ-FFRI-TO27,430500,3916500,12,35.389433920000002,-111.765265880000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+235,AZ-FFRI-TO28,468500,3822500,12,34.543731180000002,-111.343303750000004,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+236,AZ-FFRI-TO29,428500,3905500,12,35.290115520000001,-111.786324620000002,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+237,AZ-FFRI-TO3,428500,3913500,12,35.362244339999997,-111.787023410000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+238,AZ-FFRI-TO30,432500,3906500,12,35.299409720000000,-111.742420159999995,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+239,AZ-FFRI-TO4,466500,3823500,12,34.552685879999999,-111.365139819999996,34,US Forest Service,USFS Region 3,Coconino National Forest,Mogollon Rim Ranger District,Coconino,AZ,FourFRI,1
+240,AZ-FFRI-TO5,430500,3905500,12,35.290256499999998,-111.764331299999995,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+241,AZ-FFRI-TO6,430500,3908500,12,35.317305050000002,-111.764585729999993,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+242,AZ-FFRI-TO7,429500,3912500,12,35.353299440000001,-111.775930729999999,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+243,AZ-FFRI-TO8,465500,3822500,12,34.543634879999999,-111.375998749999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+244,AZ-FFRI-TO9,431500,3905500,12,35.290325490000001,-111.753334580000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+245,AZ-FFRI-TR1,399500,3978500,12,35.945704190000001,-112.114300069999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+246,AZ-FFRI-TR10,450500,3875500,12,35.020942310000002,-111.542591410000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+247,AZ-FFRI-TR13,451500,3877500,12,35.039024840000003,-111.531747170000003,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+248,AZ-FFRI-TR14,453500,3873500,12,35.003050739999999,-111.509596400000007,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+249,AZ-FFRI-TR17,398500,3978500,12,35.945600749999997,-112.125385719999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+250,AZ-FFRI-TR18,455500,3874500,12,35.012157870000003,-111.487732510000001,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+251,AZ-FFRI-TR2,454500,3877500,12,35.039164520000000,-111.498856739999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+252,AZ-FFRI-TR21,405500,3977500,12,35.937288789999997,-112.047666010000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+253,AZ-FFRI-TR22,454500,3873500,12,35.003096249999999,-111.498637709999997,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+254,AZ-FFRI-TR25,406500,3979500,12,35.955414120000000,-112.036816759999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+255,AZ-FFRI-TR29,455500,3878500,12,35.048226149999998,-111.487946829999998,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+256,AZ-FFRI-TR30,452500,3872500,12,34.993987169999997,-111.520497960000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+257,AZ-FFRI-TR31,407500,3902500,12,35.261347020000002,-112.016906219999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+258,AZ-FFRI-TR33,401500,3977500,12,35.936893599999998,-112.092004570000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+259,AZ-FFRI-TR34,454500,3874500,12,35.012113339999999,-111.498692430000006,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+260,AZ-FFRI-TR37,404500,3979500,12,35.955220490000002,-112.058991289999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+261,AZ-FFRI-TR5,402500,3977500,12,35.936993930000000,-112.080920010000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+262,AZ-FFRI-TR6,455500,3873500,12,35.003140770000002,-111.487679000000000,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+263,AZ-FFRI-TR7,438500,3900500,12,35.245698369999999,-111.675981949999994,34,US Forest Service,USFS Region 3,Coconino National Forest,Flagstaff Ranger District,Coconino,AZ,FourFRI,1
+264,AZ-FFRI-TR9,404500,3978500,12,35.946206009999997,-112.058870979999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+265,AZ-KAIBAB-KH1,382248,3899313,12,35.229965759999999,-112.294003189999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+266,AZ-KAIBAB-KH10,400248,3884313,12,35.096685489999999,-112.094418950000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+267,AZ-KAIBAB-KH11,376248,4045313,12,36.545217460000003,-112.382615619999996,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+268,AZ-KAIBAB-KH12,400248,3978313,12,35.944095200000000,-112.105984469999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+269,AZ-KAIBAB-KH13,410248,3913313,12,35.359083210000001,-111.987884550000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+270,AZ-KAIBAB-KH14,391248,3909313,12,35.321133189999998,-112.196445339999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+271,AZ-KAIBAB-KH15,390248,4033313,12,36.438770740000002,-112.224531459999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+272,AZ-KAIBAB-KH16,410248,3972313,12,35.890977319999998,-111.994449599999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+273,AZ-KAIBAB-KH17,391248,3897313,12,35.212952299999998,-112.194855779999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+274,AZ-KAIBAB-KH18,395248,3877313,12,35.033069259999998,-112.148382080000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+275,AZ-KAIBAB-KH19,398248,4047313,12,36.565840569999999,-112.137133919999997,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+276,AZ-KAIBAB-KH2,409248,3933313,12,35.539300619999999,-112.001120659999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+277,AZ-KAIBAB-KH20,387248,4061313,12,36.690784090000001,-112.262095310000007,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+278,AZ-KAIBAB-KH21,412248,3962313,12,35.801009999999998,-111.971192750000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+279,AZ-KAIBAB-KH22,408248,3888313,12,35.133509429999997,-112.007104049999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+280,AZ-KAIBAB-KH23,404248,4052313,12,36.611528610000001,-112.070713979999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+281,AZ-KAIBAB-KH24,386248,4066313,12,36.735728090000002,-112.274030300000007,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+282,AZ-KAIBAB-KH25,405248,3918313,12,35.403697729999998,-112.043491079999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+283,AZ-KAIBAB-KH26,415248,3896313,12,35.206251510000001,-111.931100770000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+284,AZ-KAIBAB-KH27,375248,4037313,12,36.472987379999999,-112.392492820000001,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+285,AZ-KAIBAB-KH28,402248,3974313,12,35.908239709999997,-112.083321400000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+286,AZ-KAIBAB-KH3,404248,4042313,12,36.521393500000002,-112.069470550000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+287,AZ-KAIBAB-KH30,407248,4034313,12,36.449579329999999,-112.035008320000003,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+288,AZ-KAIBAB-KH31,389248,4048313,12,36.573851890000000,-112.237837270000000,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+289,AZ-KAIBAB-KH32,414248,3979313,12,35.954439800000003,-111.950890490000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+290,AZ-KAIBAB-KH33,390248,3907313,12,35.302993899999997,-112.207176810000007,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+291,AZ-KAIBAB-KH34,403248,3904313,12,35.277290239999999,-112.063857589999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+292,AZ-KAIBAB-KH35,400248,4038313,12,36.484930679999998,-112.113623219999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+293,AZ-KAIBAB-KH36,381248,4051313,12,36.599927940000001,-112.327692619999993,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+294,AZ-KAIBAB-KH37,420248,3957313,12,35.756616569999998,-111.882164739999993,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+295,AZ-KAIBAB-KH38,406248,3892313,12,35.169388050000002,-112.029507859999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+296,AZ-KAIBAB-KH39,400248,4051313,12,36.602105039999998,-112.115305289999995,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+297,AZ-KAIBAB-KH4,381248,4059313,12,36.672028359999999,-112.328930490000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+298,AZ-KAIBAB-KH40,422248,3973313,12,35.901019660000003,-111.861602169999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+299,AZ-KAIBAB-KH41,407248,3911313,12,35.340777830000000,-112.020673549999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+300,AZ-KAIBAB-KH5,385248,3887313,12,35.122133779999999,-112.259372970000001,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+301,AZ-KAIBAB-KH6,398248,3901313,12,35.249748330000003,-112.118455310000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+302,AZ-KAIBAB-KH7,397248,4076313,12,36.827112479999997,-112.152201860000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+303,AZ-KAIBAB-KH8,388248,4077313,12,36.835104319999999,-112.253248679999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+304,AZ-KAIBAB-KH9,427248,3962313,12,35.802236379999997,-111.805196890000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+305,AZ-KAIBAB-KL1,393248,3879313,12,35.050890780000003,-112.170560980000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+306,AZ-KAIBAB-KL10,403248,4070313,12,36.773666700000000,-112.084170000000000,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+307,AZ-KAIBAB-KL11,394248,3969313,12,35.862336069999998,-112.171300189999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+308,AZ-KAIBAB-KL12,380248,3908313,12,35.310860689999998,-112.317289459999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+309,AZ-KAIBAB-KL14,409248,4046313,12,36.557935970000003,-112.014103599999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+310,AZ-KAIBAB-KL15,403248,3969313,12,35.863266500000002,-112.071633329999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+311,AZ-KAIBAB-KL16,364248,3892313,12,35.164591299999998,-112.490600139999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Yavapai,AZ,FourFRI,1
+312,AZ-KAIBAB-KL17,390248,3879313,12,35.050568939999998,-112.203450329999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+313,AZ-KAIBAB-KL18,367248,4058313,12,36.661165369999999,-112.485383330000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+314,AZ-KAIBAB-KL19,382248,3990313,12,36.050253859999998,-112.307297660000003,16,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+315,AZ-KAIBAB-KL20,377248,3892313,12,35.166263469999997,-112.347893010000007,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+316,AZ-KAIBAB-KL21,391248,3875313,12,35.014615470000003,-112.191963500000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+317,AZ-KAIBAB-KL22,357248,4046313,12,36.551579330000003,-112.595008280000002,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+318,AZ-KAIBAB-KL24,375248,3918313,12,35.400392259999997,-112.373802499999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+319,AZ-KAIBAB-KL26,421248,4036313,12,36.468860010000000,-111.879005570000004,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+320,AZ-KAIBAB-KL27,430248,3974313,12,35.910638220000003,-111.773046190000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+321,AZ-KAIBAB-KL28,365248,3909313,12,35.317964920000001,-112.482409669999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+322,AZ-KAIBAB-KL29,360248,4047313,12,36.561034690000000,-112.561681199999995,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+323,AZ-KAIBAB-KL3,418248,4030313,12,36.414523910000000,-111.911853789999995,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+324,AZ-KAIBAB-KL31,412248,3960313,12,35.782980080000002,-111.970973369999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+325,AZ-KAIBAB-KL32,369248,3902313,12,35.255397180000003,-112.437302270000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+326,AZ-KAIBAB-KL33,383248,3882313,12,35.076828579999997,-112.280612419999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+327,AZ-KAIBAB-KL36,374248,3895313,12,35.192936140000000,-112.381283969999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+328,AZ-KAIBAB-KL37,407248,3879313,12,35.052274830000002,-112.017070770000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+329,AZ-KAIBAB-KL39,396248,3967313,12,35.844521290000003,-112.148892239999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+330,AZ-KAIBAB-KL4,377248,3900313,12,35.238380560000003,-112.349085299999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+331,AZ-KAIBAB-KL40,374248,3910313,12,35.328152459999998,-112.383580710000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+332,AZ-KAIBAB-KL42,415248,4033313,12,36.441305919999998,-111.945639389999997,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+333,AZ-KAIBAB-KL45,367248,4052313,12,36.607093669999998,-112.484345599999997,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+334,AZ-KAIBAB-KL5,374248,3887313,12,35.120819490000002,-112.380065290000005,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Yavapai,AZ,FourFRI,1
+335,AZ-KAIBAB-KL7,389248,3977313,12,35.933895649999997,-112.227781879999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+336,AZ-KAIBAB-KL8,371248,3916313,12,35.381855139999999,-112.417524169999993,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+337,AZ-KAIBAB-KL9,387248,4078313,12,36.843998059999997,-112.264609160000006,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+338,AZ-KAIB-BC1,380500,4042500,12,36.520406070000000,-112.334686360000006,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+339,AZ-KAIB-BC2,375500,4042500,12,36.519768180000000,-112.390516399999996,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+340,AZ-KAIB-BC3,377500,4037500,12,36.474963389999999,-112.367391940000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+341,AZ-KAIB-BC4,375500,4041500,12,36.510755680000003,-112.390355139999997,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+342,AZ-KAIB-BC5,380500,4045500,12,36.547444120000002,-112.335151139999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+343,AZ-KAIB-BC6,377500,4046500,12,36.556076679999997,-112.368819979999998,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+344,AZ-KAIB-BC8,380500,4037500,12,36.475342359999999,-112.333913100000004,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+345,AZ-KAIB-BC9,378500,4043500,12,36.529166660000001,-112.357176030000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+346,AZ-KAIB-MC1,397500,4026500,12,36.378164050000002,-112.142734279999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+347,AZ-KAIB-MC10,395500,4030500,12,36.414002600000003,-112.165565670000007,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+348,AZ-KAIB-MC2,396500,4035500,12,36.459178190000003,-112.155081719999998,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+349,AZ-KAIB-MC3,404500,4023500,12,36.351843549999998,-112.064338129999996,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+350,AZ-KAIB-MC4,402500,4023500,12,36.351642949999999,-112.086624349999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+351,AZ-KAIB-MC5,398500,4024500,12,36.360242919999997,-112.131326560000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+352,AZ-KAIB-MC6,396500,4028500,12,36.396083949999998,-112.154147309999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+353,AZ-KAIB-MC7,401500,4025500,12,36.369568569999998,-112.098020620000000,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+354,AZ-KAIB-MC8,400500,4022500,12,36.342424459999997,-112.108782529999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+355,AZ-KAIB-MC9,397500,4023500,12,36.351123260000001,-112.142338920000000,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+356,AZ-KAIOLD-KF1,403248,4084312,12,36.899840490000003,-112.085952460000001,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+357,AZ-KAIOLD-KF10,365248,3891312,12,35.155702689999998,-112.479459660000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Yavapai,AZ,FourFRI,1
+358,AZ-KAIOLD-KF11,422248,3976312,12,35.928055800000003,-111.861895410000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+359,AZ-KAIOLD-KF12,401248,4057312,12,36.656280010000003,-112.104898090000006,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+360,AZ-KAIOLD-KF13,405248,3879312,12,35.052079980000002,-112.038998460000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+361,AZ-KAIOLD-KF14,382248,3883312,12,35.085718280000002,-112.291720580000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+362,AZ-KAIOLD-KF15,367248,4037312,12,36.471903140000002,-112.481763169999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+363,AZ-KAIOLD-KF16,391248,4024312,12,36.357755779999998,-112.212115830000002,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+364,AZ-KAIOLD-KF17,394248,4080312,12,36.862823659999997,-112.186392450000000,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+365,AZ-KAIOLD-KF18,408248,3915312,12,35.376923230000003,-112.010119709999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+366,AZ-KAIOLD-KF19,392248,3970312,12,35.871123259999997,-112.193582789999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+367,AZ-KAIOLD-KF2,413248,3920312,12,35.422448789999997,-111.955612349999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+368,AZ-KAIOLD-KF20,371248,4052312,12,36.607633300000003,-112.439633040000004,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+369,AZ-KAIOLD-KF21,404248,3898312,12,35.223284159999999,-112.052164200000007,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+370,AZ-KAIOLD-KF22,400248,3916312,12,35.385170129999999,-112.098301950000007,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+371,AZ-KAIOLD-KF23,399248,3982312,12,35.980040649999999,-112.117577780000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+372,AZ-KAIOLD-KF24,398248,4073312,12,36.800172830000001,-112.140589070000004,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+373,AZ-KAIOLD-KF25,405248,3900312,12,35.241410369999997,-112.041407829999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+374,AZ-KAIOLD-KF26,374248,3892312,12,35.165883489999999,-112.380826310000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+375,AZ-KAIOLD-KF27,357248,4056312,12,36.641685670000001,-112.596864460000006,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+376,AZ-KAIOLD-KF28,405248,4057312,12,36.656686739999998,-112.060150719999996,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+377,AZ-KAIOLD-KF29,421248,3917312,12,35.396066550000000,-111.867208410000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+378,AZ-KAIOLD-KF3,398248,3965312,12,35.826693069999997,-112.126494179999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+379,AZ-KAIOLD-KF30,377248,3888312,12,35.130195579999999,-112.347298309999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Yavapai,AZ,FourFRI,1
+380,AZ-KAIOLD-KF31,380248,4027312,12,36.383488090000000,-112.335151749999994,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+381,AZ-KAIOLD-KF32,400248,4026312,12,36.376758600000002,-112.112079010000002,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+382,AZ-KAIOLD-KF33,380248,3908312,12,35.310851679999999,-112.317289310000007,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+383,AZ-KAIOLD-KF34,413248,3930312,12,35.512603630000001,-111.956679539999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+384,AZ-KAIOLD-KF35,408248,3975312,12,35.917826789999999,-112.016952300000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+385,AZ-KAIOLD-KF36,375248,4062312,12,36.698287909999998,-112.396546360000002,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+386,AZ-KAIOLD-KF37,403248,3891312,12,35.160078960000000,-112.062329070000004,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+387,AZ-KAIOLD-KF38,411248,3961312,12,35.791896160000000,-111.982147699999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+388,AZ-KAIOLD-KF39,430248,3984312,12,36.000781070000002,-111.773925070000004,16,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+389,AZ-KAIOLD-KF4,384248,4071312,12,36.780539609999998,-112.297183810000007,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+390,AZ-KAIOLD-KF40,392248,4070312,12,36.772470630000001,-112.207408540000003,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+391,AZ-KAIOLD-KF41,409248,3880312,12,35.061463680000003,-111.995252070000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+392,AZ-KAIOLD-KF42,385248,3901312,12,35.248334450000002,-112.261321740000000,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+393,AZ-KAIOLD-KF43,389248,4039312,12,36.492725600000000,-112.236544879999997,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+394,AZ-KAIOLD-KF44,415248,4031312,12,36.423268790000002,-111.945420609999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+395,AZ-KAIOLD-KF45,427248,3964312,12,35.820258039999999,-111.805378849999997,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+396,AZ-KAIOLD-KF46,384248,3987312,12,36.023444050000002,-112.284659009999999,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+397,AZ-KAIOLD-KF47,387248,4028312,12,36.393348050000000,-112.257269239999999,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+398,AZ-KAIOLD-KF5,397248,3900312,12,35.240621920000002,-112.129320250000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+399,AZ-KAIOLD-KF6,399248,3909312,12,35.321962999999997,-112.108447729999995,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+400,AZ-KAIOLD-KF7,416248,3966312,12,35.837410550000001,-111.927347400000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Tusayan Ranger District,Coconino,AZ,FourFRI,1
+401,AZ-KAIOLD-KF8,381248,4062312,12,36.699056779999999,-112.329395680000005,16,US Forest Service,USFS Region 3,Kaibab National Forest,North Kaibab Ranger District,Coconino,AZ,FourFRI,0
+402,AZ-KAIOLD-KF9,416248,3896312,12,35.206326470000000,-111.920115760000002,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+403,AZ-KBWM-CHARLY-OL,388532,3897162,12,35.211292870000001,-112.224669969999994,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+404,AZ-KBWM-SS2-SS4-UnitA-OL,391533,3896723,12,35.207664200000004,-112.191647369999998,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+405,AZ-KBWM-SS3-OL,389763,3896685,12,35.207128699999998,-112.211084130000003,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+406,AZ-KBWM-SS4-UnitB-OL,391414,3898307,12,35.221931349999998,-112.193163440000006,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+407,AZ-KBWM-SS4-UnitC-OL,390220,3897849,12,35.217672409999999,-112.206219669999996,34,US Forest Service,USFS Region 3,Kaibab National Forest,Williams Ranger District,Coconino,AZ,FourFRI,1
+408,AZ-TONTO-TH10,489248,3798313,12,34.326032859999998,-111.116877759999994,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+409,AZ-TONTO-TH13,517248,3763313,12,34.010293249999997,-110.813205479999993,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+410,AZ-TONTO-TH14,490248,3795313,12,34.298987420000003,-111.105973449999993,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+411,AZ-TONTO-TH15,506248,3763313,12,34.010416470000003,-110.932334499999996,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+412,AZ-TONTO-TH16,536248,3733313,12,33.739241880000002,-110.608676860000003,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+413,AZ-TONTO-TH17,467248,3736313,12,33.766413059999998,-111.353693059999998,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+414,AZ-TONTO-TH18,507248,3785313,12,34.208822550000001,-110.921321090000006,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+415,AZ-TONTO-TH2,510248,3783313,12,34.190760120000000,-110.888779049999997,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+416,AZ-TONTO-TH3,471248,3804313,12,34.379799429999998,-111.312742790000001,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+417,AZ-TONTO-TH6,502248,3792313,12,34.271975320000003,-110.975579150000002,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+418,AZ-TONTO-TH7,455248,3806313,12,34.397266989999999,-111.486878709999999,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+419,AZ-TONTO-TH8,485248,3756313,12,33.947198919999998,-111.159645080000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+420,AZ-TONTO-TH9,517248,3794313,12,34.289871439999999,-110.812589020000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Coconino,AZ,FourFRI,1
+421,AZ-TONTO-TL1,525248,3685313,12,33.306624350000000,-110.728783010000001,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+422,AZ-TONTO-TL10,465248,3768313,12,34.054952690000000,-111.376558000000003,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+423,AZ-TONTO-TL11,505248,3687313,12,33.324947369999997,-110.943613490000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+424,AZ-TONTO-TL13,518248,3759313,12,33.974200820000000,-110.802459110000001,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+425,AZ-TONTO-TL14,485248,3688313,12,33.333878919999997,-111.158517209999999,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Pinal,AZ,FourFRI,0
+426,AZ-TONTO-TL15,511248,3715313,12,33.577453069999997,-110.878796489999999,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+427,AZ-TONTO-TL16,437248,3734313,12,33.747022270000002,-111.677509929999999,33,US Forest Service,USFS Region 3,Tonto National Forest,Cave Creek Ranger District,Maricopa,AZ,FourFRI,0
+428,AZ-TONTO-TL17,531248,3719313,12,33.613131820000000,-110.663147280000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+429,AZ-TONTO-TL18,490248,3785313,12,34.208802110000001,-111.105860440000001,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+430,AZ-TONTO-TL19,461248,3707313,12,33.504653179999998,-111.417223260000000,34,US Forest Service,USFS Region 3,Tonto National Forest,Mesa Ranger District,Maricopa,AZ,FourFRI,0
+431,AZ-TONTO-TL2,507248,3775313,12,34.118635840000003,-110.921404710000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Pleasant Valley Ranger District,Gila,AZ,FourFRI,1
+432,AZ-TONTO-TL21,471248,3732313,12,33.730452659999997,-111.310367150000005,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+433,AZ-TONTO-TL22,467248,3784313,12,34.199314119999997,-111.355490700000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+434,AZ-TONTO-TL23,508248,3687313,12,33.324928559999996,-110.911380370000003,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+435,AZ-TONTO-TL25,466248,3760313,12,33.982835739999999,-111.365413320000002,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+436,AZ-TONTO-TL26,474248,3781313,12,34.172455130000003,-111.279424270000007,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+437,AZ-TONTO-TL27,505248,3724313,12,33.658674769999998,-110.943396770000007,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+438,AZ-TONTO-TL3,454248,3722313,12,33.639664650000000,-111.493355460000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Mesa Ranger District,Maricopa,AZ,FourFRI,0
+439,AZ-TONTO-TL31,535248,3731313,12,33.721237389999999,-110.619551970000003,34,US Forest Service,USFS Region 3,Tonto National Forest,Globe Ranger District,Gila,AZ,FourFRI,0
+440,AZ-TONTO-TL33,478248,3752313,12,33.911001579999997,-111.235298880000002,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+441,AZ-TONTO-TL4,422248,3782313,12,34.178891360000001,-111.843708649999996,34,US Forest Service,USFS Region 3,Tonto National Forest,Cave Creek Ranger District,Yavapai,AZ,FourFRI,0
+442,AZ-TONTO-TL5,480248,3737313,12,33.775754700000000,-111.213327870000001,34,US Forest Service,USFS Region 3,Tonto National Forest,Tonto Basin Ranger District,Gila,AZ,FourFRI,0
+443,AZ-TONTO-TL6,454248,3785313,12,34.207842390000003,-111.496641780000004,34,US Forest Service,USFS Region 3,Tonto National Forest,Payson Ranger District,Gila,AZ,FourFRI,1
+444,AZ-TONTO-TL7,478248,3683313,12,33.288660900000004,-111.233614750000001,33,US Forest Service,USFS Region 3,Tonto National Forest,Mesa Ranger District,Pinal,AZ,FourFRI,0
+445,AZ-TONTO-TL8,428248,3781313,12,34.170303890000000,-111.778523660000005,34,US Forest Service,USFS Region 3,Tonto National Forest,Cave Creek Ranger District,Yavapai,AZ,FourFRI,0
+446,AZ-TONTO-TL9,450248,3748313,12,33.873975899999998,-111.537949580000003,34,US Forest Service,USFS Region 3,Tonto National Forest,Mesa Ranger District,Maricopa,AZ,FourFRI,0

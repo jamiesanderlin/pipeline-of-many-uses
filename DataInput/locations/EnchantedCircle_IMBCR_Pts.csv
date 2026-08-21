@@ -1,0 +1,560 @@
+﻿OID_,PriLand_Pt_ID,Pt_E_NAD83,Pt_N_NAD83,UTM_Zone,Pt_Lat_NAD83,Pt_Long_NAD83,BCR,MgmtEntity,MgmtRegion,MgmtUnit,MgmtDistrict,County,State,PriorityLandscape,inPL
+1,NM-CARSON-LE10-01,350875,4035875,13,36.45654506,-106.66417406,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+2,NM-CARSON-LE10-02,350625,4035875,13,36.45650614,-106.66696289,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+3,NM-CARSON-LE10-03,350375,4035875,13,36.45646715,-106.66975172,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+4,NM-CARSON-LE10-04,350125,4035875,13,36.45642809,-106.67254054,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+5,NM-CARSON-LE10-05,350875,4035625,13,36.4542922,-106.66412592,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+6,NM-CARSON-LE10-08,350125,4035625,13,36.45417524,-106.67249215,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+7,NM-CARSON-LE10-09,350875,4035375,13,36.45203934,-106.66407778,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+8,NM-CARSON-LE1-01,388875,4091875,13,36.96641736,-106.24835494,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+9,NM-CARSON-LE10-11,350375,4035375,13,36.45196144,-106.66965511,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+10,NM-CARSON-LE10-12,350125,4035375,13,36.45192239,-106.67244377,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+11,NM-CARSON-LE10-13,350875,4035125,13,36.44978648,-106.66402965,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+12,NM-CARSON-LE10-14,350625,4035125,13,36.44974756,-106.66681823,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+13,NM-CARSON-LE10-15,350375,4035125,13,36.44970858,-106.66960682,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+14,NM-CARSON-LE10-16,350125,4035125,13,36.44966953,-106.6723954,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+15,NM-CARSON-LE1-02,388625,4091875,13,36.9663878,-106.25116278,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+16,NM-CARSON-LE1-07,388375,4091625,13,36.9641051,-106.25393366,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+17,NM-CARSON-LE1-08,388125,4091625,13,36.96407541,-106.25674141,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+18,NM-CARSON-LE11-01,442875,4045875,13,36.55659148,-105.63833524,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+19,NM-CARSON-LE11-02,442625,4045875,13,36.55657649,-105.64112867,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+20,NM-CARSON-LE11-03,442375,4045875,13,36.55656144,-105.6439221,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+21,NM-CARSON-LE11-04,442125,4045875,13,36.55654632,-105.64671553,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+22,NM-CARSON-LE11-05,442875,4045625,13,36.55433785,-105.6383167,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+23,NM-CARSON-LE11-06,442625,4045625,13,36.55432286,-105.64111005,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+24,NM-CARSON-LE11-07,442375,4045625,13,36.55430781,-105.6439034,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+25,NM-CARSON-LE11-08,442125,4045625,13,36.55429269,-105.64669675,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+26,NM-CARSON-LE1-13,388875,4091125,13,36.9596581,-106.24824458,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+27,NM-CARSON-LE1-14,388625,4091125,13,36.95962855,-106.25105217,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+28,NM-CARSON-LE1-15,388375,4091125,13,36.95959893,-106.25385976,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+29,NM-CARSON-LE1-16,388125,4091125,13,36.95956925,-106.25666734,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+30,NM-CARSON-LE12-01,393875,4016875,13,36.29101558,-106.18182906,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+31,NM-CARSON-LE12-02,393625,4016875,13,36.29098804,-106.18461258,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+32,NM-CARSON-LE12-03,393375,4016875,13,36.29096042,-106.18739609,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+33,NM-CARSON-LE12-04,393125,4016875,13,36.29093275,-106.19017959,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+34,NM-CARSON-LE12-05,393875,4016625,13,36.28876219,-106.18179508,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+35,NM-CARSON-LE12-06,393625,4016625,13,36.28873464,-106.18457851,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+36,NM-CARSON-LE12-07,393375,4016625,13,36.28870703,-106.18736194,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+37,NM-CARSON-LE12-08,393125,4016625,13,36.28867936,-106.19014537,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+38,NM-CARSON-LE12-11,393375,4016375,13,36.28645364,-106.1873278,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+39,NM-CARSON-LE12-12,393125,4016375,13,36.28642597,-106.19011114,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+40,NM-CARSON-LE12-15,393375,4016125,13,36.28420025,-106.18729366,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+41,NM-CARSON-LE12-16,393125,4016125,13,36.28417258,-106.19007692,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+42,NM-CARSON-LE13-01,489875,4068875,13,36.76558981,-105.11344732,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+43,NM-CARSON-LE13-02,489625,4068875,13,36.76558711,-105.11624848,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+44,NM-CARSON-LE13-04,489125,4068875,13,36.7655815,-105.12185081,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+45,NM-CARSON-LE13-06,489625,4068625,13,36.76333341,-105.11624508,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+46,NM-CARSON-LE13-08,489125,4068625,13,36.76332781,-105.12184724,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+47,NM-CARSON-LE13-09,489875,4068375,13,36.76108243,-105.11344068,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+48,NM-CARSON-LE13-10,489625,4068375,13,36.76107972,-105.11624168,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+49,NM-CARSON-LE13-12,489125,4068375,13,36.76107412,-105.12184368,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+50,NM-CARSON-LE13-13,489875,4068125,13,36.75882873,-105.11343736,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+51,NM-CARSON-LE13-14,489625,4068125,13,36.75882603,-105.11623828,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+52,NM-CARSON-LE13-15,489375,4068125,13,36.75882326,-105.1190392,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+53,NM-CARSON-LE13-16,489125,4068125,13,36.75882042,-105.12184011,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+54,NM-CARSON-LE14-01,375875,4028875,13,36.39702012,-106.38414479,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+55,NM-CARSON-LE14-02,375625,4028875,13,36.39698778,-106.38693186,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+56,NM-CARSON-LE14-03,375375,4028875,13,36.39695538,-106.38971892,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+57,NM-CARSON-LE14-04,375125,4028875,13,36.39692291,-106.39250598,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+58,NM-CARSON-LE14-08,375125,4028625,13,36.39466974,-106.39246578,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+59,NM-CARSON-LE14-12,375125,4028375,13,36.39241657,-106.39242559,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+60,NM-CARSON-LE14-14,375625,4028125,13,36.39022826,-106.38681176,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+61,NM-CARSON-LE14-16,375125,4028125,13,36.3901634,-106.3923854,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+62,NM-CARSON-LE15-01,399875,4051875,13,36.60713142,-106.11954821,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+63,NM-CARSON-LE15-02,399625,4051875,13,36.60710513,-106.12234311,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+64,NM-CARSON-LE15-05,399875,4051625,13,36.6048781,-106.11951565,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+65,NM-CARSON-LE15-06,399625,4051625,13,36.60485181,-106.12231046,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+66,NM-CARSON-LE15-09,399875,4051375,13,36.60262477,-106.11948308,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+67,NM-CARSON-LE15-10,399625,4051375,13,36.60259848,-106.12227781,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+68,NM-CARSON-LE15-11,399375,4051375,13,36.60257213,-106.12507253,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+69,NM-CARSON-LE15-13,399875,4051125,13,36.60037144,-106.11945052,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+70,NM-CARSON-LE15-14,399625,4051125,13,36.60034516,-106.12224517,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+71,NM-CARSON-LE15-15,399375,4051125,13,36.60031881,-106.12503981,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+72,NM-CARSON-LE15-16,399125,4051125,13,36.60029239,-106.12783445,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+73,NM-CARSON-LE16-01,409875,4014875,13,36.27461561,-106.00344591,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+74,NM-CARSON-LE16-02,409625,4014875,13,36.27459222,-106.006229,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+75,NM-CARSON-LE16-03,409375,4014875,13,36.27456877,-106.0090121,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+76,NM-CARSON-LE16-04,409125,4014875,13,36.27454526,-106.01179519,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+77,NM-CARSON-LE16-05,409875,4014625,13,36.27236207,-106.00341707,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+78,NM-CARSON-LE16-06,409625,4014625,13,36.27233869,-106.00620008,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+79,NM-CARSON-LE16-07,409375,4014625,13,36.27231524,-106.0089831,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+80,NM-CARSON-LE16-08,409125,4014625,13,36.27229173,-106.01176611,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+81,NM-CARSON-LE16-09,409875,4014375,13,36.27010854,-106.00338823,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+82,NM-CARSON-LE16-13,409875,4014125,13,36.267855,-106.0033594,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+83,NM-CARSON-LE16-14,409625,4014125,13,36.26783162,-106.00614225,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+84,NM-CARSON-LE17-03,402375,4074875,13,36.81469489,-106.0945358,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+85,NM-CARSON-LE17-04,402125,4074875,13,36.81466906,-106.09733825,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+86,NM-CARSON-LE17-07,402375,4074625,13,36.81244162,-106.09450372,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+87,NM-CARSON-LE17-08,402125,4074625,13,36.8124158,-106.09730608,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+88,NM-CARSON-LE17-11,402375,4074375,13,36.81018836,-106.09447164,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+89,NM-CARSON-LE17-12,402125,4074375,13,36.81016253,-106.09727392,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+90,NM-CARSON-LE17-15,402375,4074125,13,36.80793509,-106.09443957,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+91,NM-CARSON-LE17-16,402125,4074125,13,36.80790926,-106.09724176,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+92,NM-CARSON-LE18-01,372875,4047875,13,36.56786419,-106.42071273,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+93,NM-CARSON-LE18-02,372625,4047875,13,36.56783087,-106.42350588,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+94,NM-CARSON-LE18-03,372375,4047875,13,36.56779748,-106.42629902,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+95,NM-CARSON-LE18-04,372125,4047875,13,36.56776402,-106.42909216,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+96,NM-CARSON-LE18-05,372875,4047625,13,36.56561112,-106.42067146,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+97,NM-CARSON-LE18-06,372625,4047625,13,36.56557779,-106.42346453,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+98,NM-CARSON-LE18-07,372375,4047625,13,36.56554441,-106.42625759,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+99,NM-CARSON-LE18-08,372125,4047625,13,36.56551095,-106.42905065,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+100,NM-CARSON-LE18-09,372875,4047375,13,36.56335804,-106.4206302,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+101,NM-CARSON-LE18-10,372625,4047375,13,36.56332472,-106.42342318,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+102,NM-CARSON-LE18-11,372375,4047375,13,36.56329133,-106.42621617,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+103,NM-CARSON-LE18-12,372125,4047375,13,36.56325788,-106.42900914,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+104,NM-CARSON-LE18-14,372625,4047125,13,36.56107164,-106.42338184,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+105,NM-CARSON-LE18-15,372375,4047125,13,36.56103826,-106.42617474,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+106,NM-CARSON-LE18-16,372125,4047125,13,36.56100481,-106.42896764,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+107,NM-CARSON-LE19-01,432875,4001875,13,36.15929704,-105.74627449,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+108,NM-CARSON-LE19-02,432625,4001875,13,36.15927969,-105.7490537,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+109,NM-CARSON-LE19-03,432375,4001875,13,36.15926227,-105.7518329,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+110,NM-CARSON-LE19-04,432125,4001875,13,36.15924479,-105.7546121,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+111,NM-CARSON-LE19-05,432875,4001625,13,36.15704331,-105.74625313,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+112,NM-CARSON-LE19-06,432625,4001625,13,36.15702596,-105.74903226,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+113,NM-CARSON-LE19-07,432375,4001625,13,36.15700854,-105.75181138,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+114,NM-CARSON-LE19-08,432125,4001625,13,36.15699106,-105.75459051,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+115,NM-CARSON-LE19-09,432875,4001375,13,36.15478957,-105.74623177,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+116,NM-CARSON-LE19-10,432625,4001375,13,36.15477222,-105.74901082,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+117,NM-CARSON-LE19-11,432375,4001375,13,36.15475481,-105.75178987,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+118,NM-CARSON-LE19-12,432125,4001375,13,36.15473733,-105.75456891,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+119,NM-CARSON-LE19-13,432875,4001125,13,36.15253584,-105.74621042,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+120,NM-CARSON-LE19-14,432625,4001125,13,36.15251849,-105.74898939,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+121,NM-CARSON-LE19-15,432375,4001125,13,36.15250107,-105.75176836,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+122,NM-CARSON-LE19-16,432125,4001125,13,36.1524836,-105.75454732,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+123,NM-CARSON-LE20-04,420125,4032875,13,36.43777633,-105.89118415,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+124,NM-CARSON-LE20-06,420625,4032625,13,36.43556429,-105.88558053,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+125,NM-CARSON-LE20-07,420375,4032625,13,36.43554357,-105.88836946,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+126,NM-CARSON-LE20-08,420125,4032625,13,36.43552279,-105.89115839,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+127,NM-CARSON-LE20-09,420875,4032375,13,36.4333314,-105.88276608,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+128,NM-CARSON-LE2-01,296875,4060875,13,36.67182577,-107.27301284,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+129,NM-CARSON-LE20-10,420625,4032375,13,36.43331074,-105.88555493,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+130,NM-CARSON-LE20-11,420375,4032375,13,36.43329002,-105.88834378,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+131,NM-CARSON-LE20-12,420125,4032375,13,36.43326924,-105.89113262,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+132,NM-CARSON-LE20-13,420875,4032125,13,36.43107784,-105.88274056,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+133,NM-CARSON-LE20-14,420625,4032125,13,36.43105719,-105.88552933,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+134,NM-CARSON-LE20-15,420375,4032125,13,36.43103647,-105.8883181,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+135,NM-CARSON-LE20-16,420125,4032125,13,36.43101569,-105.89110686,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+136,NM-CARSON-LE2-02,296625,4060875,13,36.67177235,-107.2758084,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+137,NM-CARSON-LE2-03,296375,4060875,13,36.67171887,-107.27860395,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+138,NM-CARSON-LE2-04,296125,4060875,13,36.67166532,-107.28139949,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+139,NM-CARSON-LE2-05,296875,4060625,13,36.66957382,-107.27294658,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+140,NM-CARSON-LE2-08,296125,4060625,13,36.66941338,-107.28133298,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+141,NM-CARSON-LE2-09,296875,4060375,13,36.66732186,-107.27288032,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+142,NM-CARSON-LE21-01,299875,4094875,13,36.97872561,-107.24841306,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+143,NM-CARSON-LE21-02,299625,4094875,13,36.97867239,-107.25121985,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+144,NM-CARSON-LE21-03,299375,4094875,13,36.97861911,-107.25402664,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+145,NM-CARSON-LE21-04,299125,4094875,13,36.97856576,-107.25683341,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+146,NM-CARSON-LE21-05,299875,4094625,13,36.97647373,-107.24834678,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+147,NM-CARSON-LE21-06,299625,4094625,13,36.97642052,-107.25115349,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+148,NM-CARSON-LE21-07,299375,4094625,13,36.97636724,-107.25396019,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+149,NM-CARSON-LE21-08,299125,4094625,13,36.9763139,-107.25676688,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+150,NM-CARSON-LE21-10,299625,4094375,13,36.97416865,-107.25108713,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+151,NM-CARSON-LE21-11,299375,4094375,13,36.97411538,-107.25389374,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+152,NM-CARSON-LE21-12,299125,4094375,13,36.97406204,-107.25670035,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+153,NM-CARSON-LE21-14,299625,4094125,13,36.97191677,-107.25102077,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+154,NM-CARSON-LE21-15,299375,4094125,13,36.97186351,-107.25382731,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+155,NM-CARSON-LE21-16,299125,4094125,13,36.97181017,-107.25663384,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+156,NM-CARSON-LE2-12,296125,4060375,13,36.66716144,-107.28126647,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+157,NM-CARSON-LE2-13,296875,4060125,13,36.6650699,-107.27281407,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+158,NM-CARSON-LE2-14,296625,4060125,13,36.6650165,-107.27560938,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+159,NM-CARSON-LE2-15,296375,4060125,13,36.66496303,-107.27840468,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+160,NM-CARSON-LE2-16,296125,4060125,13,36.6649095,-107.28119998,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+161,NM-CARSON-LE22-02,391625,4051875,13,36.60622919,-106.21177766,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+162,NM-CARSON-LE22-03,391375,4051875,13,36.60620073,-106.21457243,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+163,NM-CARSON-LE22-13,391875,4051125,13,36.59949781,-106.20887739,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+164,NM-CARSON-LE22-14,391625,4051125,13,36.59946943,-106.21167192,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+165,NM-CARSON-LE22-15,391375,4051125,13,36.59944098,-106.21446644,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+166,NM-CARSON-LE22-16,391125,4051125,13,36.59941247,-106.21726096,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+167,NM-CARSON-LE23-01,449875,4015875,13,36.28653827,-105.55817935,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+168,NM-CARSON-LE23-02,449625,4015875,13,36.28652524,-105.56096317,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+169,NM-CARSON-LE23-03,449375,4015875,13,36.28651215,-105.56374698,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+170,NM-CARSON-LE23-04,449125,4015875,13,36.28649899,-105.56653079,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+171,NM-CARSON-LE23-05,449875,4015625,13,36.2842845,-105.5581633,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+172,NM-CARSON-LE23-06,449625,4015625,13,36.28427147,-105.56094704,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+173,NM-CARSON-LE23-07,449375,4015625,13,36.28425838,-105.56373077,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+174,NM-CARSON-LE23-08,449125,4015625,13,36.28424523,-105.5665145,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+175,NM-CARSON-LE23-11,449375,4015375,13,36.28200461,-105.56371456,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+176,NM-CARSON-LE23-12,449125,4015375,13,36.28199146,-105.56649822,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+177,NM-CARSON-LE23-14,449625,4015125,13,36.27976393,-105.56091478,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+178,NM-CARSON-LE23-15,449375,4015125,13,36.27975084,-105.56369836,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+179,NM-CARSON-LE23-16,449125,4015125,13,36.27973769,-105.56648193,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+180,NM-CARSON-LE24-01,412875,4056875,13,36.65347672,-105.9747766,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+181,NM-CARSON-LE24-02,412625,4056875,13,36.65345379,-105.9775733,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+182,NM-CARSON-LE24-05,412875,4056625,13,36.6512233,-105.9747482,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+183,NM-CARSON-LE24-06,412625,4056625,13,36.65120038,-105.97754481,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+184,NM-CARSON-LE24-07,412375,4056625,13,36.6511774,-105.98034142,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+185,NM-CARSON-LE24-08,412125,4056625,13,36.65115435,-105.98313803,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+186,NM-CARSON-LE24-09,412875,4056375,13,36.64896989,-105.9747198,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+187,NM-CARSON-LE24-10,412625,4056375,13,36.64894697,-105.97751633,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+188,NM-CARSON-LE24-11,412375,4056375,13,36.64892399,-105.98031286,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+189,NM-CARSON-LE24-12,412125,4056375,13,36.64890094,-105.98310938,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+190,NM-CARSON-LE26-01,390875,4025875,13,36.37180142,-106.21649162,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+191,NM-CARSON-LE26-02,390625,4025875,13,36.37177301,-106.21927798,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+192,NM-CARSON-LE26-05,390875,4025625,13,36.36954808,-106.21645654,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+193,NM-CARSON-LE26-06,390625,4025625,13,36.36951967,-106.21924281,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+194,NM-CARSON-LE26-09,390875,4025375,13,36.36729474,-106.21642145,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+195,NM-CARSON-LE26-10,390625,4025375,13,36.36726634,-106.21920765,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+196,NM-CARSON-LE27-01,421875,4040875,13,36.51003393,-105.87246901,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+197,NM-CARSON-LE27-02,421625,4040875,13,36.51001348,-105.87526061,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+198,NM-CARSON-LE27-03,421375,4040875,13,36.50999297,-105.87805222,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+199,NM-CARSON-LE27-04,421125,4040875,13,36.50997238,-105.88084382,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+200,NM-CARSON-LE27-05,421875,4040625,13,36.5077804,-105.87244371,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+201,NM-CARSON-LE27-06,421625,4040625,13,36.50775995,-105.87523524,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+202,NM-CARSON-LE27-07,421375,4040625,13,36.50773944,-105.87802676,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+203,NM-CARSON-LE27-08,421125,4040625,13,36.50771886,-105.88081828,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+204,NM-CARSON-LE27-10,421625,4040375,13,36.50550642,-105.87520987,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+205,NM-CARSON-LE27-11,421375,4040375,13,36.50548591,-105.87800131,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+206,NM-CARSON-LE27-12,421125,4040375,13,36.50546533,-105.88079275,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+207,NM-CARSON-LE27-14,421625,4040125,13,36.50325289,-105.8751845,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+208,NM-CARSON-LE27-15,421375,4040125,13,36.50323238,-105.87797586,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+209,NM-CARSON-LE27-16,421125,4040125,13,36.5032118,-105.88076722,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+210,NM-CARSON-LE28-01,410875,4026875,13,36.38287759,-105.99368617,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+211,NM-CARSON-LE28-02,410625,4026875,13,36.38285437,-105.99647313,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+212,NM-CARSON-LE28-03,410375,4026875,13,36.38283109,-105.99926008,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+213,NM-CARSON-LE28-04,410125,4026875,13,36.38280774,-106.00204703,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+214,NM-CARSON-LE28-06,410625,4026625,13,36.38060087,-105.99644437,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+215,NM-CARSON-LE28-07,410375,4026625,13,36.38057759,-105.99923125,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+216,NM-CARSON-LE28-08,410125,4026625,13,36.38055424,-106.00201812,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+217,NM-CARSON-LE28-10,410625,4026375,13,36.37834737,-105.99641563,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+218,NM-CARSON-LE28-11,410375,4026375,13,36.37832409,-105.99920242,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+219,NM-CARSON-LE29-01,491875,4065875,13,36.73856468,-105.09100606,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+220,NM-CARSON-LE29-02,491625,4065875,13,36.73856251,-105.09380624,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+221,NM-CARSON-LE29-03,491375,4065875,13,36.73856027,-105.09660642,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+222,NM-CARSON-LE29-04,491125,4065875,13,36.73855796,-105.0994066,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+223,NM-CARSON-LE29-05,491875,4065625,13,36.73631098,-105.0910034,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+224,NM-CARSON-LE29-09,491875,4065375,13,36.73405727,-105.09100074,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+225,NM-CARSON-LE29-11,491375,4065375,13,36.73405286,-105.09660077,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+226,NM-CARSON-LE29-12,491125,4065375,13,36.73405055,-105.09940079,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+227,NM-CARSON-LE29-13,491875,4065125,13,36.73180357,-105.09099808,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+228,NM-CARSON-LE29-14,491625,4065125,13,36.73180139,-105.09379801,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+229,NM-CARSON-LE29-15,491375,4065125,13,36.73179915,-105.09659795,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+230,NM-CARSON-LE29-16,491125,4065125,13,36.73179685,-105.09939789,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Colfax,NM,Enchanted Circle,1
+231,NM-CARSON-LE30-01,376875,4019875,13,36.3160335,-106.37157236,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+232,NM-CARSON-LE30-02,376625,4019875,13,36.31600152,-106.37435655,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+233,NM-CARSON-LE30-03,376375,4019875,13,36.31596947,-106.37714074,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+234,NM-CARSON-LE30-04,376125,4019875,13,36.31593736,-106.37992493,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+235,NM-CARSON-LE30-05,376875,4019625,13,36.31378028,-106.37153288,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+236,NM-CARSON-LE30-06,376625,4019625,13,36.3137483,-106.37431699,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+237,NM-CARSON-LE30-07,376375,4019625,13,36.31371626,-106.37710111,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+238,NM-CARSON-LE30-08,376125,4019625,13,36.31368415,-106.37988521,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+239,NM-CARSON-LE30-09,376875,4019375,13,36.31152706,-106.37149341,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+240,NM-CARSON-LE3-01,434875,3991875,13,36.06928304,-105.72321364,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+241,NM-CARSON-LE30-11,376375,4019375,13,36.31146304,-106.37706147,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+242,NM-CARSON-LE30-12,376125,4019375,13,36.31143093,-106.3798455,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+243,NM-CARSON-LE30-13,376875,4019125,13,36.30927384,-106.37145394,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+244,NM-CARSON-LE30-14,376625,4019125,13,36.30924187,-106.37423789,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+245,NM-CARSON-LE30-15,376375,4019125,13,36.30920983,-106.37702184,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+246,NM-CARSON-LE30-16,376125,4019125,13,36.30917772,-106.37980579,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+247,NM-CARSON-LE3-02,434625,3991875,13,36.06926626,-105.72598969,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+248,NM-CARSON-LE3-03,434375,3991875,13,36.06924941,-105.72876574,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+249,NM-CARSON-LE3-04,434125,3991875,13,36.0692325,-105.73154179,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+250,NM-CARSON-LE3-05,434875,3991625,13,36.06702926,-105.72319301,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+251,NM-CARSON-LE3-06,434625,3991625,13,36.06701248,-105.72596898,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+252,NM-CARSON-LE3-07,434375,3991625,13,36.06699564,-105.72874495,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+253,NM-CARSON-LE3-08,434125,3991625,13,36.06697873,-105.73152092,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+254,NM-CARSON-LE3-09,434875,3991375,13,36.06477548,-105.72317238,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+255,NM-CARSON-LE3-10,434625,3991375,13,36.0647587,-105.72594828,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+256,NM-CARSON-LE3-11,434375,3991375,13,36.06474186,-105.72872417,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+257,NM-CARSON-LE3-13,434875,3991125,13,36.0625217,-105.72315176,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+258,NM-CARSON-LE3-14,434625,3991125,13,36.06250492,-105.72592757,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+259,NM-CARSON-LE3-15,434375,3991125,13,36.06248808,-105.72870338,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+260,NM-CARSON-LE32-01,453875,4012875,13,36.25969238,-105.51346092,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+261,NM-CARSON-LE32-02,453625,4012875,13,36.25968041,-105.5162438,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+262,NM-CARSON-LE32-03,453375,4012875,13,36.25966836,-105.51902669,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+263,NM-CARSON-LE32-04,453125,4012875,13,36.25965625,-105.52180957,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+264,NM-CARSON-LE32-05,453875,4012625,13,36.25743859,-105.51344617,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+265,NM-CARSON-LE32-06,453625,4012625,13,36.25742661,-105.51622897,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+266,NM-CARSON-LE32-07,453375,4012625,13,36.25741457,-105.51901178,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+267,NM-CARSON-LE32-08,453125,4012625,13,36.25740246,-105.52179458,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+268,NM-CARSON-LE32-12,453125,4012375,13,36.25514866,-105.52177959,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+269,NM-CARSON-LE4-01,395875,4043875,13,36.53459715,-106.16318409,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+270,NM-CARSON-LE4-02,395625,4043875,13,36.53456988,-106.16597633,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+271,NM-CARSON-LE4-03,395375,4043875,13,36.53454254,-106.16876856,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+272,NM-CARSON-LE4-05,395875,4043625,13,36.53234383,-106.16315035,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+273,NM-CARSON-LE4-06,395625,4043625,13,36.53231656,-106.1659425,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+274,NM-CARSON-LE4-07,395375,4043625,13,36.53228923,-106.16873465,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+275,NM-CARSON-LE4-10,395625,4043375,13,36.53006324,-106.16590868,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+276,NM-CARSON-LE4-12,395125,4043375,13,36.53000852,-106.17149281,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+277,NM-CARSON-LE4-14,395625,4043125,13,36.52780993,-106.16587485,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+278,NM-CARSON-LE4-15,395375,4043125,13,36.5277826,-106.16866684,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+279,NM-CARSON-LE4-16,395125,4043125,13,36.5277552,-106.17145883,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+280,NM-CARSON-LE45-01,301875,4046875,13,36.54676461,-107.2134914,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+281,NM-CARSON-LE45-02,301625,4046875,13,36.54671274,-107.21628255,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+282,NM-CARSON-LE45-03,301375,4046875,13,36.54666081,-107.21907371,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+283,NM-CARSON-LE45-04,301125,4046875,13,36.54660881,-107.22186485,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+284,NM-CARSON-LE45-05,301875,4046625,13,36.54451252,-107.21342716,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+285,NM-CARSON-LE45-06,301625,4046625,13,36.54446065,-107.21621823,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+286,NM-CARSON-LE45-07,301375,4046625,13,36.54440872,-107.21900931,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+287,NM-CARSON-LE45-08,301125,4046625,13,36.54435673,-107.22180037,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+288,NM-CARSON-LE45-09,301875,4046375,13,36.54226042,-107.21336292,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+289,NM-CARSON-LE45-10,301625,4046375,13,36.54220856,-107.21615392,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+290,NM-CARSON-LE5-01,292875,4096875,13,36.9952245,-107.32754941,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+291,NM-CARSON-LE5-02,292625,4096875,13,36.99516939,-107.33035665,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+292,NM-CARSON-LE5-03,292375,4096875,13,36.99511421,-107.33316388,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+293,NM-CARSON-LE5-04,292125,4096875,13,36.99505897,-107.3359711,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+294,NM-CARSON-LE5-07,292375,4096625,13,36.99286248,-107.33309506,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+295,NM-CARSON-LE5-08,292125,4096625,13,36.99280724,-107.3359022,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+296,NM-CARSON-LE5-10,292625,4096375,13,36.9906659,-107.33021917,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+297,NM-CARSON-LE5-11,292375,4096375,13,36.99061074,-107.33302624,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+298,NM-CARSON-LE5-12,292125,4096375,13,36.99055551,-107.3358333,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+299,NM-CARSON-LE5-14,292625,4096125,13,36.98841416,-107.33015045,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+300,NM-CARSON-LE5-15,292375,4096125,13,36.988359,-107.33295743,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+301,NM-CARSON-LE5-16,292125,4096125,13,36.98830377,-107.33576441,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+302,NM-CARSON-LE6-01,369875,4044875,13,36.5404234,-106.45372362,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+303,NM-CARSON-LE6-02,369625,4044875,13,36.54038932,-106.45651574,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+304,NM-CARSON-LE6-03,369375,4044875,13,36.54035518,-106.45930786,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+305,NM-CARSON-LE6-05,369875,4044625,13,36.53817034,-106.45368143,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+306,NM-CARSON-LE6-06,369625,4044625,13,36.53813627,-106.45647347,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+307,NM-CARSON-LE6-07,369375,4044625,13,36.53810213,-106.45926551,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+308,NM-CARSON-LE6-09,369875,4044375,13,36.53591729,-106.45363925,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+309,NM-CARSON-LE6-10,369625,4044375,13,36.53588322,-106.45643121,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+310,NM-CARSON-LE6-11,369375,4044375,13,36.53584908,-106.45922317,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+311,NM-CARSON-LE6-12,369125,4044375,13,36.53581488,-106.46201511,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+312,NM-CARSON-LE6-13,369875,4044125,13,36.53366423,-106.45359708,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+313,NM-CARSON-LE6-14,369625,4044125,13,36.53363016,-106.45638895,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+314,NM-CARSON-LE6-15,369375,4044125,13,36.53359603,-106.45918083,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+315,NM-CARSON-LE6-16,369125,4044125,13,36.53356183,-106.4619727,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+316,NM-CARSON-LE7-01,422875,4014875,13,36.27574244,-105.85872065,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+317,NM-CARSON-LE7-02,422625,4014875,13,36.27572242,-105.8615039,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+318,NM-CARSON-LE7-03,422375,4014875,13,36.27570233,-105.86428715,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+319,NM-CARSON-LE7-05,422875,4014625,13,36.27348881,-105.85869597,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+320,NM-CARSON-LE7-06,422625,4014625,13,36.27346879,-105.86147914,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+321,NM-CARSON-LE7-07,422375,4014625,13,36.27344871,-105.86426231,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+322,NM-CARSON-LE7-09,422875,4014375,13,36.27123518,-105.85867129,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+323,NM-CARSON-LE7-10,422625,4014375,13,36.27121516,-105.86145438,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+324,NM-CARSON-LE7-11,422375,4014375,13,36.27119508,-105.86423747,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+325,NM-CARSON-LE7-12,422125,4014375,13,36.27117494,-105.86702055,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+326,NM-CARSON-LE7-13,422875,4014125,13,36.26898155,-105.85864661,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+327,NM-CARSON-LE7-14,422625,4014125,13,36.26896153,-105.86142962,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+328,NM-CARSON-LE7-15,422375,4014125,13,36.26894146,-105.86421263,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+329,NM-CARSON-LE7-16,422125,4014125,13,36.26892131,-105.86699564,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Taos,NM,Enchanted Circle,0
+330,NM-CARSON-LE9-01,298875,4066875,13,36.7262982,-107.25222511,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+331,NM-CARSON-LE9-02,298625,4066875,13,36.7262452,-107.25502268,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+332,NM-CARSON-LE9-03,298375,4066875,13,36.72619214,-107.25782024,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+333,NM-CARSON-LE9-04,298125,4066875,13,36.72613901,-107.2606178,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+334,NM-CARSON-LE9-07,298375,4066625,13,36.72394018,-107.25775429,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+335,NM-CARSON-LE9-08,298125,4066625,13,36.72388706,-107.26055176,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+336,NM-CARSON-LE9-11,298375,4066375,13,36.72168822,-107.25768834,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+337,NM-CARSON-LE9-14,298625,4066125,13,36.71948931,-107.25482508,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+338,NM-CARSON-LE9-15,298375,4066125,13,36.71943626,-107.2576224,16,US Forest Service,USFS Region 3,Carson National Forest,Jicarilla Ranger District,Rio Arriba,NM,Enchanted Circle,0
+339,NM-CARSON-MH10-02,478625,4065875,13,36.73835866,-105.23941512,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+340,NM-CARSON-MH10-03,478375,4065875,13,36.738353,-105.24221527,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+341,NM-CARSON-MH10-04,478125,4065875,13,36.73834727,-105.24501543,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+342,NM-CARSON-MH10-08,478125,4065625,13,36.73609358,-105.24500826,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+343,NM-CARSON-MH10-09,478875,4065375,13,36.73385689,-105.23660113,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+344,NM-CARSON-MH1-01,376875,4090875,13,36.95591185,-106.38296342,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+345,NM-CARSON-MH10-10,478625,4065375,13,36.73385129,-105.23940112,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+346,NM-CARSON-MH10-11,478375,4065375,13,36.73384562,-105.24220111,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+347,NM-CARSON-MH10-12,478125,4065375,13,36.73383989,-105.2450011,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+348,NM-CARSON-MH10-13,478875,4065125,13,36.7316032,-105.23659422,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+349,NM-CARSON-MH10-14,478625,4065125,13,36.7315976,-105.23939413,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+350,NM-CARSON-MH10-15,478375,4065125,13,36.73159193,-105.24219403,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+351,NM-CARSON-MH10-16,478125,4065125,13,36.7315862,-105.24499394,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+352,NM-CARSON-MH1-02,376625,4090875,13,36.95587912,-106.38577072,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+353,NM-CARSON-MH1-03,376375,4090875,13,36.95584632,-106.38857802,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+354,NM-CARSON-MH1-04,376125,4090875,13,36.95581345,-106.39138531,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+355,NM-CARSON-MH1-05,376875,4090625,13,36.95365888,-106.38292268,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+356,NM-CARSON-MH1-06,376625,4090625,13,36.95362615,-106.3857299,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+357,NM-CARSON-MH1-07,376375,4090625,13,36.95359335,-106.38853711,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+358,NM-CARSON-MH1-08,376125,4090625,13,36.95356049,-106.39134432,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+359,NM-CARSON-MH1-09,376875,4090375,13,36.95140591,-106.38288194,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+360,NM-CARSON-MH1-10,376625,4090375,13,36.95137319,-106.38568908,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+361,NM-CARSON-MH11-01,456875,4054875,13,36.63845885,-105.48240487,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+362,NM-CARSON-MH11-05,456875,4054625,13,36.63620519,-105.48239082,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+363,NM-CARSON-MH11-06,456625,4054625,13,36.63619383,-105.4851872,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+364,NM-CARSON-MH11-07,456375,4054625,13,36.63618241,-105.48798357,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+365,NM-CARSON-MH1-11,376375,4090375,13,36.95134039,-106.38849621,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+366,NM-CARSON-MH11-10,456625,4054375,13,36.63394017,-105.48517307,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+367,NM-CARSON-MH11-11,456375,4054375,13,36.63392874,-105.48796936,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+368,NM-CARSON-MH11-13,456875,4054125,13,36.63169785,-105.48236272,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+369,NM-CARSON-MH11-14,456625,4054125,13,36.6316865,-105.48515894,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+370,NM-CARSON-MH1-12,376125,4090375,13,36.95130753,-106.39130333,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+371,NM-CARSON-MH12-01,467875,4027875,13,36.39548894,-105.35823552,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+372,NM-CARSON-MH12-02,467625,4027875,13,36.39548055,-105.3610233,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+373,NM-CARSON-MH12-03,467375,4027875,13,36.39547209,-105.36381107,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+374,NM-CARSON-MH12-04,467125,4027875,13,36.39546357,-105.36659884,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+375,NM-CARSON-MH12-05,467875,4027625,13,36.39323515,-105.35822518,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+376,NM-CARSON-MH12-08,467125,4027625,13,36.39320978,-105.36658826,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+377,NM-CARSON-MH12-09,467875,4027375,13,36.39098136,-105.35821484,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+378,NM-CARSON-MH12-12,467125,4027375,13,36.39095598,-105.36657768,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+379,NM-CARSON-MH12-13,467875,4027125,13,36.38872756,-105.3582045,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+380,NM-CARSON-MH12-14,467625,4027125,13,36.38871917,-105.36099203,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+381,NM-CARSON-MH12-15,467375,4027125,13,36.38871071,-105.36377957,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+382,NM-CARSON-MH12-16,467125,4027125,13,36.38870219,-105.3665671,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+383,NM-CARSON-MH13-01,383875,4051875,13,36.60531663,-106.29841356,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+384,NM-CARSON-MH13-02,383625,4051875,13,36.60528615,-106.3012082,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+385,NM-CARSON-MH13-03,383375,4051875,13,36.6052556,-106.30400284,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+386,NM-CARSON-MH13-05,383875,4051625,13,36.60306346,-106.29837579,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+387,NM-CARSON-MH13-07,383375,4051625,13,36.60300243,-106.30396491,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+388,NM-CARSON-MH13-08,383125,4051625,13,36.60297181,-106.30675946,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+389,NM-CARSON-MH13-09,383875,4051375,13,36.60081028,-106.29833803,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+390,NM-CARSON-MH13-10,383625,4051375,13,36.6007798,-106.30113251,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+391,NM-CARSON-MH13-11,383375,4051375,13,36.60074925,-106.30392698,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+392,NM-CARSON-MH13-12,383125,4051375,13,36.60071864,-106.30672145,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+393,NM-CARSON-MH13-13,383875,4051125,13,36.5985571,-106.29830027,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+394,NM-CARSON-MH13-14,383625,4051125,13,36.59852662,-106.30109467,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+395,NM-CARSON-MH13-15,383375,4051125,13,36.59849608,-106.30388906,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+396,NM-CARSON-MH13-16,383125,4051125,13,36.59846547,-106.30668345,16,US Forest Service,USFS Region 3,Carson National Forest,El Rito Ranger District,Rio Arriba,NM,Enchanted Circle,0
+397,NM-CARSON-MH14-01,479875,4074875,13,36.81951827,-105.22565204,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+398,NM-CARSON-MH14-05,479875,4074625,13,36.81726461,-105.22564542,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+399,NM-CARSON-MH14-06,479625,4074625,13,36.81725926,-105.22844845,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+400,NM-CARSON-MH14-09,479875,4074375,13,36.81501095,-105.22563881,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+401,NM-CARSON-MH14-10,479625,4074375,13,36.8150056,-105.22844176,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+402,NM-CARSON-MH14-13,479875,4074125,13,36.81275729,-105.22563219,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+403,NM-CARSON-MH14-14,479625,4074125,13,36.81275194,-105.22843506,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+404,NM-CARSON-MH15-01,380875,4035875,13,36.46074327,-106.32947805,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+405,NM-CARSON-MH15-02,380625,4035875,13,36.46071216,-106.33226746,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+406,NM-CARSON-MH15-03,380375,4035875,13,36.46068099,-106.33505686,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+407,NM-CARSON-MH15-04,380125,4035875,13,36.46064975,-106.33784626,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+408,NM-CARSON-MH15-05,380875,4035625,13,36.45849006,-106.32943958,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+409,NM-CARSON-MH15-06,380625,4035625,13,36.45845896,-106.33222891,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+410,NM-CARSON-MH15-08,380125,4035625,13,36.45839655,-106.33780755,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+411,NM-CARSON-MH15-09,380875,4035375,13,36.45623686,-106.32940111,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+412,NM-CARSON-MH15-10,380625,4035375,13,36.45620576,-106.33219036,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+413,NM-CARSON-MH15-12,380125,4035375,13,36.45614335,-106.33776884,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+414,NM-CARSON-MH15-13,380875,4035125,13,36.45398365,-106.32936265,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+415,NM-CARSON-MH15-14,380625,4035125,13,36.45395255,-106.33215182,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+416,NM-CARSON-MH15-15,380375,4035125,13,36.45392139,-106.33494098,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+417,NM-CARSON-MH15-16,380125,4035125,13,36.45389016,-106.33773014,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+418,NM-CARSON-MH16-03,471375,4021875,13,36.34150814,-105.31898567,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+419,NM-CARSON-MH16-04,471125,4021875,13,36.34150067,-105.32177153,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+420,NM-CARSON-MH16-06,471625,4021625,13,36.33926172,-105.3161907,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+421,NM-CARSON-MH16-07,471375,4021625,13,36.33925432,-105.31897648,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+422,NM-CARSON-MH16-08,471125,4021625,13,36.33924685,-105.32176226,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+423,NM-CARSON-MH16-11,471375,4021375,13,36.3370005,-105.31896729,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+424,NM-CARSON-MH16-12,471125,4021375,13,36.33699303,-105.32175299,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+425,NM-CARSON-MH16-16,471125,4021125,13,36.33473921,-105.32174372,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+426,NM-CARSON-MH17-01,376875,4047875,13,36.56838848,-106.37602173,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+427,NM-CARSON-MH17-02,376625,4047875,13,36.5683562,-106.37881495,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+428,NM-CARSON-MH17-03,376375,4047875,13,36.56832386,-106.38160817,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+429,NM-CARSON-MH17-04,376125,4047875,13,36.56829145,-106.38440138,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+430,NM-CARSON-MH17-05,376875,4047625,13,36.56613536,-106.37598176,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+431,NM-CARSON-MH17-06,376625,4047625,13,36.56610309,-106.3787749,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+432,NM-CARSON-MH17-07,376375,4047625,13,36.56607075,-106.38156803,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+433,NM-CARSON-MH17-08,376125,4047625,13,36.56603834,-106.38436117,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+434,NM-CARSON-MH17-09,376875,4047375,13,36.56388224,-106.37594179,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+435,NM-CARSON-MH17-10,376625,4047375,13,36.56384997,-106.37873485,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+436,NM-CARSON-MH17-11,376375,4047375,13,36.56381763,-106.3815279,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+437,NM-CARSON-MH17-12,376125,4047375,13,36.56378523,-106.38432095,16,US Forest Service,USFS Region 3,Carson National Forest,Canjilon Ranger District,Rio Arriba,NM,Enchanted Circle,0
+438,NM-CARSON-MH18-01,386875,4088875,13,36.9391422,-106.27036837,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+439,NM-CARSON-MH18-02,386625,4088875,13,36.93911214,-106.27317518,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+440,NM-CARSON-MH18-05,386875,4088625,13,36.93688912,-106.27033096,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+441,NM-CARSON-MH18-06,386625,4088625,13,36.93685906,-106.2731377,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+442,NM-CARSON-MH18-07,386375,4088625,13,36.93682894,-106.27594442,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+443,NM-CARSON-MH18-09,386875,4088375,13,36.93463605,-106.27029356,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+444,NM-CARSON-MH18-10,386625,4088375,13,36.93460599,-106.27310021,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+445,NM-CARSON-MH18-11,386375,4088375,13,36.93457587,-106.27590686,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+446,NM-CARSON-MH18-13,386875,4088125,13,36.93238297,-106.27025617,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+447,NM-CARSON-MH18-14,386625,4088125,13,36.93235292,-106.27306274,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+448,NM-CARSON-MH18-15,386375,4088125,13,36.9323228,-106.2758693,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+449,NM-CARSON-MH18-16,386125,4088125,13,36.93229261,-106.27867586,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+450,NM-CARSON-MH19-01,466875,4063875,13,36.71999184,-105.37093464,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+451,NM-CARSON-MH19-02,466625,4063875,13,36.71998308,-105.37373409,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+452,NM-CARSON-MH19-03,466375,4063875,13,36.71997426,-105.37653355,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+453,NM-CARSON-MH19-04,466125,4063875,13,36.71996537,-105.379333,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+454,NM-CARSON-MH19-08,466125,4063625,13,36.71771171,-105.37932192,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+455,NM-CARSON-MH19-14,466625,4063125,13,36.71322208,-105.37370135,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+456,NM-CARSON-MH19-15,466375,4063125,13,36.71321326,-105.37650055,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+457,NM-CARSON-MH19-16,466125,4063125,13,36.71320438,-105.37929976,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+458,NM-CARSON-MH20-03,440375,3992875,13,36.07865122,-105.66221551,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+459,NM-CARSON-MH20-06,440625,3992625,13,36.07641272,-105.65942028,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+460,NM-CARSON-MH20-07,440375,3992625,13,36.07639741,-105.66219662,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+461,NM-CARSON-MH20-09,440875,3992375,13,36.07417415,-105.6566252,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+462,NM-CARSON-MH2-01,392875,4087875,13,36.9308312,-106.20286193,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+463,NM-CARSON-MH20-10,440625,3992375,13,36.07415891,-105.65940146,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+464,NM-CARSON-MH20-11,440375,3992375,13,36.0741436,-105.66217772,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+465,NM-CARSON-MH20-13,440875,3992125,13,36.07192034,-105.65660646,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+466,NM-CARSON-MH20-14,440625,3992125,13,36.0719051,-105.65938265,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+467,NM-CARSON-MH20-15,440375,3992125,13,36.0718898,-105.66215883,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+468,NM-CARSON-MH20-16,440125,3992125,13,36.07187443,-105.66493501,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Rio Arriba,NM,Enchanted Circle,1
+469,NM-CARSON-MH2-02,392625,4087875,13,36.93080274,-106.20566852,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+470,NM-CARSON-MH2-03,392375,4087875,13,36.93077421,-106.20847509,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+471,NM-CARSON-MH2-04,392125,4087875,13,36.93074562,-106.21128167,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+472,NM-CARSON-MH2-05,392875,4087625,13,36.92857806,-106.20282653,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+473,NM-CARSON-MH2-06,392625,4087625,13,36.92854961,-106.20563303,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+474,NM-CARSON-MH2-07,392375,4087625,13,36.92852108,-106.20843952,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+475,NM-CARSON-MH2-08,392125,4087625,13,36.92849249,-106.21124601,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+476,NM-CARSON-MH2-09,392875,4087375,13,36.92632493,-106.20279113,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+477,NM-CARSON-MH2-10,392625,4087375,13,36.92629647,-106.20559754,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+478,NM-CARSON-MH21-01,394875,4055875,13,36.64264552,-106.17599296,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+479,NM-CARSON-MH21-02,394625,4055875,13,36.64261788,-106.17878908,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+480,NM-CARSON-MH21-03,394375,4055875,13,36.64259018,-106.18158519,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+481,NM-CARSON-MH21-04,394125,4055875,13,36.64256241,-106.1843813,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+482,NM-CARSON-MH21-05,394875,4055625,13,36.64039225,-106.1759587,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+483,NM-CARSON-MH21-06,394625,4055625,13,36.64036461,-106.17875474,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+484,NM-CARSON-MH2-11,392375,4087375,13,36.92626795,-106.20840395,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+485,NM-CARSON-MH2-12,392125,4087375,13,36.92623936,-106.21121036,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+486,NM-CARSON-MH4-01,454875,3992875,13,36.07943281,-105.50118002,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+487,NM-CARSON-MH4-02,454625,3992875,13,36.07942117,-105.50395654,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+488,NM-CARSON-MH4-03,454375,3992875,13,36.07940946,-105.50673307,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+489,NM-CARSON-MH4-04,454125,3992875,13,36.07939769,-105.50950959,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+490,NM-CARSON-MH4-05,454875,3992625,13,36.07717894,-105.50116572,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+491,NM-CARSON-MH4-08,454125,3992625,13,36.07714383,-105.50949505,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+492,NM-CARSON-MH4-09,454875,3992375,13,36.07492507,-105.50115142,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+493,NM-CARSON-MH4-10,454625,3992375,13,36.07491343,-105.50392778,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+494,NM-CARSON-MH4-11,454375,3992375,13,36.07490173,-105.50670415,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+495,NM-CARSON-MH4-12,454125,3992375,13,36.07488996,-105.50948051,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+496,NM-CARSON-MH4-13,454875,3992125,13,36.0726712,-105.50113712,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+497,NM-CARSON-MH4-14,454625,3992125,13,36.07265956,-105.5039134,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+498,NM-CARSON-MH5-01,396875,4065875,13,36.73299496,-106.15497108,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+499,NM-CARSON-MH5-02,396625,4065875,13,36.73296776,-106.15777049,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+500,NM-CARSON-MH5-03,396375,4065875,13,36.73294049,-106.1605699,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+501,NM-CARSON-MH5-04,396125,4065875,13,36.73291316,-106.16336931,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+502,NM-CARSON-MH5-05,396875,4065625,13,36.73074171,-106.15493733,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+503,NM-CARSON-MH5-06,396625,4065625,13,36.73071451,-106.15773666,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+504,NM-CARSON-MH5-07,396375,4065625,13,36.73068724,-106.16053599,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+505,NM-CARSON-MH5-08,396125,4065625,13,36.73065991,-106.16333531,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+506,NM-CARSON-MH5-09,396875,4065375,13,36.72848846,-106.15490358,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+507,NM-CARSON-MH5-10,396625,4065375,13,36.72846126,-106.15770283,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+508,NM-CARSON-MH5-11,396375,4065375,13,36.728434,-106.16050207,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+509,NM-CARSON-MH5-12,396125,4065375,13,36.72840667,-106.16330131,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+510,NM-CARSON-MH5-14,396625,4065125,13,36.72620801,-106.157669,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+511,NM-CARSON-MH6-01,380875,4083875,13,36.89334199,-106.33694385,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+512,NM-CARSON-MH6-02,380625,4083875,13,36.89331039,-106.33974892,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+513,NM-CARSON-MH6-03,380375,4083875,13,36.89327872,-106.34255397,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+514,NM-CARSON-MH6-04,380125,4083875,13,36.89324699,-106.34535903,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+515,NM-CARSON-MH6-05,380875,4083625,13,36.89108895,-106.33690456,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+516,NM-CARSON-MH6-06,380625,4083625,13,36.89105736,-106.33970954,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+517,NM-CARSON-MH6-07,380375,4083625,13,36.89102569,-106.34251451,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+518,NM-CARSON-MH6-08,380125,4083625,13,36.89099396,-106.34531948,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+519,NM-CARSON-MH6-09,380875,4083375,13,36.88883592,-106.33686526,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+520,NM-CARSON-MH6-10,380625,4083375,13,36.88880432,-106.33967016,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+521,NM-CARSON-MH6-11,380375,4083375,13,36.88877266,-106.34247505,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+522,NM-CARSON-MH6-12,380125,4083375,13,36.88874094,-106.34527994,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+523,NM-CARSON-MH7-01,470875,4070875,13,36.78322562,-105.32641044,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+524,NM-CARSON-MH7-02,470625,4070875,13,36.7832179,-105.3292122,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+525,NM-CARSON-MH7-03,470375,4070875,13,36.78321011,-105.33201396,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+526,NM-CARSON-MH7-04,470125,4070875,13,36.78320226,-105.33481573,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+527,NM-CARSON-MH7-05,470875,4070625,13,36.78097196,-105.32640088,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+528,NM-CARSON-MH7-06,470625,4070625,13,36.78096424,-105.32920256,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+529,NM-CARSON-MH7-07,470375,4070625,13,36.78095646,-105.33200424,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+530,NM-CARSON-MH7-08,470125,4070625,13,36.78094861,-105.33480592,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+531,NM-CARSON-MH7-09,470875,4070375,13,36.77871831,-105.32639132,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+532,NM-CARSON-MH7-10,470625,4070375,13,36.77871059,-105.32919292,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+533,NM-CARSON-MH7-11,470375,4070375,13,36.7787028,-105.33199452,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+534,NM-CARSON-MH7-12,470125,4070375,13,36.77869495,-105.33479612,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+535,NM-CARSON-MH7-13,470875,4070125,13,36.77646465,-105.32638177,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+536,NM-CARSON-MH7-14,470625,4070125,13,36.77645694,-105.32918329,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+537,NM-CARSON-MH7-15,470375,4070125,13,36.77644915,-105.3319848,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+538,NM-CARSON-MH7-16,470125,4070125,13,36.7764413,-105.33478632,16,US Forest Service,USFS Region 3,Carson National Forest,Questa Ranger District,Taos,NM,Enchanted Circle,1
+539,NM-CARSON-MH8-02,454625,4003875,13,36.17859057,-105.50459091,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+540,NM-CARSON-MH8-03,454375,4003875,13,36.17857882,-105.50737093,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+541,NM-CARSON-MH8-04,454125,4003875,13,36.178567,-105.51015095,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+542,NM-CARSON-MH8-05,454875,4003625,13,36.17634842,-105.50179652,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+543,NM-CARSON-MH8-06,454625,4003625,13,36.17633674,-105.50457646,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+544,NM-CARSON-MH8-08,454125,4003625,13,36.17631317,-105.51013634,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+545,NM-CARSON-MH8-09,454875,4003375,13,36.17409459,-105.50178215,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+546,NM-CARSON-MH8-10,454625,4003375,13,36.1740829,-105.50456201,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+547,NM-CARSON-MH8-12,454125,4003375,13,36.17405934,-105.51012173,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+548,NM-CARSON-MH8-13,454875,4003125,13,36.17184075,-105.50176778,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+549,NM-CARSON-MH8-14,454625,4003125,13,36.17182907,-105.50454756,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+550,NM-CARSON-MH8-15,454375,4003125,13,36.17181732,-105.50732734,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+551,NM-CARSON-MH8-16,454125,4003125,13,36.17180551,-105.51010712,16,US Forest Service,USFS Region 3,Carson National Forest,Camino Real Ranger District,Taos,NM,Enchanted Circle,1
+552,NM-CARSON-MH9-01,390875,4066875,13,36.74133671,-106.22229882,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+553,NM-CARSON-MH9-02,390625,4066875,13,36.74130792,-106.22509846,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+554,NM-CARSON-MH9-05,390875,4066625,13,36.73908352,-106.22226308,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+555,NM-CARSON-MH9-06,390625,4066625,13,36.73905473,-106.22506265,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+556,NM-CARSON-MH9-09,390875,4066375,13,36.73683032,-106.22222736,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+557,NM-CARSON-MH9-10,390625,4066375,13,36.73680154,-106.22502684,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+558,NM-CARSON-MH9-13,390875,4066125,13,36.73457713,-106.22219163,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0
+559,NM-CARSON-MH9-14,390625,4066125,13,36.73454835,-106.22499104,16,US Forest Service,USFS Region 3,Carson National Forest,Tres Piedras Ranger District,Rio Arriba,NM,Enchanted Circle,0

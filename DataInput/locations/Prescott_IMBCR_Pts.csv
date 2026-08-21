@@ -1,0 +1,695 @@
+﻿OID_,PriLand_Pt_ID,Pt_E_NAD83,Pt_N_NAD83,UTM_Zone,Pt_Lat_NAD83,Pt_Long_NAD83,BCR,MgmtEntity,MgmtRegion,MgmtUnit,MgmtDistrict,County,State,PriorityLandscape,inPL
+1,AZ-BCR16-SH1-01,333875,3885875,12,35.10200614,-112.8226749,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+2,AZ-BCR16-SH1-02,333625,3885875,12,35.10196487,-112.8254166,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+3,AZ-BCR16-SH1-03,333375,3885875,12,35.10192355,-112.8281583,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+4,AZ-BCR16-SH1-04,333125,3885875,12,35.10188216,-112.8308999,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+5,AZ-BCR16-SH1-06,333625,3885625,12,35.0997117,-112.8253663,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+6,AZ-BCR16-SH1-07,333375,3885625,12,35.09967038,-112.8281079,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+7,AZ-BCR16-SH1-08,333125,3885625,12,35.099629,-112.8308495,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+8,AZ-BCR16-SH1-09,333875,3885375,12,35.09749978,-112.8225745,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+9,AZ-BCR16-SH1-10,333625,3885375,12,35.09745852,-112.8253161,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+10,AZ-BCR16-SH1-11,333375,3885375,12,35.09741721,-112.8280576,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+11,AZ-BCR16-SH1-12,333125,3885375,12,35.09737583,-112.8307992,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+12,AZ-BCR16-SH1-15,333375,3885125,12,35.09516403,-112.8280073,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+13,AZ-BCR16-SH1-16,333125,3885125,12,35.09512266,-112.8307488,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+14,AZ-BCR16-SH21-13,330875,3891125,12,35.14882258,-112.8566486,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+15,AZ-BCR16-SH21-14,330625,3891125,12,35.1487805,-112.8593918,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+16,AZ-BCR16-SH21-15,330375,3891125,12,35.14873836,-112.862135,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+17,AZ-BCR16-SH21-16,330125,3891125,12,35.14869616,-112.8648782,16,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+18,AZ-BCR34-PF10-01,361623,3784687,12,34.19400918,-112.5017917,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+19,AZ-BCR34-PF10-02,361373,3784687,12,34.19397594,-112.5045041,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+20,AZ-BCR34-PF10-03,361123,3784687,12,34.19394265,-112.5072165,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+21,AZ-BCR34-PF10-04,360873,3784687,12,34.19390929,-112.5099289,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+22,AZ-BCR34-PF10-05,361623,3784437,12,34.1917553,-112.5017517,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+23,AZ-BCR34-PF10-06,361373,3784437,12,34.19172206,-112.504464,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+24,AZ-BCR34-PF10-07,361123,3784437,12,34.19168877,-112.5071764,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+25,AZ-BCR34-PF10-08,360873,3784437,12,34.19165541,-112.5098887,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+26,AZ-BCR34-PF10-09,361623,3784187,12,34.18950142,-112.5017117,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+27,AZ-BCR34-PF1-01,372623,3879687,12,35.05186962,-112.3967215,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+28,AZ-BCR34-PF10-10,361373,3784187,12,34.18946818,-112.504424,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+29,AZ-BCR34-PF10-11,361123,3784187,12,34.18943489,-112.5071363,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+30,AZ-BCR34-PF10-12,360873,3784187,12,34.18940154,-112.5098485,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+31,AZ-BCR34-PF10-13,361623,3783937,12,34.18724753,-112.5016718,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+32,AZ-BCR34-PF10-14,361373,3783937,12,34.1872143,-112.504384,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+33,AZ-BCR34-PF10-15,361123,3783937,12,34.18718101,-112.5070962,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+34,AZ-BCR34-PF10-16,360873,3783937,12,34.18714766,-112.5098084,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+35,AZ-BCR34-PF1-02,372373,3879687,12,35.05183804,-112.3994621,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+36,AZ-BCR34-PF1-03,372123,3879687,12,35.05180638,-112.4022027,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+37,AZ-BCR34-PF1-04,371873,3879687,12,35.05177467,-112.4049433,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+38,AZ-BCR34-PF1-05,372623,3879437,12,35.04961596,-112.3966832,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+39,AZ-BCR34-PF1-06,372373,3879437,12,35.04958437,-112.3994237,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+40,AZ-BCR34-PF1-07,372123,3879437,12,35.04955272,-112.4021642,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+41,AZ-BCR34-PF1-08,371873,3879437,12,35.04952101,-112.4049047,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+42,AZ-BCR34-PF1-09,372623,3879187,12,35.04736228,-112.3966448,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+43,AZ-BCR34-PF11-01,414623,3829687,12,34.6054733,-111.9311594,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+44,AZ-BCR34-PF11-02,414373,3829687,12,34.60545246,-111.9338857,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+45,AZ-BCR34-PF11-03,414123,3829687,12,34.60543156,-111.936612,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+46,AZ-BCR34-PF11-04,413873,3829687,12,34.6054106,-111.9393383,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+47,AZ-BCR34-PF11-05,414623,3829437,12,34.60321909,-111.9311343,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+48,AZ-BCR34-PF11-06,414373,3829437,12,34.60319825,-111.9338605,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+49,AZ-BCR34-PF11-07,414123,3829437,12,34.60317735,-111.9365867,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+50,AZ-BCR34-PF11-08,413873,3829437,12,34.60315639,-111.9393129,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+51,AZ-BCR34-PF11-09,414623,3829187,12,34.60096488,-111.9311091,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+52,AZ-BCR34-PF11-10,414373,3829187,12,34.60094404,-111.9338353,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+53,AZ-BCR34-PF11-11,414123,3829187,12,34.60092315,-111.9365614,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+54,AZ-BCR34-PF11-12,413873,3829187,12,34.60090219,-111.9392876,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+55,AZ-BCR34-PF11-13,414623,3828937,12,34.59871067,-111.931084,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+56,AZ-BCR34-PF11-14,414373,3828937,12,34.59868983,-111.93381,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+57,AZ-BCR34-PF11-15,414123,3828937,12,34.59866894,-111.9365361,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+58,AZ-BCR34-PF11-16,413873,3828937,12,34.59864799,-111.9392622,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+59,AZ-BCR34-PF1-13,372623,3878937,12,35.04510861,-112.3966064,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+60,AZ-BCR34-PF12-01,314623,3879687,12,35.0428833,-113.0324065,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+61,AZ-BCR34-PF12-02,314373,3879687,12,35.04283736,-113.0351459,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+62,AZ-BCR34-PF12-03,314123,3879687,12,35.04279136,-113.0378852,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+63,AZ-BCR34-PF12-04,313873,3879687,12,35.0427453,-113.0406246,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+64,AZ-BCR34-PF12-05,314623,3879437,12,35.04063038,-113.0323507,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+65,AZ-BCR34-PF12-06,314373,3879437,12,35.04058444,-113.03509,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+66,AZ-BCR34-PF12-07,314123,3879437,12,35.04053845,-113.0378293,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+67,AZ-BCR34-PF12-08,313873,3879437,12,35.04049239,-113.0405686,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+68,AZ-BCR34-PF12-09,314623,3879187,12,35.03837745,-113.0322949,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+69,AZ-BCR34-PF12-10,314373,3879187,12,35.03833152,-113.0350341,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+70,AZ-BCR34-PF12-11,314123,3879187,12,35.03828553,-113.0377733,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+71,AZ-BCR34-PF12-12,313873,3879187,12,35.03823948,-113.0405125,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+72,AZ-BCR34-PF12-13,314623,3878937,12,35.03612453,-113.0322391,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+73,AZ-BCR34-PF12-14,314373,3878937,12,35.0360786,-113.0349782,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+74,AZ-BCR34-PF12-16,313873,3878937,12,35.03598656,-113.0404565,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+75,AZ-BCR34-PF13-01,361623,3824687,12,34.55461911,-112.5082432,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+76,AZ-BCR34-PF13-02,361373,3824687,12,34.55458543,-112.5109672,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+77,AZ-BCR34-PF13-06,361373,3824437,12,34.55233169,-112.5109265,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+78,AZ-BCR34-PF13-10,361373,3824187,12,34.55007795,-112.5108857,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+79,AZ-BCR34-PF13-12,360873,3824187,12,34.5500104,-112.5163335,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+80,AZ-BCR34-PF13-15,361123,3823937,12,34.54779046,-112.5135688,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+81,AZ-BCR34-PF14-01,398623,3833687,12,34.64008215,-112.1061146,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+82,AZ-BCR34-PF14-02,398373,3833687,12,34.64005738,-112.1088419,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+83,AZ-BCR34-PF14-03,398123,3833687,12,34.64003255,-112.1115691,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+84,AZ-BCR34-PF14-04,397873,3833687,12,34.64000766,-112.1142964,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+85,AZ-BCR34-PF14-05,398623,3833437,12,34.63782808,-112.1060847,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+86,AZ-BCR34-PF14-08,397873,3833437,12,34.6377536,-112.1142662,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+87,AZ-BCR34-PF14-09,398623,3833187,12,34.63557401,-112.1060547,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+88,AZ-BCR34-PF14-12,397873,3833187,12,34.63549953,-112.1142361,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+89,AZ-BCR34-PF14-13,398623,3832937,12,34.63331993,-112.1060248,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+90,AZ-BCR34-PF14-14,398373,3832937,12,34.63329517,-112.1087519,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+91,AZ-BCR34-PF14-15,398123,3832937,12,34.63327034,-112.1114789,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+92,AZ-BCR34-PF14-16,397873,3832937,12,34.63324546,-112.1142059,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+93,AZ-BCR34-PF15-01,406623,3824687,12,34.5596931,-112.0178495,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+94,AZ-BCR34-PF15-02,406373,3824687,12,34.55967035,-112.0205742,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+95,AZ-BCR34-PF15-03,406123,3824687,12,34.55964754,-112.023299,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+96,AZ-BCR34-PF15-05,406623,3824437,12,34.55743893,-112.0178221,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+97,AZ-BCR34-PF15-09,406623,3824187,12,34.55518476,-112.0177946,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+98,AZ-BCR34-PF15-13,406623,3823937,12,34.5529306,-112.0177671,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+99,AZ-BCR34-PF15-14,406373,3823937,12,34.55290785,-112.0204916,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+100,AZ-BCR34-PF15-15,406123,3823937,12,34.55288505,-112.0232161,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+101,AZ-BCR34-PF15-16,405873,3823937,12,34.55286218,-112.0259406,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+102,AZ-BCR34-PF16-01,337623,3864687,12,34.9116484,-112.777434,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+103,AZ-BCR34-PF16-02,337373,3864687,12,34.91160835,-112.7801694,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+104,AZ-BCR34-PF16-03,337123,3864687,12,34.91156824,-112.7829048,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+105,AZ-BCR34-PF16-04,336873,3864687,12,34.91152807,-112.7856403,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+106,AZ-BCR34-PF16-05,337623,3864437,12,34.9093951,-112.7773854,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+107,AZ-BCR34-PF16-06,337373,3864437,12,34.90935505,-112.7801208,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+108,AZ-BCR34-PF16-07,337123,3864437,12,34.90931494,-112.7828561,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+109,AZ-BCR34-PF16-08,336873,3864437,12,34.90927477,-112.7855914,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+110,AZ-BCR34-PF16-09,337623,3864187,12,34.90714179,-112.7773369,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+111,AZ-BCR34-PF16-10,337373,3864187,12,34.90710175,-112.7800721,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+112,AZ-BCR34-PF16-11,337123,3864187,12,34.90706164,-112.7828074,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+113,AZ-BCR34-PF16-12,336873,3864187,12,34.90702148,-112.7855426,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+114,AZ-BCR34-PF16-13,337623,3863937,12,34.90488848,-112.7772883,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+115,AZ-BCR34-PF16-14,337373,3863937,12,34.90484844,-112.7800235,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+116,AZ-BCR34-PF16-15,337123,3863937,12,34.90480834,-112.7827587,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+117,AZ-BCR34-PF16-16,336873,3863937,12,34.90476818,-112.7854939,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+118,AZ-BCR34-PF17-01,381623,3877687,12,35.03493552,-112.2977724,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+119,AZ-BCR34-PF17-02,381373,3877687,12,35.03490617,-112.3005125,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+120,AZ-BCR34-PF17-03,381123,3877687,12,35.03487677,-112.3032526,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+121,AZ-BCR34-PF17-04,380873,3877687,12,35.0348473,-112.3059928,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+122,AZ-BCR34-PF17-05,381623,3877437,12,35.03268175,-112.2977367,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+123,AZ-BCR34-PF17-06,381373,3877437,12,35.03265241,-112.3004768,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+124,AZ-BCR34-PF17-07,381123,3877437,12,35.03262301,-112.3032168,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+125,AZ-BCR34-PF17-08,380873,3877437,12,35.03259354,-112.3059569,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+126,AZ-BCR34-PF17-09,381623,3877187,12,35.03042798,-112.2977011,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+127,AZ-BCR34-PF17-10,381373,3877187,12,35.03039864,-112.3004411,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+128,AZ-BCR34-PF17-11,381123,3877187,12,35.03036924,-112.3031811,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+129,AZ-BCR34-PF17-12,380873,3877187,12,35.03033978,-112.305921,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+130,AZ-BCR34-PF17-13,381623,3876937,12,35.02817421,-112.2976655,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+131,AZ-BCR34-PF17-14,381373,3876937,12,35.02814487,-112.3004054,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+132,AZ-BCR34-PF17-15,381123,3876937,12,35.02811548,-112.3031453,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+133,AZ-BCR34-PF17-16,380873,3876937,12,35.02808602,-112.3058852,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Coconino,AZ,Prescott,0
+134,AZ-BCR34-PF19-02,387373,3801687,12,34.35039143,-112.2246126,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+135,AZ-BCR34-PF19-03,387123,3801687,12,34.35036421,-112.2273303,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+136,AZ-BCR34-PF19-04,386873,3801687,12,34.35033693,-112.230048,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+137,AZ-BCR34-PF19-06,387373,3801437,12,34.34813734,-112.2245798,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+138,AZ-BCR34-PF19-07,387123,3801437,12,34.34811012,-112.2272974,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+139,AZ-BCR34-PF19-08,386873,3801437,12,34.34808285,-112.2300151,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+140,AZ-BCR34-PF19-09,387623,3801187,12,34.34591041,-112.2218294,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+141,AZ-BCR34-PF19-10,387373,3801187,12,34.34588325,-112.224547,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+142,AZ-BCR34-PF19-11,387123,3801187,12,34.34585604,-112.2272646,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+143,AZ-BCR34-PF19-12,386873,3801187,12,34.34582877,-112.2299822,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+144,AZ-BCR34-PF19-13,387623,3800937,12,34.34365632,-112.2217967,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+145,AZ-BCR34-PF19-14,387373,3800937,12,34.34362917,-112.2245142,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+146,AZ-BCR34-PF19-15,387123,3800937,12,34.34360196,-112.2272318,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+147,AZ-BCR34-PF19-16,386873,3800937,12,34.34357468,-112.2299493,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+148,AZ-BCR34-PF20-01,342623,3870687,12,34.96651712,-112.7238562,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+149,AZ-BCR34-PF20-02,342373,3870687,12,34.96647822,-112.7265935,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+150,AZ-BCR34-PF20-03,342123,3870687,12,34.96643926,-112.7293308,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+151,AZ-BCR34-PF20-04,341873,3870687,12,34.96640024,-112.7320682,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+152,AZ-BCR34-PF20-05,342623,3870437,12,34.96426377,-112.723809,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+153,AZ-BCR34-PF20-06,342373,3870437,12,34.96422487,-112.7265462,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+154,AZ-BCR34-PF20-07,342123,3870437,12,34.96418592,-112.7292835,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+155,AZ-BCR34-PF20-08,341873,3870437,12,34.9641469,-112.7320207,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+156,AZ-BCR34-PF20-09,342623,3870187,12,34.96201042,-112.7237618,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+157,AZ-BCR34-PF2-01,345623,3835687,12,34.65149603,-112.6845741,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+158,AZ-BCR34-PF20-10,342373,3870187,12,34.96197153,-112.726499,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+159,AZ-BCR34-PF20-11,342123,3870187,12,34.96193257,-112.7292361,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+160,AZ-BCR34-PF20-12,341873,3870187,12,34.96189356,-112.7319733,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+161,AZ-BCR34-PF20-13,342623,3869937,12,34.95975706,-112.7237146,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+162,AZ-BCR34-PF20-14,342373,3869937,12,34.95971818,-112.7264517,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+163,AZ-BCR34-PF20-15,342123,3869937,12,34.95967923,-112.7291888,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+164,AZ-BCR34-PF20-16,341873,3869937,12,34.95964022,-112.7319259,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+165,AZ-BCR34-PF2-02,345373,3835687,12,34.65145832,-112.6873011,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+166,AZ-BCR34-PF2-03,345123,3835687,12,34.65142055,-112.690028,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+167,AZ-BCR34-PF2-04,344873,3835687,12,34.65138271,-112.692755,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+168,AZ-BCR34-PF2-05,345623,3835437,12,34.64924252,-112.6845285,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+169,AZ-BCR34-PF2-06,345373,3835437,12,34.64920481,-112.6872554,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+170,AZ-BCR34-PF2-07,345123,3835437,12,34.64916704,-112.6899823,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+171,AZ-BCR34-PF2-08,344873,3835437,12,34.64912921,-112.6927092,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+172,AZ-BCR34-PF2-09,345623,3835187,12,34.64698901,-112.6844829,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+173,AZ-BCR34-PF2-10,345373,3835187,12,34.6469513,-112.6872097,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+174,AZ-BCR34-PF21-01,389623,3857687,12,34.8555316,-112.2074394,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+175,AZ-BCR34-PF21-02,389373,3857687,12,34.85550442,-112.2101737,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+176,AZ-BCR34-PF21-03,389123,3857687,12,34.85547718,-112.2129079,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+177,AZ-BCR34-PF21-04,388873,3857687,12,34.85544987,-112.2156422,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+178,AZ-BCR34-PF21-05,389623,3857437,12,34.85327769,-112.2074064,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+179,AZ-BCR34-PF21-06,389373,3857437,12,34.85325051,-112.2101406,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+180,AZ-BCR34-PF21-07,389123,3857437,12,34.85322327,-112.2128748,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+181,AZ-BCR34-PF21-08,388873,3857437,12,34.85319597,-112.215609,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+182,AZ-BCR34-PF21-09,389623,3857187,12,34.85102377,-112.2073735,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+183,AZ-BCR34-PF2-11,345123,3835187,12,34.64691353,-112.6899365,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+184,AZ-BCR34-PF21-10,389373,3857187,12,34.8509966,-112.2101076,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+185,AZ-BCR34-PF21-11,389123,3857187,12,34.85096936,-112.2128417,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+186,AZ-BCR34-PF21-12,388873,3857187,12,34.85094206,-112.2155759,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+187,AZ-BCR34-PF21-13,389623,3856937,12,34.84876986,-112.2073406,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+188,AZ-BCR34-PF21-14,389373,3856937,12,34.84874269,-112.2100746,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+189,AZ-BCR34-PF21-15,389123,3856937,12,34.84871545,-112.2128087,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+190,AZ-BCR34-PF21-16,388873,3856937,12,34.84868815,-112.2155427,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+191,AZ-BCR34-PF2-12,344873,3835187,12,34.6468757,-112.6926634,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+192,AZ-BCR34-PF2-13,345623,3834937,12,34.64473549,-112.6844373,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+193,AZ-BCR34-PF2-14,345373,3834937,12,34.64469779,-112.6871641,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+194,AZ-BCR34-PF2-15,345123,3834937,12,34.64466002,-112.6898908,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+195,AZ-BCR34-PF2-16,344873,3834937,12,34.6446222,-112.6926176,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+196,AZ-BCR34-PF22-04,367873,3802687,12,34.35710283,-112.4367388,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+197,AZ-BCR34-PF22-06,368373,3802437,12,34.35491262,-112.431265,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+198,AZ-BCR34-PF22-07,368123,3802437,12,34.35488081,-112.4339827,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+199,AZ-BCR34-PF22-09,368623,3802187,12,34.35269047,-112.4285091,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+200,AZ-BCR34-PF22-11,368123,3802187,12,34.35262692,-112.4339443,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+201,AZ-BCR34-PF22-16,367873,3801937,12,34.35034116,-112.4366234,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+202,AZ-BCR34-PF23-01,389623,3782687,12,34.17931923,-112.1977213,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+203,AZ-BCR34-PF23-02,389373,3782687,12,34.17929273,-112.2004336,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+204,AZ-BCR34-PF23-03,389123,3782687,12,34.17926616,-112.2031459,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+205,AZ-BCR34-PF23-04,388873,3782687,12,34.17923954,-112.2058581,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+206,AZ-BCR34-PF23-05,389623,3782437,12,34.17706506,-112.1976895,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+207,AZ-BCR34-PF23-06,389373,3782437,12,34.17703856,-112.2004017,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+208,AZ-BCR34-PF23-07,389123,3782437,12,34.177012,-112.2031139,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+209,AZ-BCR34-PF23-08,388873,3782437,12,34.17698537,-112.2058261,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+210,AZ-BCR34-PF23-11,389123,3782187,12,34.17475783,-112.2030819,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+211,AZ-BCR34-PF23-12,388873,3782187,12,34.17473121,-112.205794,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+212,AZ-BCR34-PF23-15,389123,3781937,12,34.17250366,-112.2030499,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+213,AZ-BCR34-PF23-16,388873,3781937,12,34.17247704,-112.2057619,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+214,AZ-BCR34-PF24-01,322623,3890687,12,35.14345361,-112.9470993,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+215,AZ-BCR34-PF24-02,322373,3890687,12,35.14340949,-112.9498422,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+216,AZ-BCR34-PF24-05,322623,3890437,12,35.1412006,-112.9470456,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+217,AZ-BCR34-PF24-06,322373,3890437,12,35.14115649,-112.9497884,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+218,AZ-BCR34-PF24-09,322623,3890187,12,35.1389476,-112.9469919,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+219,AZ-BCR34-PF24-10,322373,3890187,12,35.13890349,-112.9497347,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+220,AZ-BCR34-PF24-11,322123,3890187,12,35.13885931,-112.9524774,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+221,AZ-BCR34-PF24-12,321873,3890187,12,35.13881508,-112.9552201,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+222,AZ-BCR34-PF24-14,322373,3889937,12,35.13665049,-112.9496809,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+223,AZ-BCR34-PF24-15,322123,3889937,12,35.13660632,-112.9524236,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+224,AZ-BCR34-PF24-16,321873,3889937,12,35.13656208,-112.9551662,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+225,AZ-BCR34-PF25-01,394623,3870687,12,34.97326687,-112.1543932,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+226,AZ-BCR34-PF25-02,394373,3870687,12,34.9732408,-112.1571314,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+227,AZ-BCR34-PF25-03,394123,3870687,12,34.97321468,-112.1598696,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+228,AZ-BCR34-PF25-04,393873,3870687,12,34.97318849,-112.1626078,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+229,AZ-BCR34-PF25-05,394623,3870437,12,34.97101295,-112.1543615,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+230,AZ-BCR34-PF25-06,394373,3870437,12,34.97098689,-112.1570997,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+231,AZ-BCR34-PF25-07,394123,3870437,12,34.97096077,-112.1598378,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+232,AZ-BCR34-PF25-08,393873,3870437,12,34.97093458,-112.162576,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+233,AZ-BCR34-PF25-09,394623,3870187,12,34.96875904,-112.1543299,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+234,AZ-BCR34-PF25-10,394373,3870187,12,34.96873298,-112.157068,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+235,AZ-BCR34-PF25-13,394623,3869937,12,34.96650513,-112.1542983,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+236,AZ-BCR34-PF25-14,394373,3869937,12,34.96647907,-112.1570363,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+237,AZ-BCR34-PF26-06,369373,3821437,12,34.52633349,-112.4232967,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+238,AZ-BCR34-PF26-07,369123,3821437,12,34.52630172,-112.4260199,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+239,AZ-BCR34-PF26-08,368873,3821437,12,34.52626988,-112.4287431,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+240,AZ-BCR34-PF26-10,369373,3821187,12,34.52407965,-112.4232583,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+241,AZ-BCR34-PF26-11,369123,3821187,12,34.52404788,-112.4259815,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+242,AZ-BCR34-PF26-12,368873,3821187,12,34.52401605,-112.4287047,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+243,AZ-BCR34-PF28-01,313623,3880687,12,35.0517108,-113.0435885,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+244,AZ-BCR34-PF28-02,313373,3880687,12,35.0516646,-113.0463281,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+245,AZ-BCR34-PF28-03,313123,3880687,12,35.05161834,-113.0490678,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+246,AZ-BCR34-PF28-04,312873,3880687,12,35.05157201,-113.0518074,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+247,AZ-BCR34-PF28-05,313623,3880437,12,35.04945789,-113.0435323,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+248,AZ-BCR34-PF28-06,313373,3880437,12,35.0494117,-113.0462719,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+249,AZ-BCR34-PF28-07,313123,3880437,12,35.04936544,-113.0490115,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+250,AZ-BCR34-PF28-08,312873,3880437,12,35.04931912,-113.051751,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+251,AZ-BCR34-PF28-09,313623,3880187,12,35.04720499,-113.0434762,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+252,AZ-BCR34-PF28-10,313373,3880187,12,35.0471588,-113.0462157,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+253,AZ-BCR34-PF28-11,313123,3880187,12,35.04711254,-113.0489552,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+254,AZ-BCR34-PF28-12,312873,3880187,12,35.04706623,-113.0516947,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+255,AZ-BCR34-PF28-13,313623,3879937,12,35.04495208,-113.0434201,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+256,AZ-BCR34-PF28-14,313373,3879937,12,35.0449059,-113.0461595,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+257,AZ-BCR34-PF28-15,313123,3879937,12,35.04485965,-113.0488989,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+258,AZ-BCR34-PF28-16,312873,3879937,12,35.04481333,-113.0516383,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+259,AZ-BCR34-PF29-01,365623,3814687,12,34.4649977,-112.4630811,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+260,AZ-BCR34-PF29-02,365373,3814687,12,34.46496509,-112.4658023,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+261,AZ-BCR34-PF29-03,365123,3814687,12,34.46493243,-112.4685235,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+262,AZ-BCR34-PF29-04,364873,3814687,12,34.4648997,-112.4712446,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+263,AZ-BCR34-PF29-05,365623,3814437,12,34.46274388,-112.4630418,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+264,AZ-BCR34-PF29-06,365373,3814437,12,34.46271127,-112.4657629,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+265,AZ-BCR34-PF29-07,365123,3814437,12,34.46267861,-112.468484,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+266,AZ-BCR34-PF29-08,364873,3814437,12,34.46264588,-112.4712051,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+267,AZ-BCR34-PF29-09,365623,3814187,12,34.46049005,-112.4630024,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+268,AZ-BCR34-PF29-10,365373,3814187,12,34.46045745,-112.4657235,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+269,AZ-BCR34-PF29-11,365123,3814187,12,34.46042479,-112.4684445,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+270,AZ-BCR34-PF29-12,364873,3814187,12,34.46039207,-112.4711655,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+271,AZ-BCR34-PF29-13,365623,3813937,12,34.45823623,-112.4629631,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+272,AZ-BCR34-PF29-14,365373,3813937,12,34.45820363,-112.4656841,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+273,AZ-BCR34-PF29-15,365123,3813937,12,34.45817097,-112.4684051,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+274,AZ-BCR34-PF29-16,364873,3813937,12,34.45813825,-112.471126,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+275,AZ-BCR34-PF30-01,416623,3803687,12,34.37119413,-111.9068078,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+276,AZ-BCR34-PF30-02,416373,3803687,12,34.37117396,-111.9095265,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+277,AZ-BCR34-PF30-03,416123,3803687,12,34.37115372,-111.9122452,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+278,AZ-BCR34-PF30-04,415873,3803687,12,34.37113343,-111.9149639,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+279,AZ-BCR34-PF30-05,416623,3803437,12,34.36893982,-111.9067835,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+280,AZ-BCR34-PF30-06,416373,3803437,12,34.36891965,-111.9095021,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+281,AZ-BCR34-PF30-07,416123,3803437,12,34.36889942,-111.9122208,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+282,AZ-BCR34-PF30-08,415873,3803437,12,34.36887912,-111.9149394,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+283,AZ-BCR34-PF30-09,416623,3803187,12,34.36668551,-111.9067592,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+284,AZ-BCR34-PF30-10,416373,3803187,12,34.36666534,-111.9094778,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+285,AZ-BCR34-PF30-11,416123,3803187,12,34.36664511,-111.9121963,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+286,AZ-BCR34-PF30-12,415873,3803187,12,34.36662482,-111.9149149,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+287,AZ-BCR34-PF30-13,416623,3802937,12,34.3644312,-111.906735,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+288,AZ-BCR34-PF30-14,416373,3802937,12,34.36441103,-111.9094534,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+289,AZ-BCR34-PF30-15,416123,3802937,12,34.3643908,-111.9121719,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+290,AZ-BCR34-PF30-16,415873,3802937,12,34.36437051,-111.9148904,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+291,AZ-BCR34-PF3-02,414373,3810687,12,34.43413031,-111.9319756,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+292,AZ-BCR34-PF3-03,414123,3810687,12,34.43410955,-111.9346964,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+293,AZ-BCR34-PF3-04,413873,3810687,12,34.43408872,-111.9374171,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+294,AZ-BCR34-PF3-06,414373,3810437,12,34.43187604,-111.9319506,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+295,AZ-BCR34-PF3-07,414123,3810437,12,34.43185528,-111.9346713,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+296,AZ-BCR34-PF3-08,413873,3810437,12,34.43183445,-111.9373919,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+297,AZ-BCR34-PF3-10,414373,3810187,12,34.42962177,-111.9319256,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+298,AZ-BCR34-PF31-01,423623,3812687,12,34.45289075,-111.831486,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+299,AZ-BCR34-PF31-02,423373,3812687,12,34.45287221,-111.8342074,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+300,AZ-BCR34-PF31-03,423123,3812687,12,34.45285361,-111.8369288,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+301,AZ-BCR34-PF31-04,422873,3812687,12,34.45283495,-111.8396502,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+302,AZ-BCR34-PF31-05,423623,3812437,12,34.45063642,-111.8314637,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+303,AZ-BCR34-PF31-06,423373,3812437,12,34.45061789,-111.834185,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+304,AZ-BCR34-PF31-07,423123,3812437,12,34.45059929,-111.8369063,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+305,AZ-BCR34-PF31-08,422873,3812437,12,34.45058063,-111.8396276,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+306,AZ-BCR34-PF31-09,423623,3812187,12,34.4483821,-111.8314413,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+307,AZ-BCR34-PF3-11,414123,3810187,12,34.42960101,-111.9346462,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+308,AZ-BCR34-PF31-10,423373,3812187,12,34.44836356,-111.8341626,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+309,AZ-BCR34-PF31-11,423123,3812187,12,34.44834496,-111.8368838,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+310,AZ-BCR34-PF31-12,422873,3812187,12,34.44832631,-111.8396051,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+311,AZ-BCR34-PF31-13,423623,3811937,12,34.44612777,-111.831419,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+312,AZ-BCR34-PF3-12,413873,3810187,12,34.42958018,-111.9373667,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+313,AZ-BCR34-PF32-01,327623,3872687,12,34.98209934,-112.8884994,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+314,AZ-BCR34-PF32-05,327623,3872437,12,34.9798462,-112.8884477,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+315,AZ-BCR34-PF32-06,327373,3872437,12,34.97980358,-112.8911852,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+316,AZ-BCR34-PF32-09,327623,3872187,12,34.97759306,-112.8883959,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+317,AZ-BCR34-PF32-10,327373,3872187,12,34.97755044,-112.8911333,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+318,AZ-BCR34-PF32-11,327123,3872187,12,34.97750776,-112.8938708,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+319,AZ-BCR34-PF32-13,327623,3871937,12,34.97533991,-112.8883442,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+320,AZ-BCR34-PF35-01,372623,3802687,12,34.3576981,-112.3851012,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+321,AZ-BCR34-PF35-02,372373,3802687,12,34.35766731,-112.3878191,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+322,AZ-BCR34-PF35-05,372623,3802437,12,34.35544416,-112.3850642,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+323,AZ-BCR34-PF35-06,372373,3802437,12,34.35541337,-112.3877819,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+324,AZ-BCR34-PF35-07,372123,3802437,12,34.35538253,-112.3904996,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+325,AZ-BCR34-PF35-09,372623,3802187,12,34.35319022,-112.3850271,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+326,AZ-BCR34-PF35-10,372373,3802187,12,34.35315944,-112.3877447,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+327,AZ-BCR34-PF35-11,372123,3802187,12,34.35312859,-112.3904624,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+328,AZ-BCR34-PF35-12,371873,3802187,12,34.35309769,-112.39318,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+329,AZ-BCR34-PF35-13,372623,3801937,12,34.35093628,-112.38499,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+330,AZ-BCR34-PF35-14,372373,3801937,12,34.3509055,-112.3877076,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+331,AZ-BCR34-PF35-15,372123,3801937,12,34.35087466,-112.3904252,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+332,AZ-BCR34-PF35-16,371873,3801937,12,34.35084376,-112.3931427,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+333,AZ-BCR34-PF36-01,367623,3868687,12,34.95206613,-112.449782,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+334,AZ-BCR34-PF36-02,367373,3868687,12,34.95203343,-112.4525192,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+335,AZ-BCR34-PF36-03,367123,3868687,12,34.95200066,-112.4552563,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+336,AZ-BCR34-PF36-04,366873,3868687,12,34.95196783,-112.4579935,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+337,AZ-BCR34-PF36-05,367623,3868437,12,34.94981248,-112.4497423,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+338,AZ-BCR34-PF36-06,367373,3868437,12,34.94977978,-112.4524794,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+339,AZ-BCR34-PF36-07,367123,3868437,12,34.94974701,-112.4552165,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+340,AZ-BCR34-PF36-08,366873,3868437,12,34.94971418,-112.4579536,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+341,AZ-BCR34-PF36-09,367623,3868187,12,34.94755882,-112.4497026,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+342,AZ-BCR34-PF36-12,366873,3868187,12,34.94746053,-112.4579137,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+343,AZ-BCR34-PF36-13,367623,3867937,12,34.94530517,-112.4496629,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+344,AZ-BCR34-PF36-14,367373,3867937,12,34.94527247,-112.4523999,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+345,AZ-BCR34-PF36-15,367123,3867937,12,34.94523971,-112.4551369,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+346,AZ-BCR34-PF36-16,366873,3867937,12,34.94520689,-112.4578738,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+347,AZ-BCR34-PF37-01,372623,3867687,12,34.94369249,-112.3948843,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+348,AZ-BCR34-PF37-02,372373,3867687,12,34.94366103,-112.3976213,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+349,AZ-BCR34-PF37-03,372123,3867687,12,34.9436295,-112.4003583,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+350,AZ-BCR34-PF37-04,371873,3867687,12,34.94359792,-112.4030953,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+351,AZ-BCR34-PF37-05,372623,3867437,12,34.94143878,-112.3948462,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+352,AZ-BCR34-PF37-06,372373,3867437,12,34.94140732,-112.3975831,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+353,AZ-BCR34-PF37-07,372123,3867437,12,34.9413758,-112.40032,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+354,AZ-BCR34-PF37-08,371873,3867437,12,34.94134421,-112.4030569,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+355,AZ-BCR34-PF37-09,372623,3867187,12,34.93918507,-112.394808,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+356,AZ-BCR34-PF37-10,372373,3867187,12,34.93915361,-112.3975448,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+357,AZ-BCR34-PF37-11,372123,3867187,12,34.93912209,-112.4002817,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+358,AZ-BCR34-PF37-12,371873,3867187,12,34.93909051,-112.4030185,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+359,AZ-BCR34-PF37-13,372623,3866937,12,34.93693135,-112.3947698,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+360,AZ-BCR34-PF37-14,372373,3866937,12,34.9368999,-112.3975066,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+361,AZ-BCR34-PF37-15,372123,3866937,12,34.93686838,-112.4002433,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+362,AZ-BCR34-PF37-16,371873,3866937,12,34.9368368,-112.4029801,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+363,AZ-BCR34-PF40-09,327623,3874187,12,34.99561815,-112.88881,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+364,AZ-BCR34-PF40-10,327373,3874187,12,34.99557551,-112.891548,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+365,AZ-BCR34-PF40-11,327123,3874187,12,34.9955328,-112.8942861,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+366,AZ-BCR34-PF40-13,327623,3873937,12,34.99336502,-112.8887582,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+367,AZ-BCR34-PF40-14,327373,3873937,12,34.99332238,-112.8914962,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+368,AZ-BCR34-PF40-15,327123,3873937,12,34.99327967,-112.8942341,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+369,AZ-BCR34-PF4-02,358373,3876687,12,35.02292807,-112.5524164,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+370,AZ-BCR34-PF4-03,358123,3876687,12,35.02289298,-112.5551558,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+371,AZ-BCR34-PF4-05,358623,3876437,12,35.02070956,-112.5496344,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+372,AZ-BCR34-PF4-06,358373,3876437,12,35.02067454,-112.5523738,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+373,AZ-BCR34-PF4-07,358123,3876437,12,35.02063947,-112.5551131,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+374,AZ-BCR34-PF4-08,357873,3876437,12,35.02060433,-112.5578525,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+375,AZ-BCR34-PF4-09,358623,3876187,12,35.01845603,-112.5495919,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+376,AZ-BCR34-PF4-10,358373,3876187,12,35.01842102,-112.5523312,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+377,AZ-BCR34-PF41-01,389623,3859687,12,34.87356287,-112.207703,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+378,AZ-BCR34-PF41-02,389373,3859687,12,34.87353567,-112.2104379,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+379,AZ-BCR34-PF41-03,389123,3859687,12,34.87350841,-112.2131727,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+380,AZ-BCR34-PF41-04,388873,3859687,12,34.87348109,-112.2159076,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+381,AZ-BCR34-PF41-05,389623,3859437,12,34.87130896,-112.20767,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+382,AZ-BCR34-PF41-06,389373,3859437,12,34.87128177,-112.2104048,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+383,AZ-BCR34-PF41-08,388873,3859437,12,34.87122719,-112.2158744,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+384,AZ-BCR34-PF41-09,389623,3859187,12,34.86905506,-112.2076371,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+385,AZ-BCR34-PF4-11,358123,3876187,12,35.01838595,-112.5550704,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+386,AZ-BCR34-PF41-11,389123,3859187,12,34.86900061,-112.2131065,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+387,AZ-BCR34-PF41-12,388873,3859187,12,34.86897329,-112.2158412,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+388,AZ-BCR34-PF41-13,389623,3858937,12,34.86680115,-112.2076041,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+389,AZ-BCR34-PF41-14,389373,3858937,12,34.86677396,-112.2103388,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+390,AZ-BCR34-PF41-15,389123,3858937,12,34.8667467,-112.2130734,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+391,AZ-BCR34-PF41-16,388873,3858937,12,34.86671939,-112.215808,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+392,AZ-BCR34-PF4-12,357873,3876187,12,35.01835081,-112.5578097,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+393,AZ-BCR34-PF4-13,358623,3875937,12,35.01620251,-112.5495494,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+394,AZ-BCR34-PF4-14,358373,3875937,12,35.0161675,-112.5522886,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+395,AZ-BCR34-PF4-15,358123,3875937,12,35.01613242,-112.5550278,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+396,AZ-BCR34-PF4-16,357873,3875937,12,35.01609729,-112.557767,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+397,AZ-BCR34-PF42-01,398623,3824687,12,34.55893498,-112.1050392,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+398,AZ-BCR34-PF42-02,398373,3824687,12,34.55891029,-112.1077638,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+399,AZ-BCR34-PF42-03,398123,3824687,12,34.55888553,-112.1104884,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+400,AZ-BCR34-PF42-05,398623,3824437,12,34.55668088,-112.1050094,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+401,AZ-BCR34-PF42-06,398373,3824437,12,34.55665619,-112.1077339,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+402,AZ-BCR34-PF42-07,398123,3824437,12,34.55663143,-112.1104585,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+403,AZ-BCR34-PF42-09,398623,3824187,12,34.55442677,-112.1049796,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+404,AZ-BCR34-PF42-10,398373,3824187,12,34.55440208,-112.107704,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+405,AZ-BCR34-PF42-11,398123,3824187,12,34.55437733,-112.1104285,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+406,AZ-BCR34-PF42-13,398623,3823937,12,34.55217267,-112.1049498,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+407,AZ-BCR34-PF42-14,398373,3823937,12,34.55214798,-112.1076742,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+408,AZ-BCR34-PF42-15,398123,3823937,12,34.55212323,-112.1103986,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,1
+409,AZ-BCR34-PF43-01,400623,3817687,12,34.49601466,-112.0824251,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+410,AZ-BCR34-PF43-02,400373,3817687,12,34.49599051,-112.0851477,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+411,AZ-BCR34-PF43-03,400123,3817687,12,34.49596629,-112.0878703,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+412,AZ-BCR34-PF43-04,399873,3817687,12,34.49594202,-112.0905928,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+413,AZ-BCR34-PF43-06,400373,3817437,12,34.49373636,-112.0851185,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+414,AZ-BCR34-PF43-07,400123,3817437,12,34.49371215,-112.087841,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+415,AZ-BCR34-PF43-08,399873,3817437,12,34.49368788,-112.0905635,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+416,AZ-BCR34-PF43-11,400123,3817187,12,34.49145801,-112.0878117,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+417,AZ-BCR34-PF43-12,399873,3817187,12,34.49143374,-112.0905341,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+418,AZ-BCR34-PF43-15,400123,3816937,12,34.48920387,-112.0877824,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+419,AZ-BCR34-PF43-16,399873,3816937,12,34.4891796,-112.0905048,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+420,AZ-BCR34-PF44-09,318623,3857187,12,34.84083778,-112.9836846,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+421,AZ-BCR34-PF44-10,318373,3857187,12,34.84079317,-112.9864174,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+422,AZ-BCR34-PF44-11,318123,3857187,12,34.84074849,-112.9891501,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+423,AZ-BCR34-PF44-13,318623,3856937,12,34.83858471,-112.9836306,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+424,AZ-BCR34-PF44-14,318373,3856937,12,34.8385401,-112.9863632,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+425,AZ-BCR34-PF44-15,318123,3856937,12,34.83849543,-112.9890959,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+426,AZ-BCR34-PF45-01,339623,3842687,12,34.71366993,-112.7513485,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+427,AZ-BCR34-PF45-02,339373,3842687,12,34.71363066,-112.7540774,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+428,AZ-BCR34-PF45-03,339123,3842687,12,34.71359133,-112.7568063,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+429,AZ-BCR34-PF45-04,338873,3842687,12,34.71355194,-112.7595352,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+430,AZ-BCR34-PF45-05,339623,3842437,12,34.71141651,-112.751301,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+431,AZ-BCR34-PF45-06,339373,3842437,12,34.71137725,-112.7540298,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+432,AZ-BCR34-PF45-09,339623,3842187,12,34.7091631,-112.7512535,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+433,AZ-BCR34-PF45-10,339373,3842187,12,34.70912384,-112.7539822,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+434,AZ-BCR34-PF45-11,339123,3842187,12,34.70908452,-112.756711,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+435,AZ-BCR34-PF45-13,339623,3841937,12,34.70690969,-112.751206,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+436,AZ-BCR34-PF45-14,339373,3841937,12,34.70687043,-112.7539347,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+437,AZ-BCR34-PF46-01,415623,3806687,12,34.39816465,-111.9179778,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+438,AZ-BCR34-PF46-02,415373,3806687,12,34.39814422,-111.9206974,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+439,AZ-BCR34-PF46-05,415623,3806437,12,34.39591036,-111.9179532,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+440,AZ-BCR34-PF46-06,415373,3806437,12,34.39588992,-111.9206727,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+441,AZ-BCR34-PF46-09,415623,3806187,12,34.39365606,-111.9179286,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+442,AZ-BCR34-PF46-13,415623,3805937,12,34.39140177,-111.917904,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+443,AZ-BCR34-PF46-14,415373,3805937,12,34.39138134,-111.9206233,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+444,AZ-BCR34-PF46-15,415123,3805937,12,34.39136085,-111.9233426,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+445,AZ-BCR34-PF46-16,414873,3805937,12,34.39134029,-111.926062,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+446,AZ-BCR34-PF47-01,419623,3818687,12,34.5066898,-111.8755931,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+447,AZ-BCR34-PF47-02,419373,3818687,12,34.50667025,-111.8783162,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+448,AZ-BCR34-PF47-03,419123,3818687,12,34.50665064,-111.8810394,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+449,AZ-BCR34-PF47-04,418873,3818687,12,34.50663097,-111.8837625,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+450,AZ-BCR34-PF47-05,419623,3818437,12,34.50443552,-111.8755696,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+451,AZ-BCR34-PF47-06,419373,3818437,12,34.50441597,-111.8782926,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+452,AZ-BCR34-PF47-07,419123,3818437,12,34.50439636,-111.8810156,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+453,AZ-BCR34-PF47-08,418873,3818437,12,34.5043767,-111.8837387,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+454,AZ-BCR34-PF47-09,419623,3818187,12,34.50218124,-111.875546,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+455,AZ-BCR34-PF47-10,419373,3818187,12,34.50216169,-111.878269,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+456,AZ-BCR34-PF47-11,419123,3818187,12,34.50214209,-111.8809919,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+457,AZ-BCR34-PF49-01,387623,3848687,12,34.7741717,-112.2281087,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+458,AZ-BCR34-PF49-02,387373,3848687,12,34.77414411,-112.2308402,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+459,AZ-BCR34-PF49-03,387123,3848687,12,34.77411646,-112.2335718,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+460,AZ-BCR34-PF49-04,386873,3848687,12,34.77408875,-112.2363033,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+461,AZ-BCR34-PF49-05,387623,3848437,12,34.77191777,-112.2280753,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+462,AZ-BCR34-PF49-06,387373,3848437,12,34.77189019,-112.2308067,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+463,AZ-BCR34-PF49-08,386873,3848437,12,34.77183483,-112.2362697,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+464,AZ-BCR34-PF49-09,387623,3848187,12,34.76966385,-112.2280419,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+465,AZ-BCR34-PF49-10,387373,3848187,12,34.76963626,-112.2307733,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+466,AZ-BCR34-PF49-11,387123,3848187,12,34.76960862,-112.2335047,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+467,AZ-BCR34-PF49-12,386873,3848187,12,34.76958091,-112.2362361,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+468,AZ-BCR34-PF49-13,387623,3847937,12,34.76740992,-112.2280085,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+469,AZ-BCR34-PF49-14,387373,3847937,12,34.76738234,-112.2307398,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+470,AZ-BCR34-PF49-15,387123,3847937,12,34.76735469,-112.2334712,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+471,AZ-BCR34-PF49-16,386873,3847937,12,34.76732699,-112.2362025,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+472,AZ-BCR34-PF50-01,333623,3829687,12,34.59553625,-112.8142852,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+473,AZ-BCR34-PF50-02,333373,3829687,12,34.59549569,-112.8170102,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+474,AZ-BCR34-PF50-03,333123,3829687,12,34.59545507,-112.8197352,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+475,AZ-BCR34-PF50-04,332873,3829687,12,34.59541439,-112.8224601,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+476,AZ-BCR34-PF50-05,333623,3829437,12,34.59328287,-112.8142362,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+477,AZ-BCR34-PF50-06,333373,3829437,12,34.59324232,-112.8169611,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+478,AZ-BCR34-PF50-07,333123,3829437,12,34.5932017,-112.819686,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+479,AZ-BCR34-PF50-08,332873,3829437,12,34.59316103,-112.8224109,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+480,AZ-BCR34-PF50-09,333623,3829187,12,34.59102949,-112.8141872,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+481,AZ-BCR34-PF5-01,395623,3850687,12,34.79305414,-112.1409451,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+482,AZ-BCR34-PF50-10,333373,3829187,12,34.59098894,-112.816912,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+483,AZ-BCR34-PF50-11,333123,3829187,12,34.59094833,-112.8196369,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+484,AZ-BCR34-PF50-12,332873,3829187,12,34.59090766,-112.8223617,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+485,AZ-BCR34-PF50-13,333623,3828937,12,34.58877611,-112.8141382,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+486,AZ-BCR34-PF50-14,333373,3828937,12,34.58873557,-112.816863,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+487,AZ-BCR34-PF50-15,333123,3828937,12,34.58869496,-112.8195877,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+488,AZ-BCR34-PF50-16,332873,3828937,12,34.58865429,-112.8223124,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+489,AZ-BCR34-PF5-02,395373,3850687,12,34.7930285,-112.1436774,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+490,AZ-BCR34-PF5-03,395123,3850687,12,34.79300279,-112.1464097,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+491,AZ-BCR34-PF5-04,394873,3850687,12,34.79297702,-112.1491419,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+492,AZ-BCR34-PF5-05,395623,3850437,12,34.79080015,-112.1409141,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+493,AZ-BCR34-PF5-06,395373,3850437,12,34.79077451,-112.1436463,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+494,AZ-BCR34-PF5-07,395123,3850437,12,34.7907488,-112.1463785,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+495,AZ-BCR34-PF5-08,394873,3850437,12,34.79072304,-112.1491106,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+496,AZ-BCR34-PF5-09,395623,3850187,12,34.78854616,-112.140883,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+497,AZ-BCR34-PF5-10,395373,3850187,12,34.78852052,-112.1436152,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+498,AZ-BCR34-PF51-01,381623,3800687,12,34.34073401,-112.2869819,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+499,AZ-BCR34-PF51-02,381373,3800687,12,34.34070541,-112.2896993,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+500,AZ-BCR34-PF51-03,381123,3800687,12,34.34067675,-112.2924167,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+501,AZ-BCR34-PF51-04,380873,3800687,12,34.34064804,-112.295134,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+502,AZ-BCR34-PF51-05,381623,3800437,12,34.33847997,-112.2869475,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+503,AZ-BCR34-PF51-06,381373,3800437,12,34.33845138,-112.2896648,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+504,AZ-BCR34-PF51-07,381123,3800437,12,34.33842272,-112.2923821,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+505,AZ-BCR34-PF51-08,380873,3800437,12,34.33839401,-112.2950994,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+506,AZ-BCR34-PF51-09,381623,3800187,12,34.33622594,-112.2869131,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+507,AZ-BCR34-PF5-11,395123,3850187,12,34.78849482,-112.1463473,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+508,AZ-BCR34-PF51-10,381373,3800187,12,34.33619735,-112.2896303,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+509,AZ-BCR34-PF51-11,381123,3800187,12,34.33616869,-112.2923475,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+510,AZ-BCR34-PF51-12,380873,3800187,12,34.33613998,-112.2950647,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+511,AZ-BCR34-PF51-13,381623,3799937,12,34.3339719,-112.2868786,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+512,AZ-BCR34-PF51-14,381373,3799937,12,34.33394331,-112.2895958,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+513,AZ-BCR34-PF51-15,381123,3799937,12,34.33391466,-112.2923129,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+514,AZ-BCR34-PF51-16,380873,3799937,12,34.33388595,-112.2950301,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+515,AZ-BCR34-PF5-12,394873,3850187,12,34.78846905,-112.1490794,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+516,AZ-BCR34-PF5-13,395623,3849937,12,34.78629217,-112.140852,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+517,AZ-BCR34-PF5-14,395373,3849937,12,34.78626653,-112.143584,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+518,AZ-BCR34-PF5-15,395123,3849937,12,34.78624083,-112.1463161,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+519,AZ-BCR34-PF5-16,394873,3849937,12,34.78621507,-112.1490481,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+520,AZ-BCR34-PF52-03,344123,3847687,12,34.7594355,-112.7031518,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+521,AZ-BCR34-PF52-04,343873,3847687,12,34.75939727,-112.7058823,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+522,AZ-BCR34-PF52-06,344373,3847437,12,34.75722022,-112.7003751,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+523,AZ-BCR34-PF52-07,344123,3847437,12,34.75718205,-112.7031055,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+524,AZ-BCR34-PF52-08,343873,3847437,12,34.75714382,-112.7058359,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+525,AZ-BCR34-PF52-10,344373,3847187,12,34.75496676,-112.7003289,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+526,AZ-BCR34-PF52-11,344123,3847187,12,34.7549286,-112.7030592,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+527,AZ-BCR34-PF52-12,343873,3847187,12,34.75489037,-112.7057896,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+528,AZ-BCR34-PF52-13,344623,3846937,12,34.7527514,-112.6975524,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+529,AZ-BCR34-PF52-14,344373,3846937,12,34.7527133,-112.7002827,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+530,AZ-BCR34-PF52-15,344123,3846937,12,34.75267514,-112.703013,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+531,AZ-BCR34-PF52-16,343873,3846937,12,34.75263692,-112.7057432,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+532,AZ-BCR34-PF53-01,383623,3860687,12,34.88190852,-112.2734777,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+533,AZ-BCR34-PF53-02,383373,3860687,12,34.88187983,-112.2762128,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+534,AZ-BCR34-PF53-03,383123,3860687,12,34.88185109,-112.2789479,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+535,AZ-BCR34-PF53-04,382873,3860687,12,34.88182228,-112.281683,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+536,AZ-BCR34-PF53-05,383623,3860437,12,34.87965467,-112.273443,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+537,AZ-BCR34-PF53-06,383373,3860437,12,34.87962599,-112.276178,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+538,AZ-BCR34-PF53-07,383123,3860437,12,34.87959724,-112.278913,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+539,AZ-BCR34-PF53-08,382873,3860437,12,34.87956844,-112.281648,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+540,AZ-BCR34-PF53-09,383623,3860187,12,34.87740082,-112.2734082,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+541,AZ-BCR34-PF53-10,383373,3860187,12,34.87737214,-112.2761431,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+542,AZ-BCR34-PF53-11,383123,3860187,12,34.8773434,-112.2788781,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+543,AZ-BCR34-PF53-12,382873,3860187,12,34.8773146,-112.281613,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+544,AZ-BCR34-PF53-13,383623,3859937,12,34.87514697,-112.2733734,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+545,AZ-BCR34-PF53-14,383373,3859937,12,34.8751183,-112.2761083,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+546,AZ-BCR34-PF53-15,383123,3859937,12,34.87508956,-112.2788431,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+547,AZ-BCR34-PF53-16,382873,3859937,12,34.87506076,-112.281578,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+548,AZ-BCR34-PF54-01,364623,3789687,12,34.2394815,-112.4700254,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+549,AZ-BCR34-PF54-02,364373,3789687,12,34.23944892,-112.4727393,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+550,AZ-BCR34-PF54-03,364123,3789687,12,34.23941629,-112.4754531,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+551,AZ-BCR34-PF54-04,363873,3789687,12,34.2393836,-112.478167,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+552,AZ-BCR34-PF54-05,364623,3789437,12,34.2372276,-112.4699862,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+553,AZ-BCR34-PF54-06,364373,3789437,12,34.23719503,-112.4727,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+554,AZ-BCR34-PF54-07,364123,3789437,12,34.2371624,-112.4754138,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+555,AZ-BCR34-PF54-08,363873,3789437,12,34.23712971,-112.4781276,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+556,AZ-BCR34-PF54-09,364623,3789187,12,34.2349737,-112.469947,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+557,AZ-BCR34-PF54-10,364373,3789187,12,34.23494113,-112.4726607,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+558,AZ-BCR34-PF54-11,364123,3789187,12,34.2349085,-112.4753745,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+559,AZ-BCR34-PF54-13,364623,3788937,12,34.2327198,-112.4699078,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+560,AZ-BCR34-PF54-14,364373,3788937,12,34.23268724,-112.4726215,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+561,AZ-BCR34-PF55-05,374623,3790437,12,34.24749723,-112.3615748,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+562,AZ-BCR34-PF55-06,374373,3790437,12,34.24746705,-112.3642891,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+563,AZ-BCR34-PF55-07,374123,3790437,12,34.24743681,-112.3670033,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+564,AZ-BCR34-PF55-09,374623,3790187,12,34.24524323,-112.3615385,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+565,AZ-BCR34-PF55-11,374123,3790187,12,34.24518282,-112.3669669,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+566,AZ-BCR34-PF55-13,374623,3789937,12,34.24298923,-112.3615022,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+567,AZ-BCR34-PF55-14,374373,3789937,12,34.24295906,-112.3642163,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+568,AZ-BCR34-PF55-15,374123,3789937,12,34.24292882,-112.3669304,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+569,AZ-BCR34-PF56-01,331623,3883687,12,35.08191263,-112.846927,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+570,AZ-BCR34-PF56-02,331373,3883687,12,35.08187084,-112.849668,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+571,AZ-BCR34-PF56-03,331123,3883687,12,35.08182899,-112.852409,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+572,AZ-BCR34-PF56-04,330873,3883687,12,35.08178708,-112.8551499,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+573,AZ-BCR34-PF56-05,331623,3883437,12,35.07965948,-112.8468762,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+574,AZ-BCR34-PF56-06,331373,3883437,12,35.07961769,-112.8496171,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+575,AZ-BCR34-PF56-07,331123,3883437,12,35.07957584,-112.852358,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+576,AZ-BCR34-PF56-08,330873,3883437,12,35.07953393,-112.8550989,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+577,AZ-BCR34-PF56-09,331623,3883187,12,35.07740632,-112.8468254,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+578,AZ-BCR34-PF56-10,331373,3883187,12,35.07736454,-112.8495662,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+579,AZ-BCR34-PF56-11,331123,3883187,12,35.07732269,-112.8523071,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+580,AZ-BCR34-PF56-12,330873,3883187,12,35.07728079,-112.8550479,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+581,AZ-BCR34-PF56-13,331623,3882937,12,35.07515316,-112.8467746,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+582,AZ-BCR34-PF56-14,331373,3882937,12,35.07511138,-112.8495154,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+583,AZ-BCR34-PF56-15,331123,3882937,12,35.07506954,-112.8522561,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+584,AZ-BCR34-PF56-16,330873,3882937,12,35.07502764,-112.8549969,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+585,AZ-BCR34-PF58-07,393123,3840437,12,34.70038154,-112.1669671,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+586,AZ-BCR34-PF58-08,392873,3840437,12,34.70035537,-112.1696963,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+587,AZ-BCR34-PF58-09,393623,3840187,12,34.69817969,-112.1614772,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+588,AZ-BCR34-PF58-11,393123,3840187,12,34.69812754,-112.1669354,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+589,AZ-BCR34-PF58-12,392873,3840187,12,34.69810137,-112.1696646,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+590,AZ-BCR34-PF58-14,393373,3839937,12,34.69589964,-112.1641747,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+591,AZ-BCR34-PF58-15,393123,3839937,12,34.69587353,-112.1669038,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+592,AZ-BCR34-PF58-16,392873,3839937,12,34.69584737,-112.1696328,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,1
+593,AZ-BCR34-PF60-01,336623,3870687,12,34.96556658,-112.7895503,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+594,AZ-BCR34-PF60-02,336373,3870687,12,34.9655262,-112.7922875,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+595,AZ-BCR34-PF60-03,336123,3870687,12,34.96548577,-112.7950247,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+596,AZ-BCR34-PF60-04,335873,3870687,12,34.96544527,-112.7977619,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+597,AZ-BCR34-PF60-05,336623,3870437,12,34.96331331,-112.7895013,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+598,AZ-BCR34-PF60-06,336373,3870437,12,34.96327294,-112.7922384,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+599,AZ-BCR34-PF60-07,336123,3870437,12,34.9632325,-112.7949755,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+600,AZ-BCR34-PF60-08,335873,3870437,12,34.96319201,-112.7977126,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+601,AZ-BCR34-PF60-09,336623,3870187,12,34.96106004,-112.7894523,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+602,AZ-BCR34-PF6-01,334623,3826687,12,34.56865712,-112.8028012,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+603,AZ-BCR34-PF60-10,336373,3870187,12,34.96101967,-112.7921894,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+604,AZ-BCR34-PF60-11,336123,3870187,12,34.96097924,-112.7949264,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+605,AZ-BCR34-PF60-12,335873,3870187,12,34.96093874,-112.7976634,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+606,AZ-BCR34-PF60-13,336623,3869937,12,34.95880677,-112.7894033,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+607,AZ-BCR34-PF60-14,336373,3869937,12,34.9587664,-112.7921403,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+608,AZ-BCR34-PF60-15,336123,3869937,12,34.95872597,-112.7948772,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+609,AZ-BCR34-PF60-16,335873,3869937,12,34.95868548,-112.7976142,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+610,AZ-BCR34-PF6-02,334373,3826687,12,34.56861685,-112.8055253,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+611,AZ-BCR34-PF6-03,334123,3826687,12,34.56857651,-112.8082494,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+612,AZ-BCR34-PF6-05,334623,3826437,12,34.56640372,-112.8027525,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+613,AZ-BCR34-PF6-07,334123,3826437,12,34.56632312,-112.8082006,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+614,AZ-BCR34-PF6-09,334623,3826187,12,34.56415032,-112.8027039,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+615,AZ-BCR34-PF61-01,342623,3831688,12,34.61499276,-112.7165545,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+616,AZ-BCR34-PF61-02,342373,3831688,12,34.61495437,-112.7192803,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+617,AZ-BCR34-PF61-03,342123,3831688,12,34.61491591,-112.722006,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+618,AZ-BCR34-PF61-04,341873,3831688,12,34.6148774,-112.7247317,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+619,AZ-BCR34-PF61-05,342623,3831438,12,34.61273927,-112.7165081,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+620,AZ-BCR34-PF61-06,342373,3831438,12,34.61270088,-112.7192338,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+621,AZ-BCR34-PF61-07,342123,3831438,12,34.61266243,-112.7219595,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+622,AZ-BCR34-PF61-08,341873,3831438,12,34.61262392,-112.7246851,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+623,AZ-BCR34-PF6-11,334123,3826187,12,34.56406972,-112.8081518,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+624,AZ-BCR34-PF61-10,342373,3831188,12,34.61044739,-112.7191873,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+625,AZ-BCR34-PF61-11,342123,3831188,12,34.61040894,-112.7219129,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+626,AZ-BCR34-PF61-12,341873,3831188,12,34.61037044,-112.7246385,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+627,AZ-BCR34-PF61-14,342373,3830938,12,34.60819391,-112.7191409,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+628,AZ-BCR34-PF61-15,342123,3830938,12,34.60815546,-112.7218664,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+629,AZ-BCR34-PF61-16,341873,3830938,12,34.60811695,-112.7245919,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+630,AZ-BCR34-PF6-13,334623,3825937,12,34.56189691,-112.8026553,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+631,AZ-BCR34-PF6-14,334373,3825937,12,34.56185665,-112.8053791,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+632,AZ-BCR34-PF6-15,334123,3825937,12,34.56181633,-112.808103,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+633,AZ-BCR34-PF6-16,333873,3825937,12,34.56177594,-112.8108269,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,0
+634,AZ-BCR34-PF62-02,410373,3798688,12,34.32559518,-111.9742528,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+635,AZ-BCR34-PF62-03,410123,3798688,12,34.32557354,-111.97697,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+636,AZ-BCR34-PF62-05,410623,3798438,12,34.32336249,-111.9715097,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+637,AZ-BCR34-PF62-06,410373,3798438,12,34.3233409,-111.9742268,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+638,AZ-BCR34-PF62-07,410123,3798438,12,34.32331925,-111.9769439,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+639,AZ-BCR34-PF62-09,410623,3798188,12,34.3211082,-111.9714837,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+640,AZ-BCR34-PF62-13,410623,3797938,12,34.31885391,-111.9714577,34,US Forest Service,USFS Region 3,Prescott National Forest,Verde Ranger District,Yavapai,AZ,Prescott,0
+641,AZ-BCR34-PF63-01,363623,3874688,12,35.00563083,-112.4945593,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+642,AZ-BCR34-PF63-05,363623,3874438,12,35.00337724,-112.4945183,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+643,AZ-BCR34-PF63-09,363623,3874188,12,35.00112365,-112.4944773,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+644,AZ-BCR34-PF63-10,363373,3874188,12,35.00108989,-112.4972161,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+645,AZ-BCR34-PF63-13,363623,3873938,12,34.99887006,-112.4944364,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+646,AZ-BCR34-PF63-14,363373,3873938,12,34.9988363,-112.4971751,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+647,AZ-BCR34-PF64-05,328623,3850438,12,34.78174403,-112.8729926,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+648,AZ-BCR34-PF64-08,327873,3850438,12,34.78161765,-112.8811855,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+649,AZ-BCR34-PF64-10,328373,3850188,12,34.77944874,-112.8756725,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+650,AZ-BCR34-PF64-11,328123,3850188,12,34.77940661,-112.8784034,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+651,AZ-BCR34-PF64-12,327873,3850188,12,34.77936443,-112.8811343,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+652,AZ-BCR34-PF64-16,327873,3849938,12,34.77711121,-112.8810832,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+653,AZ-BCR34-PF7-01,375623,3808687,12,34.41215782,-112.3533576,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+654,AZ-BCR34-PF7-02,375373,3808687,12,34.4121277,-112.3560772,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+655,AZ-BCR34-PF7-03,375123,3808687,12,34.41209751,-112.3587967,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+656,AZ-BCR34-PF7-04,374873,3808687,12,34.41206727,-112.3615164,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+657,AZ-BCR34-PF7-05,375623,3808437,12,34.40990387,-112.3533212,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+658,AZ-BCR34-PF7-06,375373,3808437,12,34.40987375,-112.3560408,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+659,AZ-BCR34-PF7-07,375123,3808437,12,34.40984357,-112.3587603,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+660,AZ-BCR34-PF7-08,374873,3808437,12,34.40981333,-112.3614798,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+661,AZ-BCR34-PF7-09,375623,3808187,12,34.40764992,-112.3532849,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+662,AZ-BCR34-PF7-10,375373,3808187,12,34.40761981,-112.3560044,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+663,AZ-BCR34-PF7-11,375123,3808187,12,34.40758963,-112.3587239,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+664,AZ-BCR34-PF7-12,374873,3808187,12,34.40755939,-112.3614433,34,US Forest Service,USFS Region 3,Prescott National Forest,Bradshaw Ranger District,Yavapai,AZ,Prescott,1
+665,AZ-BCR34-PF8-01,339623,3851687,12,34.79479212,-112.7530625,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+666,AZ-BCR34-PF8-02,339373,3851687,12,34.79475273,-112.7557941,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+667,AZ-BCR34-PF8-03,339123,3851687,12,34.79471329,-112.7585257,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+668,AZ-BCR34-PF8-04,338873,3851687,12,34.79467378,-112.7612573,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+669,AZ-BCR34-PF8-05,339623,3851437,12,34.79253874,-112.7530148,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+670,AZ-BCR34-PF8-06,339373,3851437,12,34.79249936,-112.7557463,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+671,AZ-BCR34-PF8-07,339123,3851437,12,34.79245992,-112.7584779,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+672,AZ-BCR34-PF8-08,338873,3851437,12,34.79242041,-112.7612094,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+673,AZ-BCR34-PF8-09,339623,3851187,12,34.79028536,-112.7529671,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+674,AZ-BCR34-PF8-10,339373,3851187,12,34.79024598,-112.7556986,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+675,AZ-BCR34-PF8-11,339123,3851187,12,34.79020654,-112.75843,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+676,AZ-BCR34-PF8-12,338873,3851187,12,34.79016704,-112.7611614,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+677,AZ-BCR34-PF8-13,339623,3850937,12,34.78803198,-112.7529194,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+678,AZ-BCR34-PF8-14,339373,3850937,12,34.78799261,-112.7556508,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+679,AZ-BCR34-PF9-01,378623,3870687,12,34.97147433,-112.3296322,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+680,AZ-BCR34-PF9-02,378373,3870687,12,34.97144432,-112.3323702,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+681,AZ-BCR34-PF9-03,378123,3870687,12,34.97141424,-112.3351082,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+682,AZ-BCR34-PF9-04,377873,3870687,12,34.9713841,-112.3378462,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+683,AZ-BCR34-PF9-05,378623,3870437,12,34.96922057,-112.3295958,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+684,AZ-BCR34-PF9-06,378373,3870437,12,34.96919056,-112.3323337,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+685,AZ-BCR34-PF9-07,378123,3870437,12,34.96916048,-112.3350716,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+686,AZ-BCR34-PF9-08,377873,3870437,12,34.96913035,-112.3378095,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+687,AZ-BCR34-PF9-09,378623,3870187,12,34.96696681,-112.3295594,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+688,AZ-BCR34-PF9-10,378373,3870187,12,34.9669368,-112.3322972,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+689,AZ-BCR34-PF9-11,378123,3870187,12,34.96690673,-112.335035,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+690,AZ-BCR34-PF9-12,377873,3870187,12,34.96687659,-112.3377729,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+691,AZ-BCR34-PF9-13,378623,3869937,12,34.96471304,-112.329523,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+692,AZ-BCR34-PF9-14,378373,3869937,12,34.96468303,-112.3322607,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+693,AZ-BCR34-PF9-15,378123,3869937,12,34.96465297,-112.3349985,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
+694,AZ-BCR34-PF9-16,377873,3869937,12,34.96462284,-112.3377362,34,US Forest Service,USFS Region 3,Prescott National Forest,Chino Valley Ranger District,Yavapai,AZ,Prescott,0
