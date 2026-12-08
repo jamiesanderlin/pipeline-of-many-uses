@@ -67,8 +67,8 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
                    "aftertrt:avgFACTSsurface","aftertrt:avgrxsev","aftertrt:avgrxsize")
   mngmtfullnames <- c("Ladder and canopy fuels","Surface fuels","In priority landscape","Treatment","Treatment history",
                        "After treatment","Prescribed fire severity","Prescribed fire size",
-                       "After treatment and ladder and canopy fuels","After treatment and surface fuels",
-                       "After treatment X prescribed fire severity","After treatment and prescribed fire size")
+                       "After treatment X ladder and canopy fuels","After treatment X surface fuels",
+                       "After treatment X prescribed fire severity","After treatment X prescribed fire size")
   mngmtop <- c(1,1,1,1,1,1,1,1,1,1,1,1)
   
   firenames <- c("avgwildfiresev","ResidYswfSev","afterwf","wildfire","wfhist","afterwf:avgwildfiresev")
@@ -144,40 +144,40 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
     ungroup()
 
   my_plot_op = ggplot(data=plotbuckets[plotbuckets$allop=='0'&alldivvalues!=0,],aes(x=reorder(allparameter.div,alldivvalues), y=alldivvalues,fill=allbuckets))+
-    geom_col(position = position_dodge(width =0.3),width = 0.3)+
+    geom_col(position = position_dodge(width =0.1),width = 0.6)+
     xlab("Covariate")+
     ylab("Number of species with significant responses")+
     scale_fill_manual(name="Parameter Bucket",guide = guide_legend(reverse =TRUE),values=colpal)+
     facet_grid(factor(allbuckets,
                       levels = c("Other","Vegetation structure", "Anthropogenic","Management","Fire","Climate"))~.,
                labeller = labeller(allbuckets = function(x) str_wrap(x,10)),
-               scales = "free_y")+
+               scales = "free_y",space = "free_y")+
     coord_flip()+
     ylim(0,63)+
     theme_minimal_vgrid()+
     theme(legend.position = "none",axis.text=element_text(size=12))
   
-  filenamenonop <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_SI_fig8_nonoperational.jpeg",sep="")
+  filenamenonop <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_SI_fig8_nonoperational_v2.jpeg",sep="")
   
   ggsave(file=here::here("DataOutput","plots",filenamenonop),plot = my_plot_op,dpi=600,width=240,height=200,units='mm')
   
   my_plot_op = ggplot(data=plotbuckets[plotbuckets$allop=='1'&alldivvalues!=0,],aes(x=reorder(allparameter.div,alldivvalues), y=alldivvalues,fill=allbuckets))+
-    geom_col(position = position_dodge(width =0.3),width = 0.3)+
+    geom_col(position = position_dodge(width =0.1),width = 0.6)+
     xlab("Covariate")+
     ylab("Number of species with significant responses")+
     scale_fill_manual(name="Parameter Bucket",guide = guide_legend(reverse =TRUE),values=colpal)+
     facet_grid(factor(allbuckets,
                       levels = c("Other","Vegetation structure", "Anthropogenic","Management","Fire","Climate"))~.,
                labeller = labeller(allbuckets = function(x) str_wrap(x,10)),
-               scales = "free_y")+
+               scales = "free_y", space = "free_y")+
     coord_flip()+
     ylim(0,63)+
     theme_minimal_vgrid()+
     theme(legend.position = "none",axis.text=element_text(size=12))
   
-  filenameop <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_fig4_operational.jpeg",sep="")
+  filenameop <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_fig4_operational_v2.jpeg",sep="")
   
-  ggsave(file=here::here("DataOutput","plots",filenameop),plot = my_plot_op,dpi=600,width=240,height=200,units='mm')
+  ggsave(file=here::here("DataOutput","plots",filenameop),plot = my_plot_op,dpi=600,width=240,height=280,units='mm')
   
   #plot version
   my_plot2 = ggplot(data=plotbuckets,aes(x=reorder(allparameter.div,alldivvalues), y=alldivvalues,fill=allbuckets))+
@@ -491,7 +491,9 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
                          wrangled.data.notstd$occ.covs["avgrxsize.notstd"],
                          wrangled.data.notstd$occ.covs["wildfire"],
                          wrangled.data.notstd$occ.covs["wfhist"],
-                         wrangled.data.notstd$occ.covs["site"])
+                         wrangled.data.notstd$occ.covs["site"],
+                         wrangled.data.notstd$occ.covs["trt"],
+                         wrangled.data.notstd$occ.covs["aftertrt"])
   
   site.cov[is.na(site.cov)] <- NA
   
@@ -510,33 +512,57 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
   
   clean.data <- SR.df[!is.na(SR.df$dom.veg),]
   
-  new_labels_SR <- c("madrean oak"= "Madrean oak",
-                  "mixed conifer"= "Mixed conifer",
-                  "pinyon juniper"="Pinyon juniper",
-                  "ponderosa pine"="Ponderosa pine",
-                  "spruce fir"="Spruce-fir")
+  clean.data$pattern <- NA
+  
+  clean.data <- clean.data %>%
+    mutate(pattern = case_when(
+      dom.veg == "madrean oak" ~ "Mixed conifer, Madrean oak, or pinyon juniper",
+      dom.veg == "mixed conifer" ~ "Mixed conifer, Madrean oak, or pinyon juniper",
+      dom.veg == "pinyon juniper" ~ "Mixed conifer, Madrean oak, or pinyon juniper",
+      dom.veg == "ponderosa pine" ~ "Ponderosa pine",
+      dom.veg == "spruce fir" ~ "Spruce-fir"
+    ))
+  
+  #new_labels_SR <- c("madrean oak"= "Madrean oak",
+  #                "mixed conifer"= "Mixed conifer",
+  #                "pinyon juniper"="Pinyon juniper",
+  #                "ponderosa pine"="Ponderosa pine",
+  #                "spruce fir"="Spruce-fir")
 
+  #my_plot_SRa = ggplot(data=clean.data,
+  #                 aes(y=median,x=ntypes,group=ntypes))+
+  #  geom_jitter(aes(y=median, x=ntypes),size=1.1,alpha=0.3,shape=21,color='black',fill='gray')+
+  #  geom_boxplot(alpha=0.7,fill="#3A9AB2")+
+  #  facet_wrap(~dom.veg,labeller = labeller(dom.veg = new_labels_SR))+
+  #  ylab('Species richness median')+
+  #  xlab('Number of vegetation types per grid')+
+  #  ylim(0,50)+
+  #  theme_bw()+
+  #  theme(legend.position = 'none',axis.text=element_text(size=16),axis.title=element_text(size=16),
+  #        strip.text=element_text(size=16))
+  
   my_plot_SRa = ggplot(data=clean.data,
-                   aes(y=median,x=ntypes,group=ntypes))+
-    geom_jitter(aes(y=median, x=ntypes),size=1.1,alpha=0.3,shape=21,color='black',fill='gray')+
+         aes(y=median,x=ntypes,group=ntypes))+
+    geom_jitter(aes(y=median, x=factor(ntypes)),size=1.1,alpha=0.3,shape=21,color='black',fill='gray')+
     geom_boxplot(alpha=0.7,fill="#3A9AB2")+
-    facet_wrap(~dom.veg,labeller = labeller(dom.veg = new_labels_SR))+
-    ylab('Species richness median')+
+    facet_grid(.~pattern,labeller = label_wrap_gen(width=30,multi_line=TRUE))+
+    #ylab('Species richness median')+
+    ylab('')+
     xlab('Number of vegetation types per grid')+
     ylim(0,50)+
     theme_bw()+
-    theme(legend.position = 'none',axis.text=element_text(size=16),axis.title=element_text(size=16),
-          strip.text=element_text(size=16))
-
+    theme(legend.position = 'none',axis.text=element_text(size=20),axis.title=element_text(size=20),
+          strip.text=element_text(size=20))
+  
   #-----------------------------------------
   # (part b) veg type and rx severity and wf severity
   #-----------------------------------------
-
+  #just visualize pj and pp
   clean.data2 <- clean.data[clean.data$dom.veg!='spruce fir',]
+  clean.data2 <- clean.data2[clean.data2$dom.veg!='madrean oak',]
+  clean.data2 <- clean.data2[clean.data2$dom.veg!='mixed conifer',]
   
-  new_labels_SR2 <- c("madrean oak"= "Madrean oak",
-                     "mixed conifer"= "Mixed conifer",
-                     "pinyon juniper"="Pinyon juniper",
+  new_labels_SR2 <- c("pinyon juniper"="Pinyon juniper",
                      "ponderosa pine"="Ponderosa pine")
   
   clean.data2 <- clean.data2[!is.na(clean.data2$avgrxsev.notstd),]
@@ -544,23 +570,28 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
   
   my_plot_SRb = ggplot(data=clean.data2)+
     geom_jitter(aes(y=median, x=avgwildfiresev.notstd,color= "Wildfire"),alpha=0.4,size=1.8,width=0.05)+
-    geom_jitter(aes(y=median, x=avgrxsev.notstd,,color="Prescribed fire"),alpha=0.4,size=1.8,shape=17,width=0.05)+
-    facet_wrap(~dom.veg)+
-    ylim(0,50)+
-    ylab('Species richness median')+
+    geom_jitter(aes(y=median, x=avgrxsev.notstd,color="Prescribed fire"),alpha=0.4,size=1.8,shape=17,width=0.05)+
+    ylim(0,40)+
+    #ylab('Species richness median')+
+    ylab('')+
     xlab("Fire severity")+
-    facet_wrap(~dom.veg,labeller = labeller(dom.veg = new_labels_SR2))+
+    facet_grid(.~dom.veg,labeller = labeller(dom.veg = new_labels_SR2))+
     scale_color_manual(name="Fire type",
                        breaks=c("Prescribed fire","Wildfire"),
                        values=c("Prescribed fire"="#E98905","Wildfire"="black"))+
     theme_bw()+
-    theme(legend.position = 'bottom',axis.text=element_text(size=16),axis.title=element_text(size=16),
-          legend.title=element_text(size=16),legend.text=element_text(size=16),strip.text=element_text(size=16))
+    theme(legend.position = 'bottom',axis.text=element_text(size=20),axis.title=element_text(size=20),
+          legend.title=element_text(size=20),legend.text=element_text(size=20),strip.text=element_text(size=20))
   
-  combinedgrid <- plot_grid(my_plot_SRa,my_plot_SRb,nrow=2,rel_heights=c(0.5,0.5))
+  combinedgrid <- plot_grid(my_plot_SRa,my_plot_SRb,nrow=2,rel_heights=c(0.5,0.5),labels=c('a','b'),label_size=20)+
+    theme(plot.margin = margin(0,0,0,40))
   
-  filename <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_Fig6_SR_v03",".jpeg",sep="")
-  ggsave(file=here::here("DataOutput","plots",filename),plot = combinedgrid,dpi=600,width=300,height=450,units='mm')
+  finalgrid <- ggdraw(combinedgrid)+
+    draw_label("Species richness median",x=0.02,y=0.5,vjust=1.5, angle=90,size=20)
+
+  
+  filename <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_Fig6_SR_v04",".jpeg",sep="")
+  ggsave(file=here::here("DataOutput","plots",filename),plot = finalgrid,dpi=600,width=350,height=300,units='mm')
   
   ################################################
   #SR and functional richness plots for figure 8 #
@@ -569,30 +600,30 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
   # Load data ---------------------------------------------------------------
   
   #conifer richness summary data
-  con <- readRDS(here('DataOutput','fn_r','multiregion_fn_richness','data',
+  con <- readRDS(here('DataOutput','DataOutput','fn_r','multiregion_fn_richness','data',
                       '02_computing_cluster_outputs',
-                      'R3_4FRI_EnchantedCircle_Prescott_coniferfunrichness_sum.rds')) %>%
+                      'coniferfunrichness.rds')) %>%
     rename(mean_con = mean,
            sd_con = sd,
            median_con = median,
            lci_con = lci,
            uci_con = uci)
   
-  covs <- readRDS(here('DataOutput','fn_r','multiregion_fn_richness','data',
+  covs <- readRDS(here('DataOutput','DataOutput','fn_r','multiregion_fn_richness','data',
                        '00_covariate_data',
-                       'R3_4FRI_EnchantedCircle_Prescott_All_Grid_Cov_wKey.RDS'))
+                       'All_Grid_Covariates_wKey.RDS'))
   
-  covs2 <- read.csv(here('DataOutput','fn_r','multiregion_fn_richness','data',
+  covs2 <- read.csv(here('DataOutput','DataOutput','fn_r','multiregion_fn_richness','data',
                          '00_covariate_data','habitat.cov.subset.csv'))
   
   #how many total possible groups?? 
-  fn_groups <- read.csv(here('DataOutput','fn_r','multiregion_fn_richness','data',
+  fn_groups <- read.csv(here('DataOutput','DataOutput','fn_r','multiregion_fn_richness','data',
                              '01_functional_groups',
                              'R3_conifer_functional_groups.csv'))
   
-  richness <- readRDS(here('DataOutput','fn_r','multiregion_fn_richness','data',
+  richness <- readRDS(here('DataOutput','DataOutput','fn_r','multiregion_fn_richness','data',
                            '02_computing_cluster_outputs',
-                           'R3_4FRI_EnchantedCircle_Prescott_richnesssum.RDS')) %>%
+                           'richnesssum.RDS')) %>%
     rename(median_rich = median,
            uci_rich = uci,
            lci_rich = lci,
@@ -703,9 +734,9 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
                 color  = "#3A9AB2",
                 linewidth = 1.5) +
     labs(x = "",
-         y = "Functional group richness ")+
+         y = "", title="Pinyon-juniper")+
     theme_minimal()+
-    theme(axis.text=element_text(size=16),axis.title=element_text(size=16))
+    theme(axis.text=element_text(size=16),axis.title=element_text(size=16),title=element_text(size=18))
   
   summary(mod2)
   plotb <- some_dat %>%
@@ -721,18 +752,19 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
                 intercept = 17.07420,
                 linewidth = 1.5,
                 color = "#3A9AB2")+
-    scale_y_continuous(name = "Species richness", limits=c(0,50),
-                       sec.axis = sec_axis(~., name = "Pinyon-juniper",label=NULL) # Secondary axis title
-    ) +
-    labs(x = "") +
+    #scale_y_continuous(name = "Species richness", limits=c(0,50),
+    #                   sec.axis = sec_axis(~., name = "Pinyon-juniper",label=NULL) # Secondary axis title
+    #) +
+    scale_y_continuous(name = "", limits=c(0,50)) +
+    labs(x = "",title="Pinyon-juniper") +
     theme_minimal()+
     theme(axis.text=element_text(size=16),axis.title=element_text(size=16),
       # Customize the appearance of the right axis title
-      axis.title.y.right = element_text(
-        angle = 270,      # Keep text vertical
-        vjust = 0.5,     # Center vertically
-        hjust = 0.5      # Center horizontally relative to axis
-      )
+     # axis.title.y.right = element_text(
+    #    angle = 270,      # Keep text vertical
+    #    vjust = 0.5,     # Center vertically
+    #    hjust = 0.5      # Center horizontally relative to axis
+    #  )
     )
   
   summary(mod3)
@@ -747,7 +779,7 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
                         ymax = mean_con+sd_con),
                     alpha = 0.1) +
     labs(x = "",
-         y = "Functional group richness")+
+         y = "",title="Ponderosa pine")+
     theme_minimal()+
     theme(axis.text=element_text(size=16),axis.title=element_text(size=16))
   
@@ -765,10 +797,11 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
                 intercept = 18.099345,
                 linewidth = 1.5,
                 color = "#3A9AB2")+
-    scale_y_continuous(name = "Species richness", limits=c(0,50),
-                       sec.axis = sec_axis(~., name = "Ponderosa pine",label=NULL) # Secondary axis title
-    ) +
-    labs(x = "") +
+    #scale_y_continuous(name = "Species richness", limits=c(0,50),
+    #                   sec.axis = sec_axis(~., name = "Ponderosa pine",label=NULL) # Secondary axis title
+    #) +
+    scale_y_continuous(name = "", limits=c(0,50)) +
+    labs(x = "",title="Ponderosa pine") +
     theme_minimal()+
     theme(axis.text=element_text(size=16),axis.title=element_text(size=16),
       # Customize the appearance of the right axis title
@@ -781,58 +814,245 @@ plot.manuscript <- function(beta,landscapename,psi,wrangled.data,wrangled.data.n
   
   #plota + plotb + plotc + plotd
   
-  firstrow <- plot_grid(plota,plotb,ncol=2,rel_heights=c(0.1,0.1))
-  finalrow <- plot_grid(plotc,plotd,ncol=2,rel_heights=c(0.1,0.1))
-  combinedtitle <- ggdraw() + draw_label("Canopy cover")
-  combinedgrid <- plot_grid(firstrow,finalrow,combinedtitle,nrow=3,rel_heights=c(1,1,0.1))
+  firstcol <- plot_grid(plotb,plotd,ncol=1,rel_heights=c(0.1,0.1))
+  firsttitle <- ggdraw() + draw_label("Species richness",angle=90,size=20)
+  finalcol <- plot_grid(plota,plotc,ncol=1,rel_heights=c(0.1,0.1))
+  secondtitle <- ggdraw() + draw_label("Functional group richness", angle=90,size=20)
+  combinedtitle <- ggdraw() + draw_label("Canopy cover",size=20)
+  combinedgrid <- plot_grid(firsttitle,firstcol,secondtitle,finalcol,ncol=4,rel_widths=c(0.1,1,0.1,1))
+  combgrid <- plot_grid(combinedgrid,combinedtitle,nrow=2,rel_heights=c(1,0.1))
   
-  filename <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_Fig8_frich_v02",".jpeg",sep="")
-  ggsave(file=here::here("DataOutput","plots",filename),plot = combinedgrid,dpi=600,width=400,height=400,units='mm')
+  filename <- paste(landname[[1]],"_",landname[[2]],"_",landname[[3]],"_Fig8_frich_v03",".jpeg",sep="")
+  ggsave(file=here::here("DataOutput","plots",filename),plot = combgrid,dpi=600,width=400,height=400,units='mm')
   
   ##########################
   #MANUSCRIPT BOX FIGURE 1 #
   ##########################
+  #add treatment categories
+  trt.df$Grid <- seq(1,553)
+  SR.trt.df <- left_join(SR.df,trt.df, by='Grid')
+  
+  #for covariates with site and year, need to flatten out
+  cancov.flat <- rep(NA,length(gridnames)*length(yearnames))
+  aftertrt.flat <- rep(NA,length(gridnames)*length(yearnames))
+  trt.flat <- rep(NA,length(gridnames)*length(yearnames))
+  dom.veg.flat <- rep(NA,length(gridnames)*length(yearnames))
+  years.flat <- rep(NA,length(gridnames)*length(yearnames))
+  gridnames.flat <- rep(NA,length(gridnames)*length(yearnames))
+  gridnumber.flat <- rep(NA,length(gridnames)*length(yearnames))
+  placeholder  <-1 
+  
+  #get order of sites/years for names
+  for (i in 1:length(gridnames)){
+    for (j in 1:length(yearnames)){
+      cancov.flat[placeholder] <- wrangled.data.notstd$occ.covs.notstd$cancov.notstd[i,j]
+      aftertrt.flat[placeholder] <- wrangled.data.notstd$occ.covs.notstd$aftertrt[i,j]
+      years.flat[placeholder] <- yearnames[j]
+      gridnames.flat[placeholder] <- gridnames[i]
+      gridnumber.flat[placeholder] <- gridnumber[i]
+      trt.flat[placeholder] <- wrangled.data.notstd$occ.covs.notstd$trt[i]
+      dom.veg.flat[placeholder] <- cov2.SR.df$dom.veg[i]
+      placeholder <- placeholder +1
+    }
+  }
+  
+  fullcov.df <- data.frame(gridnames.flat,gridnumber.flat,cancov.flat,
+                           aftertrt.flat,trt.flat,dom.veg.flat,years.flat)
+  
+  fullcov.df$Grid <- fullcov.df$gridnumber.flat
+  fullcov.df$Year <- fullcov.df$years.flat
+  fullcov.df$Year <- as.numeric(fullcov.df$Year)
+  fullcov.df$Grid <- as.numeric(fullcov.df$Grid)
+  
+  #make sure Years are 2009 through 2023 not 1 through 15
+  SR.trt.df$Year[SR.df$Year==1] <- 2009
+  SR.trt.df$Year[SR.df$Year==2] <- 2010
+  SR.trt.df$Year[SR.df$Year==3] <- 2011
+  SR.trt.df$Year[SR.df$Year==4] <- 2012
+  SR.trt.df$Year[SR.df$Year==5] <- 2013
+  SR.trt.df$Year[SR.df$Year==6] <- 2014
+  SR.trt.df$Year[SR.df$Year==7] <- 2015
+  SR.trt.df$Year[SR.df$Year==8] <- 2016
+  SR.trt.df$Year[SR.df$Year==9] <- 2017
+  SR.trt.df$Year[SR.df$Year==10] <- 2018
+  SR.trt.df$Year[SR.df$Year==11] <- 2019
+  SR.trt.df$Year[SR.df$Year==12] <- 2020
+  SR.trt.df$Year[SR.df$Year==13] <- 2021
+  SR.trt.df$Year[SR.df$Year==14] <- 2022
+  SR.trt.df$Year[SR.df$Year==15] <- 2023
+  
+  SR.year.df <- left_join(SR.trt.df,fullcov.df, by=c('Grid','Year'))
+  
+  xlabels <- c('Control','Impact')
   my_plot = ggplot(data=SR.year.df[SR.year.df$PriorityLandscape=='FourFRI' & SR.year.df$inPL.x==1 & is.na(SR.year.df$dom.veg)==FALSE,],
                    aes(x=factor(trt.flat),y=median,color=factor(trt.flat),fill=factor(aftertrt.flat)))+
     geom_jitter(aes(x=factor(trt.flat),y=median),alpha=0.6,size=0.75,width=0.3,na.rm=TRUE)+
     geom_boxplot(aes(x=factor(trt.flat),y=median),alpha=0.8,width=0.8, na.rm=TRUE)+
-    labs(title="Species richness with treatment and dominant vegetation type across the 4FRI Priority Landscape")+
     scale_x_discrete(label=xlabels)+
     xlab("Grid type")+
-    ylab("SR median")+
+    ylab("Species richness median")+
     facet_wrap(.~dom.veg.flat)+
     scale_fill_manual(name="Treatment indicator",labels=c('Before','After'),values=c(
-      "#BBCCEE",
-      "#222255"))+
+      "#D3E9EE",
+      "#3A9AB2"))+
     scale_color_manual(values=c(
       "gray40",
       "black"),guide='none')+
-    theme_bw()+
-    theme(legend.position = 'bottom')
+    theme_minimal()+
+    theme(legend.position = 'bottom',axis.text=element_text(size=16),axis.title=element_text(size=16),
+          legend.title=element_text(size=20),legend.text=element_text(size=18),strip.text=element_text(size=18))
   
-  filename <- paste(landname[[1]],"_SR_trt_veg_BACI.jpeg",sep="")
+  filename <- paste("Box1_plot1_",landname[[1]],"_SR_trt_veg_BACI.jpeg",sep="")
   ggsave(file=here::here("DataOutput","plots",filename),plot = my_plot,dpi=600,width=250,height=210,units='mm')
   
   #########################
   #MANUSCRIPT BOX FIGURE 2#
   #########################
-  titlename <- paste("Species richness distribution of canopy cover with treatment across the 4FRI Priority Landscape",sep="")
-  plotlabel <- c('0'='Control','1'='Impact','pinyon juniper'='pinyon juniper','ponderosa pine'='ponderosa pine')
+  #summarize responses by open/closed canopy species to restoration treatments
   
-  my_plot = ggplot(data=SR.year.df[SR.year.df$PriorityLandscape=='FourFRI' & SR.year.df$inPL.x==1 & is.na(SR.year.df$dom.veg)==FALSE & SR.year.df$dom.veg!='madrean oak' & SR.year.df$dom.veg!='mixed conifer',],
-                   aes(y=median,x=.data[["cancov.flat"]],fill=factor(aftertrt.flat)))+
-    geom_jitter(aes(y=median,x=.data[["cancov.flat"]]),alpha=0.4,size=0.75,shape=21)+
-    labs(title=titlename)+
-    facet_grid(dom.veg.flat~trt.flat,labeller = as_labeller(plotlabel))+
-    ylab("SR median")+
-    xlab("Canopy cover")+
-    scale_fill_manual(name="Treatment indicator",labels=c('Before','After'),values=c(
-      "#BBCCEE",
-      "#222255"))+
-    theme_bw()+
-    theme(legend.position = 'bottom')
+  #parameter categories
+  mcovnames <- c("cancov","avgFACTSladdercanopy","avgFACTSsurface","inPL","trt","trthist","aftertrt","avgrxsev",
+                  "avgrxsize","aftertrt:avgFACTSladdercanopy",
+                  "aftertrt:avgFACTSsurface","aftertrt:avgrxsev","aftertrt:avgrxsize")
+  mcovfullnames <- c("Canopy cover","Ladder and canopy fuels","Surface fuels","In priority landscape","Treatment","Treatment history",
+                      "After treatment","Prescribed fire severity","Prescribed fire size",
+                      "After treatment X ladder and canopy fuels","After treatment X surface fuels",
+                      "After treatment X prescribed fire severity","After treatment X prescribed fire size")
   
-  filename <- paste(landname[[1]],"_SR_noyear_canopycov_trt.jpeg",sep="")
-  ggsave(file=here::here("DataOutput","plots",filename),plot = my_plot,dpi=600,width=250,height=210,units='mm')  
-}
+  #first filter open/closed species only, then go through all trt parameters
+  cansubset <- beta[grep("cancov",rownames(beta)),]
+  cansubset$lbci <- cansubset$'2.5%'
+  cansubset$ubci <- cansubset$'97.5%'
+  cansubset$median <- cansubset$'50%'
+  closedonly <- cansubset %>%
+    filter(lbci > 0.0)
+  openonly <- cansubset %>%
+    filter(ubci < 0.0)
+  closedonly$code <- substr(rownames(closedonly),nchar(rownames(closedonly))-3,nchar(rownames(closedonly)))
+  openonly$code <- substr(rownames(openonly),nchar(rownames(openonly))-3,nchar(rownames(openonly)))
+  
+  openonly$pos <- 0
+  openonly$neg <- 0
+  openonly$neu <- 0
+  openonly$mix <- 0
+  openonly$npos <- 0
+  openonly$nneg <- 0
+  closedonly$pos <- 0
+  closedonly$neg <- 0
+  closedonly$neu <- 0
+  closedonly$mix <- 0
+  closedonly$npos <- 0
+  closedonly$nneg <- 0
+  
+  #note: checked all species in these subsets to make sure they were detected on 4FRI landscape
+  beta.sub <- beta
+  beta.sub$code <- substr(rownames(beta),nchar(rownames(beta))-3,nchar(rownames(beta)))
+  
+  open.subset <- beta.sub %>%
+    filter(code %in% openonly$code)
+  closed.subset <- beta.sub %>%
+    filter(code %in% closedonly$code) 
+  
+  for(j in 1:dim(closedonly)[1]){
+    #subset species
+    beta.spp <- closed.subset[grep(closedonly$code[j], rownames(closed.subset)),]
+    
+    #subset only parameters of interest
+    patterns <- mcovnames[2:13]
+    pattern_regex <- paste(patterns,collapse = "|")
+    beta.spp.parameters <- beta.spp[grepl(pattern_regex, rownames(beta.spp)),]
+    
+    beta.spp.parameters$lbci <- beta.spp.parameters$'2.5%'
+    beta.spp.parameters$ubci <- beta.spp.parameters$'97.5%'
+    beta.spp.parameters$response <- 'none'
+    beta.spp.parameters$response[beta.spp.parameters$lbci>0.0] <- 'positive'
+    beta.spp.parameters$response[beta.spp.parameters$ubci<0.0] <- 'negative'
 
+    #filter positive,negative responses
+    spp.parameter.pos <- beta.spp.parameters %>%
+      filter(response=='positive')
+    spp.parameter.neg <- beta.spp.parameters %>%
+      filter(response=='negative')
+    
+    if(dim(spp.parameter.pos)[1]>0 & dim(spp.parameter.neg)[1]==0){closedonly$pos[j]=1}
+    if(dim(spp.parameter.pos)[1]==0 & dim(spp.parameter.neg)[1]>0){closedonly$neg[j]=1}
+    if(dim(spp.parameter.pos)[1]==0 & dim(spp.parameter.neg)[1]==0){closedonly$neu[j]=1}
+    if(dim(spp.parameter.pos)[1]>0 & dim(spp.parameter.neg)[1]>0){closedonly$mix[j]=1}
+    
+    closedonly$npos[j] <- dim(spp.parameter.pos)[1]
+    closedonly$nneg[j] <- dim(spp.parameter.neg)[1]
+  }
+  
+  for(j in 1:dim(openonly)[1]){
+    #subset species
+    beta.spp <- open.subset[grep(openonly$code[j], rownames(open.subset)),]
+    
+    #subset only parameters of interest
+    patterns <- mcovnames[2:13]
+    pattern_regex <- paste(patterns,collapse = "|")
+    beta.spp.parameters <- beta.spp[grepl(pattern_regex, rownames(beta.spp)),]
+    
+    beta.spp.parameters$lbci <- beta.spp.parameters$'2.5%'
+    beta.spp.parameters$ubci <- beta.spp.parameters$'97.5%'
+    beta.spp.parameters$response <- 'none'
+    beta.spp.parameters$response[beta.spp.parameters$lbci>0.0] <- 'positive'
+    beta.spp.parameters$response[beta.spp.parameters$ubci<0.0] <- 'negative'
+    
+    #filter positive,negative responses
+    spp.parameter.pos <- beta.spp.parameters %>%
+      filter(response=='positive')
+    spp.parameter.neg <- beta.spp.parameters %>%
+      filter(response=='negative')
+    
+    if(dim(spp.parameter.pos)[1]>0 & dim(spp.parameter.neg)[1]==0){openonly$pos[j]=1}
+    if(dim(spp.parameter.pos)[1]==0 & dim(spp.parameter.neg)[1]>0){openonly$neg[j]=1}
+    if(dim(spp.parameter.pos)[1]==0 & dim(spp.parameter.neg)[1]==0){openonly$neu[j]=1}
+    if(dim(spp.parameter.pos)[1]>0 & dim(spp.parameter.neg)[1]>0){openonly$mix[j]=1}
+    
+    openonly$npos[j] <- dim(spp.parameter.pos)[1]
+    openonly$nneg[j] <- dim(spp.parameter.neg)[1]
+  }
+  
+  n.spp.closed.pos <- sum(closedonly$pos)
+  n.spp.closed.neg <- sum(closedonly$neg)
+  n.spp.closed.neu <- sum(closedonly$neu)
+  n.spp.closed.mix <- sum(closedonly$mix)
+  
+  n.spp.open.pos <- sum(openonly$pos)
+  n.spp.open.neg <- sum(openonly$neg)
+  n.spp.open.neu <- sum(openonly$neu)
+  n.spp.open.mix <- sum(openonly$mix)
+  
+  #no mixed responses
+  canopy <- c('closed','closed','closed','open','open','open')
+  rtype <- c('positive','negative','none','positive','negative','none')
+  cantype <- c('closed positive','closed negative','closed none','open positive','open negative','open none')
+  response <- c(n.spp.closed.pos,n.spp.closed.neg,n.spp.closed.neu,
+                n.spp.open.pos,n.spp.open.neg,n.spp.open.neu)
+  pattern <- c("none","none","none","stripe","stripe","stripe")
+
+  canopyspp <- data.frame(canopy,rtype,response,pattern)
+  
+  my_plot = ggplot(data=canopyspp,
+                   aes(x=factor(rtype),y=response,group=factor(canopy),color=rtype,fill=factor(cantype)))+
+    geom_col(position=position_dodge(0.7), linewidth=1.3, width=0.6)+
+    xlab("Treatment covariate responses")+
+    ylab("Number of species")+
+    theme_minimal()+
+    scale_fill_manual(labels=c("closed canopy species, negative response","closed canopy species, no response","closed canopy species, positive response",
+                                "open canopy species, negative response","open canopy species, no response","open canopy species, positive response"),
+                                values=c(
+      "#3A9AB2",
+      "gray40",
+      "#E98905",
+      "white",
+      "white",
+      "white"))+
+    scale_color_manual(labels=c("negative","none","positive"),
+                       values=c("#3A9AB2","gray40","#E98905"))+
+    theme(legend.position = 'none',axis.text=element_text(size=16),axis.title=element_text(size=16))
+  
+  filename <- paste(landname[[1]],"_Box1_figure2.jpeg",sep="")
+  ggsave(file=here::here("DataOutput","plots",filename),plot = my_plot,dpi=600,width=180,height=110,units='mm')
+
+}
