@@ -11,7 +11,7 @@
 ## First specify the packages of interest
 packages = c("here","coda","spOccupancy","lattice","ggplot2","gplots","dplyr","ggthemes","ggpubr","pals","MCMCvis",
              "wesanderson","wacolors","ggridges","cowplot","distributional","ggdist","tidyverse", "patchwork",
-             'mgcv')
+             'mgcv','ggpattern')
 
 ## Now load or install&load all
 package.check <- lapply(
