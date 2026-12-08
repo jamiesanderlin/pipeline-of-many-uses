@@ -15,17 +15,6 @@ source(here::here("CodeProject","03-model output","03-model.out.summary.habitat.
 source(here::here("CodeProject","03-model output","03-model.out.summary.plot.manuscript.R"))
 source(here::here("CodeProject","03-model output","03-model.out.summary.plot.alpha.manuscript.R"))
 
-
-
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.beta.R"))
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.beta.buckets.R"))
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.beta.allbuckets.R"))
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.SR.R"))
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.beta.allbuckets.priorityspp.R"))
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.beta.priorityspp.R"))
-source(here::here("CodeProject","03-model output","03-model.out.summary.plot.psi.priorityspp.R"))
-
-
 #############################################
 # load MCMC output file from modeling step  #
 #############################################
